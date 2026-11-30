@@ -71,6 +71,8 @@ IPA = {
  "krause": "kɹˈaʊz",
  "lysis": "lˈaɪsɪs",
  "rh": "ˈɑːɹ ˈeɪtʃ",
+ "vasodilation": "vˌeɪzoʊdaɪlˈeɪʃən", "vasoconstriction": "vˌeɪzoʊkənstɹˈɪkʃən",
+ "vasoconstrictor": "vˌeɪzoʊkənstɹˈɪktɚ",
  "ism": "ˌaɪˌɛsˈɛm",
  # --- Lecture 17: Blood (checked against Merriam-Webster Medical, US clinical) ---
  "hematopoiesis": "hˌiːmətoʊpɔɪˈiːsɪs", "hemocytoblast": "hˌiːməsˈaɪɾəblˌæst",
