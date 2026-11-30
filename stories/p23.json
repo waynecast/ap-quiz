@@ -1,0 +1,1024 @@
+{
+ "id": "p23",
+ "group": "prebrief",
+ "num": 23,
+ "title": "L23 · Digestive System I",
+ "subtitle": "Digestive functions, GI tract layers, mouth, pharynx, esophagus, stomach",
+ "lectures": "Lecture 23 · Tue 12/15",
+ "lecture_date": "2026-12-15",
+ "release": "2026-12-14T06:00:00-05:00",
+ "deck": "AP - 23 Digestive System I.pptx",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "lec": "Before class",
+   "title": "A client on your table",
+   "img": null,
+   "terms": [
+    "Just ate",
+    "Heartburn",
+    "Lying flat"
+   ],
+   "seg": "case",
+   "start": 0.4,
+   "tstart": 0.4,
+   "tend": 1.62,
+   "lines": [
+    {
+     "text": "Welcome to the pre-brief for Lecture 23: the digestive system, part one.",
+     "start": 2.32,
+     "end": 7.23
+    },
+    {
+     "text": "Picture a client who arrives straight from a big lunch. Ten minutes into lying face down, she mentions **heartburn**.",
+     "start": 7.68,
+     "end": 14.3
+    },
+    {
+     "text": "Tomorrow you'll learn which sphincter is supposed to keep stomach acid where it belongs, and how acidic that acid really is.",
+     "start": 14.75,
+     "end": 21.61
+    },
+    {
+     "text": "This lecture also sets up MA1's abdominal massage class the following week.",
+     "start": 22.06,
+     "end": 27.37
+    }
+   ],
+   "end": 28.47
+  },
+  {
+   "lec": "Today's map",
+   "title": "Today's map",
+   "img": null,
+   "terms": [
+    "Five functions",
+    "GI tract",
+    "Accessory organs",
+    "Four layers",
+    "Mouth to stomach"
+   ],
+   "seg": "map",
+   "slide": "2",
+   "start": 28.47,
+   "tstart": 28.47,
+   "tend": 29.32,
+   "lines": [
+    {
+     "text": "Here's the order your professor will follow.",
+     "start": 30.02,
+     "end": 32.03
+    },
+    {
+     "text": "The **five functions** of the digestive system.",
+     "start": 32.48,
+     "end": 35.05
+    },
+    {
+     "text": "The two divisions: the **GI tract** and the **accessory organs**.",
+     "start": 35.5,
+     "end": 39.23
+    },
+    {
+     "text": "The **four layers** of the GI tract wall.",
+     "start": 39.68,
+     "end": 42.0
+    },
+    {
+     "text": "Then the upper GI tract, organ by organ: **mouth**, pharynx, esophagus, and **stomach**.",
+     "start": 42.45,
+     "end": 48.1
+    }
+   ],
+   "end": 49.2
+  },
+  {
+   "lec": "Callbacks",
+   "title": "You already know this",
+   "img": null,
+   "terms": [
+    "L3 · Macromolecules",
+    "L5 · Epithelium",
+    "L6 · Serous membranes",
+    "L17 · B12"
+   ],
+   "seg": "callback",
+   "start": 49.2,
+   "tstart": 49.2,
+   "tend": 50.31,
+   "lines": [
+    {
+     "text": "Four ideas come back today.",
+     "start": 51.01,
+     "end": 52.63
+    },
+    {
+     "text": "**Lecture 3**: the **macromolecules**. Carbohydrates, proteins, and lipids, and the smaller units they break into. Digestion is that breakdown.",
+     "start": 53.08,
+     "end": 62.32
+    },
+    {
+     "text": "**Lecture 5**: **epithelium**. Stratified squamous for areas that take abuse, simple columnar for absorbing and secreting. Both line the GI tract.",
+     "start": 62.77,
+     "end": 72.92
+    },
+    {
+     "text": "**Lecture 6**: **serous membranes**, parietal and visceral. In the abdomen, it's called the peritoneum.",
+     "start": 73.37,
+     "end": 79.47,
+     "pron": [
+      [
+       "peritoneum",
+       "pair-ih-tuh-NEE-um"
+      ]
+     ]
+    },
+    {
+     "text": "**Lecture 17**: pernicious anemia, where the body can't absorb **B12**. Today you'll meet the stomach cells behind it.",
+     "start": 79.92,
+     "end": 87.55,
+     "pron": [
+      [
+       "anemia",
+       "uh-NEE-mee-uh"
+      ]
+     ]
+    }
+   ],
+   "end": 88.65
+  },
+  {
+   "lec": "L23 · Slide 4–6",
+   "title": "Five functions",
+   "img": "L23_07.jpg",
+   "terms": [
+    "Ingestion",
+    "Propulsion",
+    "Digestion",
+    "Absorption",
+    "Defecation"
+   ],
+   "seg": "core",
+   "slide": "4–6",
+   "start": 88.65,
+   "tstart": 88.65,
+   "tend": 89.66,
+   "lines": [
+    {
+     "text": "**Ingestion**: taking in food. That only happens in the mouth.",
+     "start": 90.36,
+     "end": 93.95
+    },
+    {
+     "text": "**Propulsion**: moving food along. Deglutition, or swallowing, is voluntary. **Peristalsis** is involuntary waves of muscle contraction that move food one way, from esophagus to anus.",
+     "start": 94.4,
+     "end": 107.0,
+     "pron": [
+      [
+       "deglutition",
+       "dee-gloo-TISH-un"
+      ],
+      [
+       "peristalsis",
+       "pair-ih-STAL-sis"
+      ]
+     ]
+    },
+    {
+     "text": "**Digestion**: breaking food down. Mechanical digestion, like chewing, churning, and segmentation, doesn't change the chemistry.",
+     "start": 107.45,
+     "end": 115.71
+    },
+    {
+     "text": "Chemical digestion uses enzymes or acid. Complex carbohydrates become glucose. Proteins become amino acids. Lipids become fatty acids and glycerol.",
+     "start": 116.16,
+     "end": 127.77
+    },
+    {
+     "text": "**Absorption**: moving nutrients, electrolytes, vitamins, and water into the blood or lymph, mostly in the small intestine.",
+     "start": 128.22,
+     "end": 135.88
+    },
+    {
+     "text": "**Defecation**: eliminating what's left. About 80 percent of it is bacteria.",
+     "start": 136.33,
+     "end": 141.16
+    }
+   ],
+   "end": 142.26
+  },
+  {
+   "lec": "L23 · Slide 9–12",
+   "title": "GI tract and accessory organs",
+   "img": "L23_10.jpg",
+   "terms": [
+    "Alimentary canal",
+    "Accessory organs",
+    "Liver · gallbladder · pancreas"
+   ],
+   "seg": "core",
+   "slide": "9–12",
+   "start": 142.26,
+   "tstart": 142.26,
+   "tend": 144.37,
+   "lines": [
+    {
+     "text": "The **alimentary canal**, or gastrointestinal tract, is one continuous hollow tube.",
+     "start": 145.07,
+     "end": 150.56,
+     "pron": [
+      [
+       "alimentary",
+       "al-ih-MEN-tuh-ree"
+      ]
+     ]
+    },
+    {
+     "text": "In order: oral cavity, pharynx, esophagus, stomach, small intestine, large intestine. It can perform all five functions.",
+     "start": 151.01,
+     "end": 159.66
+    },
+    {
+     "text": "**Accessory organs** only help with digestion, by sending secretions into the tract.",
+     "start": 160.11,
+     "end": 165.22
+    },
+    {
+     "text": "They include the teeth, tongue, and salivary glands, plus the three major ones: the **liver**, **gallbladder**, and **pancreas**.",
+     "start": 165.67,
+     "end": 172.54
+    }
+   ],
+   "end": 173.64
+  },
+  {
+   "lec": "L23 · Slide 14–15",
+   "title": "Layer 1: mucosa",
+   "img": "L23_15.jpg",
+   "terms": [
+    "Mucosa",
+    "Epithelium",
+    "Lamina propria",
+    "Muscularis mucosae"
+   ],
+   "seg": "core",
+   "slide": "14–15",
+   "start": 173.64,
+   "tstart": 173.64,
+   "tend": 175.23,
+   "lines": [
+    {
+     "text": "From the esophagus through the large intestine, the wall has four layers, inside out.",
+     "start": 175.93,
+     "end": 180.95
+    },
+    {
+     "text": "The **mucosa** lines the tract and touches the lumen.",
+     "start": 181.4,
+     "end": 184.29,
+     "pron": [
+      [
+       "mucosa",
+       "myoo-KOH-suh"
+      ]
+     ]
+    },
+    {
+     "text": "Its epithelium is either nonkeratinized stratified squamous, or simple columnar, depending on the organ.",
+     "start": 184.74,
+     "end": 191.65
+    },
+    {
+     "text": "Under that is the **lamina propria**, areolar connective tissue with nerves, blood vessels, and lymphatic vessels.",
+     "start": 192.1,
+     "end": 199.11,
+     "pron": [
+      [
+       "lamina propria",
+       "LAM-ih-nuh PROH-pree-uh"
+      ]
+     ]
+    },
+    {
+     "text": "And a thin layer of smooth muscle.",
+     "start": 199.56,
+     "end": 201.39
+    }
+   ],
+   "end": 202.49
+  },
+  {
+   "lec": "L23 · Slide 16–19",
+   "title": "Layers 2 and 3: submucosa and muscularis",
+   "img": "L23_19.jpg",
+   "terms": [
+    "Submucosa",
+    "Circular",
+    "Longitudinal",
+    "Oblique"
+   ],
+   "seg": "core",
+   "slide": "16–19",
+   "start": 202.49,
+   "tstart": 202.49,
+   "tend": 205.6,
+   "lines": [
+    {
+     "text": "The **submucosa** is areolar connective tissue housing nerves, large blood vessels, lymphatic vessels with MALT, and glands.",
+     "start": 206.3,
+     "end": 214.39,
+     "pron": [
+      [
+       "submucosa",
+       "sub-myoo-KOH-suh"
+      ]
+     ]
+    },
+    {
+     "text": "The **muscularis** is smooth muscle in two layers: inner **circular** and outer **longitudinal**. Its job is motility.",
+     "start": 214.84,
+     "end": 222.33,
+     "pron": [
+      [
+       "muscularis",
+       "mus-kyoo-LAIR-is"
+      ]
+     ]
+    },
+    {
+     "text": "The stomach adds a third, **oblique** layer to help churn food.",
+     "start": 222.78,
+     "end": 226.25
+    }
+   ],
+   "end": 227.35
+  },
+  {
+   "lec": "L23 · Slide 20–21",
+   "title": "Layer 4: adventitia or serosa",
+   "img": "L23_21.jpg",
+   "terms": [
+    "Adventitia",
+    "Serosa",
+    "Peritoneum"
+   ],
+   "seg": "core",
+   "slide": "20–21",
+   "start": 227.35,
+   "tstart": 227.35,
+   "tend": 229.9,
+   "lines": [
+    {
+     "text": "The outermost layer is the **adventitia**, areolar connective tissue.",
+     "start": 230.6,
+     "end": 234.86,
+     "pron": [
+      [
+       "adventitia",
+       "ad-ven-TISH-ee-uh"
+      ]
+     ]
+    },
+    {
+     "text": "Below the diaphragm it's called the **serosa**, because those organs are covered by the **peritoneum**, the serous membrane of the abdomen.",
+     "start": 235.31,
+     "end": 243.41,
+     "pron": [
+      [
+       "serosa",
+       "seh-ROH-suh"
+      ]
+     ]
+    },
+    {
+     "text": "The parietal peritoneum touches the abdominal wall. The visceral peritoneum touches the organ, and that's the serosa.",
+     "start": 243.86,
+     "end": 251.3
+    },
+    {
+     "text": "Serous fluid in the peritoneal cavity between them reduces friction.",
+     "start": 251.75,
+     "end": 255.86
+    }
+   ],
+   "end": 256.96
+  },
+  {
+   "lec": "L23 · Slide 23–25",
+   "title": "The oral cavity",
+   "img": "L23_25.jpg",
+   "terms": [
+    "Orbicularis oris",
+    "Buccinator",
+    "Hard palate",
+    "Soft palate",
+    "Uvula"
+   ],
+   "seg": "core",
+   "slide": "23–25",
+   "start": 256.96,
+   "tstart": 256.96,
+   "tend": 257.96,
+   "lines": [
+    {
+     "text": "The mouth is lined with stratified squamous epithelium.",
+     "start": 258.66,
+     "end": 262.07
+    },
+    {
+     "text": "The lips are the **orbicularis oris** muscle. The cheeks are the **buccinator** muscles, which hold food between the teeth.",
+     "start": 262.52,
+     "end": 269.71,
+     "pron": [
+      [
+       "orbicularis oris",
+       "or-bik-yoo-LAIR-is OR-is"
+      ],
+      [
+       "buccinator",
+       "BUK-sih-nay-ter"
+      ]
+     ]
+    },
+    {
+     "text": "The roof is the palate, the barrier between the nasal and oral cavities.",
+     "start": 270.16,
+     "end": 274.34
+    },
+    {
+     "text": "The **hard palate**, the front two thirds, is bone: the palatine bones and maxillae from Lecture 8.",
+     "start": 274.79,
+     "end": 280.93,
+     "pron": [
+      [
+       "palatine",
+       "PAL-uh-tyne"
+      ]
+     ]
+    },
+    {
+     "text": "The **soft palate** is the back third. Its **uvula** closes off the nasopharynx when you swallow.",
+     "start": 281.38,
+     "end": 286.77,
+     "pron": [
+      [
+       "uvula",
+       "YOO-vyoo-luh"
+      ],
+      [
+       "nasopharynx",
+       "nay-zoh-FAIR-inks"
+      ]
+     ]
+    },
+    {
+     "text": "The floor is the tongue, skeletal muscle that helps with digestion, swallowing, and taste.",
+     "start": 287.22,
+     "end": 292.38
+    }
+   ],
+   "end": 293.48
+  },
+  {
+   "lec": "L23 · Slide 26–29",
+   "title": "Chewing and saliva",
+   "img": "L23_28.jpg",
+   "terms": [
+    "Mastication",
+    "Salivary amylase",
+    "Parotid",
+    "Submandibular",
+    "Sublingual"
+   ],
+   "seg": "core",
+   "slide": "26–29",
+   "start": 293.48,
+   "tstart": 293.48,
+   "tend": 294.61,
+   "lines": [
+    {
+     "text": "The mouth does both kinds of digestion. Mechanical: **mastication**, or chewing, which increases the food's surface area.",
+     "start": 295.31,
+     "end": 303.02,
+     "pron": [
+      [
+       "mastication",
+       "mas-tih-KAY-shun"
+      ]
+     ]
+    },
+    {
+     "text": "Chemical: saliva, a mix of water, **salivary amylase**, mucin, and lysozyme. Amylase starts the digestion of carbohydrates.",
+     "start": 303.47,
+     "end": 312.49,
+     "pron": [
+      [
+       "amylase",
+       "AM-ih-lays"
+      ],
+      [
+       "lysozyme",
+       "LY-suh-zyme"
+      ]
+     ]
+    },
+    {
+     "text": "Saliva also moistens food into a ball called a bolus, cleans the mouth, and slows bacteria.",
+     "start": 312.94,
+     "end": 319.01
+    },
+    {
+     "text": "Intrinsic salivary glands inside the mouth release small amounts all the time. Extrinsic glands release most of it.",
+     "start": 319.46,
+     "end": 326.69
+    },
+    {
+     "text": "Three extrinsic pairs: **parotid**, **submandibular**, and **sublingual**. Mumps affects these glands.",
+     "start": 327.14,
+     "end": 332.88,
+     "pron": [
+      [
+       "parotid",
+       "puh-ROT-id"
+      ],
+      [
+       "submandibular",
+       "sub-man-DIB-yoo-ler"
+      ]
+     ]
+    }
+   ],
+   "end": 333.98
+  },
+  {
+   "lec": "L23 · Slide 30–31",
+   "title": "The pharynx",
+   "img": "L23_31.jpg",
+   "terms": [
+    "Nasopharynx",
+    "Oropharynx",
+    "Laryngopharynx"
+   ],
+   "seg": "core",
+   "slide": "30–31",
+   "start": 333.98,
+   "tstart": 333.98,
+   "tend": 334.79,
+   "lines": [
+    {
+     "text": "The **pharynx**, or throat, is a muscular passage for both air and food. Its walls are skeletal muscle, the pharyngeal constrictors.",
+     "start": 335.49,
+     "end": 344.06,
+     "pron": [
+      [
+       "pharyngeal",
+       "fuh-RIN-jee-ul"
+      ]
+     ]
+    },
+    {
+     "text": "Three sections, top to bottom: **nasopharynx**, **oropharynx**, and **laryngopharynx**.",
+     "start": 344.51,
+     "end": 349.66,
+     "pron": [
+      [
+       "oropharynx",
+       "or-oh-FAIR-inks"
+      ],
+      [
+       "laryngopharynx",
+       "luh-ring-goh-FAIR-inks"
+      ]
+     ]
+    }
+   ],
+   "end": 350.76
+  },
+  {
+   "lec": "L23 · Slide 32–33",
+   "title": "The esophagus",
+   "img": "L23_33.jpg",
+   "terms": [
+    "Esophageal hiatus",
+    "Hiatal hernia"
+   ],
+   "seg": "core",
+   "slide": "32–33",
+   "start": 350.76,
+   "tstart": 350.76,
+   "tend": 351.71,
+   "lines": [
+    {
+     "text": "The **esophagus**, or gullet, is the tube from the pharynx to the stomach.",
+     "start": 352.41,
+     "end": 356.41
+    },
+    {
+     "text": "It passes through the diaphragm at an opening called the **esophageal hiatus**.",
+     "start": 356.86,
+     "end": 361.5,
+     "pron": [
+      [
+       "hiatus",
+       "hy-AY-tus"
+      ]
+     ]
+    },
+    {
+     "text": "In a **hiatal hernia**, part of the stomach pushes up through that opening into the chest.",
+     "start": 361.95,
+     "end": 366.82
+    }
+   ],
+   "end": 367.92
+  },
+  {
+   "lec": "L23 · Slide 34–36",
+   "title": "The stomach: jobs and regions",
+   "img": "L23_36.jpg",
+   "terms": [
+    "3–4 liters",
+    "Chyme",
+    "Cardia",
+    "Fundus",
+    "Body",
+    "Pylorus"
+   ],
+   "seg": "core",
+   "slide": "34–36",
+   "start": 367.92,
+   "tstart": 367.92,
+   "tend": 369.81,
+   "lines": [
+    {
+     "text": "The stomach is a C-shaped sac in the upper left quadrant. It holds **3 to 4 liters**.",
+     "start": 370.51,
+     "end": 375.83
+    },
+    {
+     "text": "Mechanically, it churns food with gastric juice into a soupy mix called **chyme**.",
+     "start": 376.28,
+     "end": 381.02,
+     "pron": [
+      [
+       "chyme",
+       "kyme"
+      ]
+     ]
+    },
+    {
+     "text": "Chemically, gastric juice is hydrochloric acid, pepsin, intrinsic factor, and mucin. Pepsin, activated by the acid, starts protein digestion.",
+     "start": 381.47,
+     "end": 391.67
+    },
+    {
+     "text": "Four regions: the **cardia**, the narrow entry from the esophagus. The **fundus**, the dome above it. The **body**, the largest part. And the **pylorus**, the funnel that empties into the small intestine.",
+     "start": 392.12,
+     "end": 404.72,
+     "pron": [
+      [
+       "fundus",
+       "FUN-dus"
+      ],
+      [
+       "pylorus",
+       "py-LOR-us"
+      ]
+     ]
+    }
+   ],
+   "end": 405.82
+  },
+  {
+   "lec": "L23 · Slide 37–38",
+   "title": "Rugae and sphincters",
+   "img": "L23_38.jpg",
+   "terms": [
+    "Rugae",
+    "Cardiac sphincter",
+    "Pyloric sphincter"
+   ],
+   "seg": "core",
+   "slide": "37–38",
+   "start": 405.82,
+   "tstart": 405.82,
+   "tend": 407.08,
+   "lines": [
+    {
+     "text": "**Rugae** are folds in the stomach lining, visible only when it's empty. They let the stomach stretch.",
+     "start": 407.78,
+     "end": 413.79,
+     "pron": [
+      [
+       "rugae",
+       "ROO-jee"
+      ]
+     ]
+    },
+    {
+     "text": "**Sphincters** are thick rings of the circular muscle layer that control what moves forward and prevent backflow.",
+     "start": 414.24,
+     "end": 420.61
+    },
+    {
+     "text": "The **cardiac sphincter** sits between the esophagus and the stomach. That's the one behind heartburn.",
+     "start": 421.06,
+     "end": 426.72
+    },
+    {
+     "text": "The **pyloric sphincter** sits between the stomach and the small intestine.",
+     "start": 427.17,
+     "end": 431.2
+    }
+   ],
+   "end": 432.3
+  },
+  {
+   "lec": "L23 · Slide 39–42",
+   "title": "Gastric glands and their cells",
+   "img": "L23_40.jpg",
+   "terms": [
+    "Mucous cells",
+    "Parietal cells",
+    "Chief cells",
+    "G cells"
+   ],
+   "seg": "core",
+   "slide": "39–42",
+   "start": 432.3,
+   "tstart": 432.3,
+   "tend": 433.94,
+   "lines": [
+    {
+     "text": "The stomach is lined with simple columnar epithelium, replaced often because conditions are harsh.",
+     "start": 434.64,
+     "end": 440.76
+    },
+    {
+     "text": "**Gastric pits** lead down to gastric glands, which release gastric juice. Four cell types to know.",
+     "start": 441.21,
+     "end": 447.2
+    },
+    {
+     "text": "**Mucous cells** make mucus that protects against ulcers.",
+     "start": 447.65,
+     "end": 450.91
+    },
+    {
+     "text": "**Parietal cells** make hydrochloric acid, which keeps the stomach at a pH of 1.5 to 2.5, and intrinsic factor, needed to absorb B12. No intrinsic factor means pernicious anemia.",
+     "start": 451.36,
+     "end": 465.5
+    },
+    {
+     "text": "**Chief cells** make pepsinogen, which acid turns into active pepsin to break down protein.",
+     "start": 465.95,
+     "end": 471.32,
+     "pron": [
+      [
+       "pepsinogen",
+       "pep-SIN-uh-jen"
+      ]
+     ]
+    },
+    {
+     "text": "**G cells** are hormone cells. They release gastrin, which increases stomach motility and secretions.",
+     "start": 471.77,
+     "end": 478.18,
+     "pron": [
+      [
+       "gastrin",
+       "GAS-trin"
+      ]
+     ]
+    }
+   ],
+   "end": 479.28
+  },
+  {
+   "lec": "L23 · Slide 43–44",
+   "title": "Gastric emptying",
+   "img": null,
+   "terms": [
+    "Gastrin",
+    "CCK",
+    "Secretin",
+    "Carbs → protein → fat"
+   ],
+   "seg": "core",
+   "slide": "43–44",
+   "start": 479.28,
+   "tstart": 479.28,
+   "tend": 480.4,
+   "lines": [
+    {
+     "text": "Gastric emptying moves acidic chyme through the pyloric sphincter into the small intestine. Nerves and hormones regulate it.",
+     "start": 481.1,
+     "end": 488.91
+    },
+    {
+     "text": "**Gastrin**, from the stomach, speeds it up.",
+     "start": 489.36,
+     "end": 491.58
+    },
+    {
+     "text": "Two hormones from the small intestine slow it down. Cholecystokinin, or **CCK**, decreases stomach motility. **Secretin** decreases stomach secretions.",
+     "start": 492.03,
+     "end": 501.25,
+     "say": "Two hormones from the small intestine slow it down. Cholecystokinin decreases stomach motility. Secretin decreases stomach secretions.",
+     "pron": [
+      [
+       "cholecystokinin",
+       "koh-luh-sis-tuh-KY-nin"
+      ],
+      [
+       "secretin",
+       "sih-KREE-tin"
+      ]
+     ]
+    },
+    {
+     "text": "Food type matters too. Carbohydrates leave fastest, then protein. Fat leaves slowest, because it triggers cholecystokinin.",
+     "start": 501.7,
+     "end": 510.21
+    }
+   ],
+   "end": 511.31
+  },
+  {
+   "lec": "Beyond the slides",
+   "title": "On the table",
+   "img": null,
+   "terms": [
+    "After a meal",
+    "Abdominal massage",
+    "First trimester"
+   ],
+   "seg": "table",
+   "start": 511.31,
+   "tstart": 511.31,
+   "tend": 512.06,
+   "lines": [
+    {
+     "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
+     "start": 512.76,
+     "end": 518.7
+    },
+    {
+     "text": "A full stomach, a relaxed cardiac sphincter, and lying face down can add up to heartburn. If a client just ate, start them face up, or prop them comfortably.",
+     "start": 519.15,
+     "end": 529.21
+    },
+    {
+     "text": "MA1's abdominal massage class is coming up. Knowing the organs in each quadrant tells you what's under your hands. The stomach sits in the upper left.",
+     "start": 529.66,
+     "end": 539.49
+    },
+    {
+     "text": "And remember the pregnancy caution from MA1: no abdominal work in the first trimester.",
+     "start": 539.94,
+     "end": 545.75
+    }
+   ],
+   "end": 546.85
+  },
+  {
+   "lec": "After class",
+   "title": "Quick check",
+   "img": null,
+   "terms": [
+    "5 questions"
+   ],
+   "seg": "check",
+   "start": 546.85,
+   "tstart": 546.85,
+   "tend": 547.54,
+   "lines": [
+    {
+     "text": "Quick check. Answer out loud or in your head before the answer plays.",
+     "start": 548.24,
+     "end": 552.08
+    },
+    {
+     "text": "What's the involuntary, wavelike movement through the GI tract called?",
+     "start": 552.53,
+     "end": 556.67
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 557.12,
+     "end": 561.12
+    },
+    {
+     "text": "**Peristalsis.**",
+     "start": 561.12,
+     "end": 562.11
+    },
+    {
+     "text": "Name the four layers of the GI tract wall, inside out.",
+     "start": 562.56,
+     "end": 566.1
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 5.0,
+     "start": 566.55,
+     "end": 571.55
+    },
+    {
+     "text": "**Mucosa, submucosa, muscularis, adventitia or serosa.**",
+     "start": 571.55,
+     "end": 575.61
+    },
+    {
+     "text": "Which enzyme in saliva starts carbohydrate digestion?",
+     "start": 576.06,
+     "end": 579.64
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 580.09,
+     "end": 584.09
+    },
+    {
+     "text": "**Salivary amylase.**",
+     "start": 584.09,
+     "end": 585.35
+    },
+    {
+     "text": "Which stomach cells make hydrochloric acid and intrinsic factor?",
+     "start": 585.8,
+     "end": 589.65
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 590.1,
+     "end": 594.1
+    },
+    {
+     "text": "**Parietal cells.**",
+     "start": 594.1,
+     "end": 595.2
+    },
+    {
+     "text": "Which leaves the stomach slowest: carbs, protein, or fat?",
+     "start": 595.65,
+     "end": 599.19
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 599.64,
+     "end": 603.64
+    },
+    {
+     "text": "**Fat.**",
+     "start": 603.64,
+     "end": 604.18
+    }
+   ],
+   "end": 605.28
+  },
+  {
+   "lec": "After class",
+   "title": "Recap",
+   "img": null,
+   "terms": [
+    "5 functions",
+    "4 layers",
+    "Mouth → stomach"
+   ],
+   "seg": "recap",
+   "start": 605.28,
+   "tstart": 605.28,
+   "tend": 605.89,
+   "lines": [
+    {
+     "text": "Digestion has five functions: ingestion, propulsion, digestion, absorption, defecation.",
+     "start": 606.59,
+     "end": 612.97
+    },
+    {
+     "text": "The GI tract wall has four layers: mucosa, submucosa, muscularis, serosa.",
+     "start": 613.42,
+     "end": 619.19
+    },
+    {
+     "text": "The mouth starts carbohydrate digestion. The stomach churns food into chyme and starts protein digestion, with acid from parietal cells and pepsin from chief cells.",
+     "start": 619.64,
+     "end": 630.77
+    },
+    {
+     "text": "Next lecture, on Thursday: the small and large intestines, and the liver, gallbladder, and pancreas.",
+     "start": 631.22,
+     "end": 637.45
+    }
+   ],
+   "end": 638.55
+  }
+ ],
+ "duration": 638.55,
+ "audio": "stories/p23.mp3"
+}

@@ -66,6 +66,17 @@
   "lecture_date": "2026-12-11"
  },
  {
+  "id": "p23",
+  "group": "prebrief",
+  "num": 23,
+  "title": "L23 · Digestive System I",
+  "subtitle": "Digestive functions, GI tract layers, mouth, pharynx, esophagus, stomach",
+  "lectures": "Lecture 23 · Tue 12/15",
+  "duration": 638.55,
+  "release": "2026-12-14T06:00:00-05:00",
+  "lecture_date": "2026-12-15"
+ },
+ {
   "id": "calcium",
   "group": "thread",
   "num": 1,
