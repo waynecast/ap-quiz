@@ -154,6 +154,17 @@
   "lecture_date": "2027-01-12"
  },
  {
+  "id": "p31",
+  "group": "prebrief",
+  "num": 31,
+  "title": "L31 · Pregnancy",
+  "subtitle": "Fertilization, cleavage, implantation, placenta, development, labor and delivery",
+  "lectures": "Lecture 31 · Thu 1/14",
+  "duration": 541.09,
+  "release": "2027-01-13T06:00:00-05:00",
+  "lecture_date": "2027-01-14"
+ },
+ {
   "id": "calcium",
   "group": "thread",
   "num": 1,

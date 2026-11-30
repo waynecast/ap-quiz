@@ -1,0 +1,829 @@
+{
+ "id": "p31",
+ "group": "prebrief",
+ "num": 31,
+ "title": "L31 · Pregnancy",
+ "subtitle": "Fertilization, cleavage, implantation, placenta, development, labor and delivery",
+ "lectures": "Lecture 31 · Thu 1/14",
+ "lecture_date": "2027-01-14",
+ "release": "2027-01-13T06:00:00-05:00",
+ "deck": "AP - 31 Pregnancy.pptx",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "lec": "Before class",
+   "title": "A client on your table",
+   "img": null,
+   "terms": [
+    "20 weeks",
+    "Side-lying",
+    "Trimesters"
+   ],
+   "seg": "case",
+   "start": 0.4,
+   "tstart": 0.4,
+   "tend": 1.62,
+   "lines": [
+    {
+     "text": "Welcome to the pre-brief for Lecture 31: pregnancy.",
+     "start": 2.32,
+     "end": 5.8
+    },
+    {
+     "text": "Picture a client who's **20 weeks** pregnant. From MA1's pregnancy class, you already know she shouldn't lie face down, and you'd set her up **side-lying**.",
+     "start": 6.25,
+     "end": 15.7
+    },
+    {
+     "text": "Tomorrow's lecture is the anatomy behind those rules: what's developing week by week, and how the body supports it.",
+     "start": 16.15,
+     "end": 23.21
+    },
+    {
+     "text": "It's a short deck, 21 slides, so it's a good one to master.",
+     "start": 23.66,
+     "end": 27.36
+    }
+   ],
+   "end": 28.46
+  },
+  {
+   "lec": "Today's map",
+   "title": "Today's map",
+   "img": null,
+   "terms": [
+    "Fertilization",
+    "Cleavage",
+    "Implantation",
+    "Placenta",
+    "Labor"
+   ],
+   "seg": "map",
+   "slide": "2",
+   "start": 28.46,
+   "tstart": 28.46,
+   "tend": 29.31,
+   "lines": [
+    {
+     "text": "Here's the order your professor will follow.",
+     "start": 30.01,
+     "end": 32.02
+    },
+    {
+     "text": "The prenatal periods and vocabulary.",
+     "start": 32.47,
+     "end": 34.77
+    },
+    {
+     "text": "**Fertilization**, step by step.",
+     "start": 35.22,
+     "end": 37.15
+    },
+    {
+     "text": "**Cleavage**: zygote, morula, blastocyst.",
+     "start": 37.6,
+     "end": 40.37,
+     "pron": [
+      [
+       "zygote",
+       "ZY-goht"
+      ],
+      [
+       "morula",
+       "MOR-yoo-luh"
+      ],
+      [
+       "blastocyst",
+       "BLAS-toh-sist"
+      ]
+     ]
+    },
+    {
+     "text": "**Implantation**, the **placenta**, and the umbilical cord.",
+     "start": 40.82,
+     "end": 43.99
+    },
+    {
+     "text": "Development week by week, then the three stages of **labor**.",
+     "start": 44.44,
+     "end": 47.69
+    }
+   ],
+   "end": 48.79
+  },
+  {
+   "lec": "Callbacks",
+   "title": "You already know this",
+   "img": null,
+   "terms": [
+    "L30 · Ampulla & corpus luteum",
+    "L28 · hCG in urine",
+    "L1 · Positive feedback",
+    "L5 · Wharton's jelly"
+   ],
+   "seg": "callback",
+   "start": 48.79,
+   "tstart": 48.79,
+   "tend": 49.9,
+   "lines": [
+    {
+     "text": "Lots of earlier ideas come together today.",
+     "start": 50.6,
+     "end": 52.97
+    },
+    {
+     "text": "**Lecture 30**: fertilization happens in the **ampulla** of the uterine tube, and the **corpus luteum** makes progesterone.",
+     "start": 53.42,
+     "end": 60.75,
+     "pron": [
+      [
+       "corpus luteum",
+       "KOR-pus LOO-tee-um"
+      ]
+     ]
+    },
+    {
+     "text": "**Lecture 28**: the kidneys secrete hormones like **hCG** into urine. That's what pregnancy tests detect.",
+     "start": 61.2,
+     "end": 68.6
+    },
+    {
+     "text": "**Lecture 1**: childbirth is a classic **positive feedback** loop, with oxytocin making contractions stronger and stronger.",
+     "start": 69.05,
+     "end": 76.76
+    },
+    {
+     "text": "And **Lecture 5**: **Wharton's jelly**, the embryonic connective tissue that keeps the umbilical cord from kinking.",
+     "start": 77.21,
+     "end": 84.24
+    }
+   ],
+   "end": 85.34
+  },
+  {
+   "lec": "L31 · Slide 3–4",
+   "title": "Three prenatal periods",
+   "img": null,
+   "terms": [
+    "Pre-embryonic",
+    "Embryonic",
+    "Fetal",
+    "Zygote · embryo · fetus"
+   ],
+   "seg": "core",
+   "slide": "3–4",
+   "start": 85.34,
+   "tstart": 85.34,
+   "tend": 86.72,
+   "lines": [
+    {
+     "text": "The prenatal period runs from fertilization to birth, in three phases.",
+     "start": 87.42,
+     "end": 91.9
+    },
+    {
+     "text": "**Pre-embryonic**: the first 2 weeks, from zygote to blastocyst.",
+     "start": 92.35,
+     "end": 96.11
+    },
+    {
+     "text": "**Embryonic**: weeks 3 through 8.",
+     "start": 96.56,
+     "end": 98.64
+    },
+    {
+     "text": "**Fetal**: the remaining 30 weeks.",
+     "start": 99.09,
+     "end": 100.99
+    },
+    {
+     "text": "A **zygote** is the single fertilized cell, with 46 chromosomes. An **embryo** is the term from the first division through the first trimester. A **fetus** is the term from then until delivery.",
+     "start": 101.44,
+     "end": 113.85
+    }
+   ],
+   "end": 114.95
+  },
+  {
+   "lec": "L31 · Slide 5",
+   "title": "Timing and capacitation",
+   "img": null,
+   "terms": [
+    "Oocyte: 24 hours",
+    "Sperm: 3–4 days",
+    "Capacitation"
+   ],
+   "seg": "core",
+   "slide": "5",
+   "start": 114.95,
+   "tstart": 114.95,
+   "tend": 116.43,
+   "lines": [
+    {
+     "text": "Fertilization, also called amphimixis, fuses a secondary oocyte and a sperm in the uterine tube to make a diploid zygote.",
+     "start": 117.13,
+     "end": 125.42,
+     "pron": [
+      [
+       "amphimixis",
+       "am-fih-MIK-sis"
+      ],
+      [
+       "oocyte",
+       "OH-uh-site"
+      ],
+      [
+       "diploid",
+       "DIP-loyd"
+      ]
+     ]
+    },
+    {
+     "text": "Timing matters. The oocyte is viable for only **24 hours** after ovulation. Sperm stay viable **3 to 4 days**.",
+     "start": 125.87,
+     "end": 134.05
+    },
+    {
+     "text": "**Capacitation** is a change to the sperm's acrosome that lets it fertilize the egg. It takes a few hours, inside the female reproductive tract.",
+     "start": 134.5,
+     "end": 143.93,
+     "pron": [
+      [
+       "capacitation",
+       "kuh-pas-ih-TAY-shun"
+      ],
+      [
+       "acrosome",
+       "AK-roh-sohm"
+      ]
+     ]
+    }
+   ],
+   "end": 145.03
+  },
+  {
+   "lec": "L31 · Slide 6",
+   "title": "Three steps of fertilization",
+   "img": null,
+   "terms": [
+    "Corona radiata",
+    "Zona pellucida",
+    "Fusion",
+    "No polyspermy"
+   ],
+   "seg": "core",
+   "slide": "6",
+   "start": 145.03,
+   "tstart": 145.03,
+   "tend": 146.63,
+   "lines": [
+    {
+     "text": "Step one: sperm swim through the **corona radiata**, the layer of cells around the egg.",
+     "start": 147.33,
+     "end": 152.6,
+     "pron": [
+      [
+       "corona radiata",
+       "kuh-ROH-nuh ray-dee-AH-tuh"
+      ]
+     ]
+    },
+    {
+     "text": "Step two: acrosome enzymes digest the **zona pellucida**. Only one sperm gets through, and the egg immediately blocks any others. That block prevents polyspermy.",
+     "start": 153.05,
+     "end": 163.97,
+     "pron": [
+      [
+       "zona pellucida",
+       "ZOH-nuh peh-LOO-sih-duh"
+      ]
+     ]
+    },
+    {
+     "text": "Step three: the membranes and nuclei of egg and sperm **fuse**, making a zygote with 46 chromosomes.",
+     "start": 164.42,
+     "end": 171.12
+    }
+   ],
+   "end": 172.22
+  },
+  {
+   "lec": "L31 · Slide 7",
+   "title": "Cleavage",
+   "img": null,
+   "terms": [
+    "Mitosis",
+    "Morula · 16 cells",
+    "Blastocyst"
+   ],
+   "seg": "core",
+   "slide": "7",
+   "start": 172.22,
+   "tstart": 172.22,
+   "tend": 172.87,
+   "lines": [
+    {
+     "text": "**Cleavage** is a series of mitotic divisions. The cell count goes up, but the overall size doesn't.",
+     "start": 173.57,
+     "end": 179.69
+    },
+    {
+     "text": "Zygote, 2 cells, 4 cells, 8 cells, then the **morula**, a ball of 16 cells, which finishes its trip down the tube into the uterus.",
+     "start": 180.14,
+     "end": 189.05
+    },
+    {
+     "text": "The morula becomes a **blastocyst**, a ball of cells around a fluid-filled cavity. That's what implants.",
+     "start": 189.5,
+     "end": 195.67
+    }
+   ],
+   "end": 196.77
+  },
+  {
+   "lec": "L31 · Slide 8",
+   "title": "The blastocyst",
+   "img": null,
+   "terms": [
+    "Trophoblast",
+    "hCG",
+    "Inner cell mass",
+    "Germ layers"
+   ],
+   "seg": "core",
+   "slide": "8",
+   "start": 196.77,
+   "tstart": 196.77,
+   "tend": 197.75,
+   "lines": [
+    {
+     "text": "The blastocyst has two parts.",
+     "start": 198.45,
+     "end": 200.11
+    },
+    {
+     "text": "The **trophoblast** is the outer ring of cells. It becomes the fetal part of the placenta.",
+     "start": 200.56,
+     "end": 205.87,
+     "pron": [
+      [
+       "trophoblast",
+       "TROH-foh-blast"
+      ]
+     ]
+    },
+    {
+     "text": "It secretes human chorionic gonadotropin, **hCG**, which keeps the corpus luteum alive through the first trimester. That's the hormone pregnancy tests look for.",
+     "start": 206.32,
+     "end": 217.07
+    },
+    {
+     "text": "The **inner cell mass** is a tight cluster on one side. It can become any tissue, through three germ layers: ectoderm, endoderm, and mesoderm.",
+     "start": 217.52,
+     "end": 226.47
+    }
+   ],
+   "end": 227.57
+  },
+  {
+   "lec": "L31 · Slide 9–10",
+   "title": "Implantation",
+   "img": null,
+   "terms": [
+    "Day 7 to day 14",
+    "Endometrium"
+   ],
+   "seg": "core",
+   "slide": "9–10",
+   "start": 227.57,
+   "tstart": 227.57,
+   "tend": 228.55,
+   "lines": [
+    {
+     "text": "**Implantation** is the blastocyst burrowing into the endometrium.",
+     "start": 229.25,
+     "end": 233.15,
+     "pron": [
+      [
+       "endometrium",
+       "en-doh-MEE-tree-um"
+      ]
+     ]
+    },
+    {
+     "text": "It begins about **day 7** after ovulation and is complete by **day 14**, right when the next period would have started.",
+     "start": 233.6,
+     "end": 240.79
+    }
+   ],
+   "end": 241.89
+  },
+  {
+   "lec": "L31 · Slide 11",
+   "title": "The placenta",
+   "img": null,
+   "terms": [
+    "Exchange",
+    "Antibodies",
+    "Estrogen & progesterone",
+    "Fetal + maternal parts"
+   ],
+   "seg": "core",
+   "slide": "11",
+   "start": 241.89,
+   "tstart": 241.89,
+   "tend": 242.82,
+   "lines": [
+    {
+     "text": "The **placenta** connects the embryo or fetus to the mother.",
+     "start": 243.52,
+     "end": 246.67
+    },
+    {
+     "text": "It exchanges nutrients, gases, and wastes between maternal and fetal blood, without the two blood supplies mixing.",
+     "start": 247.12,
+     "end": 254.19
+    },
+    {
+     "text": "It passes maternal antibodies to the fetus. That's natural passive immunity from Lecture 22.",
+     "start": 254.64,
+     "end": 260.79
+    },
+    {
+     "text": "And it makes estrogen and progesterone to maintain the uterine lining.",
+     "start": 261.24,
+     "end": 265.38
+    },
+    {
+     "text": "Its fetal part comes from the trophoblast. Its maternal part is the endometrium's functional layer.",
+     "start": 265.83,
+     "end": 271.98
+    }
+   ],
+   "end": 273.08
+  },
+  {
+   "lec": "L31 · Slide 12–13",
+   "title": "The umbilical cord",
+   "img": "L31_13.jpg",
+   "terms": [
+    "Wharton's jelly",
+    "2 arteries",
+    "1 vein"
+   ],
+   "seg": "core",
+   "slide": "12–13",
+   "start": 273.08,
+   "tstart": 273.08,
+   "tend": 274.27,
+   "lines": [
+    {
+     "text": "The **umbilical cord** connects baby to placenta.",
+     "start": 274.97,
+     "end": 277.81
+    },
+    {
+     "text": "It's filled with **Wharton's jelly**, and carries three vessels.",
+     "start": 278.26,
+     "end": 281.39
+    },
+    {
+     "text": "**Two umbilical arteries** carry oxygen-poor blood away from the fetus, to the placenta.",
+     "start": 281.84,
+     "end": 287.25
+    },
+    {
+     "text": "**One umbilical vein** carries oxygen-rich blood to the fetus.",
+     "start": 287.7,
+     "end": 291.57
+    },
+    {
+     "text": "Same rule as the pulmonary vessels: arteries go away from the heart, veins go toward it, whatever the oxygen level.",
+     "start": 292.02,
+     "end": 299.68
+    }
+   ],
+   "end": 300.78
+  },
+  {
+   "lec": "L31 · Slide 14–15",
+   "title": "Development week by week",
+   "img": "L31_15.jpg",
+   "terms": [
+    "Week 3: germ layers",
+    "Week 8: organ systems",
+    "Weeks 21–38: weight gain"
+   ],
+   "seg": "core",
+   "slide": "14–15",
+   "start": 300.78,
+   "tstart": 300.78,
+   "tend": 302.23,
+   "lines": [
+    {
+     "text": "**Week 3**: the three primary germ layers form.",
+     "start": 302.93,
+     "end": 305.61
+    },
+    {
+     "text": "**Week 4**: the basic body plan and limb buds.",
+     "start": 306.06,
+     "end": 308.82
+    },
+    {
+     "text": "**Weeks 5 to 8**: the head enlarges, eyes, ears, and nose appear, and all major organ systems form by the end of week 8, though they may not work yet.",
+     "start": 309.27,
+     "end": 319.33
+    },
+    {
+     "text": "**Weeks 9 to 12**: nerves and muscles coordinate, permanent kidneys and reproductive organs develop, and the brain enlarges.",
+     "start": 319.78,
+     "end": 328.02
+    },
+    {
+     "text": "**Weeks 13 to 16**: rapid growth, body becomes proportionate. **Weeks 17 to 20**: movements grow stronger.",
+     "start": 328.47,
+     "end": 336.33
+    },
+    {
+     "text": "**Weeks 21 to 38**: major weight gain, eyebrows and lashes, eyelids open, and blood cells start forming in the marrow.",
+     "start": 336.78,
+     "end": 344.96
+    }
+   ],
+   "end": 346.06
+  },
+  {
+   "lec": "L31 · Slide 16–19",
+   "title": "Three stages of labor",
+   "img": null,
+   "terms": [
+    "Dilation",
+    "Expulsion",
+    "Placental"
+   ],
+   "seg": "core",
+   "slide": "16–19",
+   "start": 346.06,
+   "tstart": 346.06,
+   "tend": 347.44,
+   "lines": [
+    {
+     "text": "Labor, or **parturition**, expels the fetus and placenta. Full term is 38 weeks.",
+     "start": 348.14,
+     "end": 354.06,
+     "pron": [
+      [
+       "parturition",
+       "par-choo-RISH-un"
+      ]
+     ]
+    },
+    {
+     "text": "**Dilation stage**: from regular contractions until the cervix is dilated to **10 centimeters**. It's the longest and most variable stage: 8 to 24 hours for a first birth, 4 to 12 hours after that.",
+     "start": 354.51,
+     "end": 368.34
+    },
+    {
+     "text": "**Expulsion stage**: from full dilation until the baby is delivered, 30 minutes to several hours.",
+     "start": 368.79,
+     "end": 375.0
+    },
+    {
+     "text": "**Placental stage**: the uterus keeps contracting to push out the placenta, the afterbirth. About 30 minutes. Nurses often massage the abdomen to help.",
+     "start": 375.45,
+     "end": 385.21
+    }
+   ],
+   "end": 386.31
+  },
+  {
+   "lec": "L31 · Slide 20–21",
+   "title": "After birth, and pathologies",
+   "img": null,
+   "terms": [
+    "Neonate",
+    "Infant",
+    "Ectopic pregnancy",
+    "Teratogens"
+   ],
+   "seg": "core",
+   "slide": "20–21",
+   "start": 386.31,
+   "tstart": 386.31,
+   "tend": 388.05,
+   "lines": [
+    {
+     "text": "Postnatal terms: a **neonate** is a newborn, through the first 4 weeks. An **infant** is the first month through the first year. A child runs from age one to puberty. An adolescent, from puberty to adulthood.",
+     "start": 388.75,
+     "end": 402.31
+    },
+    {
+     "text": "An **ectopic pregnancy** implants anywhere outside the uterus, usually in a uterine tube. It's deadly if untreated.",
+     "start": 402.76,
+     "end": 410.2
+    },
+    {
+     "text": "**Teratogens** are things that can cause birth defects: alcohol, some viruses and bacteria, and radiation.",
+     "start": 410.65,
+     "end": 417.66,
+     "pron": [
+      [
+       "teratogen",
+       "tuh-RAT-uh-jen"
+      ]
+     ]
+    }
+   ],
+   "end": 418.76
+  },
+  {
+   "lec": "Beyond the slides",
+   "title": "On the table",
+   "img": null,
+   "terms": [
+    "First trimester",
+    "No prone after 18 weeks",
+    "Left side-lying"
+   ],
+   "seg": "table",
+   "start": 418.76,
+   "tstart": 418.76,
+   "tend": 419.51,
+   "lines": [
+    {
+     "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
+     "start": 420.21,
+     "end": 426.16
+    },
+    {
+     "text": "MA1's pregnancy rules line up with today's timeline. In the first trimester, when every organ system is forming, avoid abdominal work and deep work on the low back and sacrum.",
+     "start": 426.61,
+     "end": 438.69
+    },
+    {
+     "text": "No face-down positioning after 18 weeks. Use side-lying, or supine propped up at 30 degrees.",
+     "start": 439.14,
+     "end": 445.61
+    },
+    {
+     "text": "In the third trimester, favor the left side.",
+     "start": 446.06,
+     "end": 448.55
+    },
+    {
+     "text": "And watch for complications from MA1, like preeclampsia and gestational diabetes. Those need medical clearance.",
+     "start": 449.0,
+     "end": 457.02
+    }
+   ],
+   "end": 458.12
+  },
+  {
+   "lec": "After class",
+   "title": "Quick check",
+   "img": null,
+   "terms": [
+    "5 questions"
+   ],
+   "seg": "check",
+   "start": 458.12,
+   "tstart": 458.12,
+   "tend": 458.82,
+   "lines": [
+    {
+     "text": "Quick check. Answer out loud or in your head before the answer plays.",
+     "start": 459.52,
+     "end": 463.36
+    },
+    {
+     "text": "How long is an oocyte viable after ovulation?",
+     "start": 463.81,
+     "end": 466.66
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 467.11,
+     "end": 471.11
+    },
+    {
+     "text": "**About 24 hours.**",
+     "start": 471.11,
+     "end": 472.49
+    },
+    {
+     "text": "What's a ball of 16 cells called?",
+     "start": 472.94,
+     "end": 474.83
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 475.28,
+     "end": 479.28
+    },
+    {
+     "text": "**A morula.**",
+     "start": 479.28,
+     "end": 480.01
+    },
+    {
+     "text": "Which part of the blastocyst secretes hCG?",
+     "start": 480.46,
+     "end": 483.16
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 483.61,
+     "end": 487.61
+    },
+    {
+     "text": "**The trophoblast.**",
+     "start": 487.61,
+     "end": 488.6
+    },
+    {
+     "text": "How many umbilical arteries are there, and what do they carry?",
+     "start": 489.05,
+     "end": 492.3
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 492.75,
+     "end": 496.75
+    },
+    {
+     "text": "**Two**, carrying oxygen-poor blood away from the fetus.",
+     "start": 496.75,
+     "end": 499.86
+    },
+    {
+     "text": "Which stage of labor is the longest?",
+     "start": 500.31,
+     "end": 502.22
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 502.67,
+     "end": 506.67
+    },
+    {
+     "text": "**The dilation stage.**",
+     "start": 506.67,
+     "end": 507.99
+    }
+   ],
+   "end": 509.09
+  },
+  {
+   "lec": "After class",
+   "title": "Recap",
+   "img": null,
+   "terms": [
+    "Fertilize",
+    "Divide",
+    "Implant",
+    "Develop",
+    "Deliver"
+   ],
+   "seg": "recap",
+   "start": 509.09,
+   "tstart": 509.09,
+   "tend": 509.69,
+   "lines": [
+    {
+     "text": "Fertilization happens in the uterine tube: through the corona radiata and zona pellucida, then fusion into a zygote.",
+     "start": 510.39,
+     "end": 518.26
+    },
+    {
+     "text": "Cleavage makes a morula, then a blastocyst, which implants between day 7 and day 14.",
+     "start": 518.71,
+     "end": 524.47
+    },
+    {
+     "text": "The trophoblast forms the placenta and makes hCG. The inner cell mass becomes the baby.",
+     "start": 524.92,
+     "end": 530.8
+    },
+    {
+     "text": "Labor runs through dilation, expulsion, and the placental stage.",
+     "start": 531.25,
+     "end": 535.39
+    },
+    {
+     "text": "Next lecture, on Friday: genetics. And Quiz 9 that same day.",
+     "start": 535.84,
+     "end": 539.99
+    }
+   ],
+   "end": 541.09
+  }
+ ],
+ "duration": 541.09,
+ "audio": "stories/p31.mp3"
+}
