@@ -1,0 +1,1065 @@
+{
+ "id": "p21",
+ "group": "prebrief",
+ "num": 21,
+ "title": "L21 · Blood Vessels",
+ "subtitle": "Vessel layers, arteries, veins, capillaries, and a head-to-toe tour of the major vessels",
+ "lectures": "Lecture 21 · Thu 12/10",
+ "lecture_date": "2026-12-10",
+ "release": "2026-12-09T06:00:00-05:00",
+ "deck": "AP - 21 Blood Vessels.pptx",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "lec": "Before class",
+   "title": "A client on your table",
+   "img": null,
+   "terms": [
+    "Back of the knee",
+    "Neck",
+    "Inner arm"
+   ],
+   "seg": "case",
+   "start": 0.4,
+   "tstart": 0.4,
+   "tend": 1.62,
+   "lines": [
+    {
+     "text": "Welcome to the pre-brief for Lecture 21: blood vessels.",
+     "start": 2.32,
+     "end": 5.98
+    },
+    {
+     "text": "Think about the places MA1 told you to work gently: the **back of the knee**, the front of the **neck**, the **inner arm**.",
+     "start": 6.43,
+     "end": 13.05
+    },
+    {
+     "text": "Tomorrow's lecture names the big vessels running through each of those spots.",
+     "start": 13.5,
+     "end": 17.94
+    },
+    {
+     "text": "This deck is long, 110 slides, and most of it is a map of named arteries and veins. This episode walks that map head to toe so the names feel familiar in class.",
+     "start": 18.39,
+     "end": 29.7
+    }
+   ],
+   "end": 30.8
+  },
+  {
+   "lec": "Today's map",
+   "title": "Today's map",
+   "img": null,
+   "terms": [
+    "Tunics",
+    "Arteries",
+    "Veins",
+    "Capillaries",
+    "Major vessels"
+   ],
+   "seg": "map",
+   "slide": "2",
+   "start": 30.8,
+   "tstart": 30.8,
+   "tend": 31.64,
+   "lines": [
+    {
+     "text": "Here's the order your professor will follow.",
+     "start": 32.34,
+     "end": 34.36
+    },
+    {
+     "text": "The three layers, or **tunics**, of a vessel wall.",
+     "start": 34.81,
+     "end": 37.25
+    },
+    {
+     "text": "The three vessel types: **arteries**, **veins**, and **capillaries**.",
+     "start": 37.7,
+     "end": 41.09
+    },
+    {
+     "text": "Then the **major vessels**, region by region: head and neck, upper limb, thorax, abdomen, lower limb. For each region, arteries first, then veins.",
+     "start": 41.54,
+     "end": 50.6
+    },
+    {
+     "text": "Listen for the pattern: veins mostly retrace the arteries in reverse, with a few special veins of their own.",
+     "start": 51.05,
+     "end": 57.86
+    }
+   ],
+   "end": 58.96
+  },
+  {
+   "lec": "Callbacks",
+   "title": "You already know this",
+   "img": null,
+   "terms": [
+    "L5 · Simple squamous",
+    "L13 · Smooth muscle",
+    "L18 · Coronary vessels",
+    "L20 · Vessel diameter"
+   ],
+   "seg": "callback",
+   "start": 58.96,
+   "tstart": 58.96,
+   "tend": 60.07,
+   "lines": [
+    {
+     "text": "Four ideas come back today.",
+     "start": 60.77,
+     "end": 62.39
+    },
+    {
+     "text": "**Lecture 5**: **simple squamous** epithelium, one layer of flat cells. It lines every vessel and makes up capillaries.",
+     "start": 62.84,
+     "end": 70.51
+    },
+    {
+     "text": "**Lecture 13**: **smooth muscle**, involuntary. It's what lets vessels constrict and dilate.",
+     "start": 70.96,
+     "end": 76.65
+    },
+    {
+     "text": "**Lecture 18**: the **coronary arteries**, the first branches of the aorta. They show up again here.",
+     "start": 77.1,
+     "end": 83.03
+    },
+    {
+     "text": "**Lecture 20**: changing **vessel diameter** is the main way the body controls blood pressure. Today you'll see which layer does it.",
+     "start": 83.48,
+     "end": 91.34
+    }
+   ],
+   "end": 92.44
+  },
+  {
+   "lec": "L21 · Slide 4–8",
+   "title": "Three tunics",
+   "img": "L21_008.jpg",
+   "terms": [
+    "Tunica intima",
+    "Tunica media",
+    "Tunica externa",
+    "Lumen"
+   ],
+   "seg": "core",
+   "slide": "4–8",
+   "start": 92.44,
+   "tstart": 92.44,
+   "tend": 93.3,
+   "lines": [
+    {
+     "text": "The **lumen** is the space inside a vessel where blood flows. Three layers surround it.",
+     "start": 94.0,
+     "end": 98.75
+    },
+    {
+     "text": "**Tunica intima**, the innermost layer, touches the blood. It's endothelium, simple squamous epithelium, continuous with the endocardium of the heart.",
+     "start": 99.2,
+     "end": 108.87,
+     "pron": [
+      [
+       "tunica intima",
+       "TOO-nih-kuh IN-tih-muh"
+      ],
+      [
+       "endocardium",
+       "en-doh-KAR-dee-um"
+      ]
+     ]
+    },
+    {
+     "text": "**Tunica media**, the middle layer, is the thickest, and thicker in arteries than veins. It's smooth muscle and elastic fibers, which allow vasoconstriction and vasodilation.",
+     "start": 109.32,
+     "end": 120.45,
+     "pron": [
+      [
+       "tunica media",
+       "TOO-nih-kuh MEE-dee-uh"
+      ]
+     ]
+    },
+    {
+     "text": "**Tunica externa**, also called the tunica adventitia, is the outer layer of areolar connective tissue. It anchors the vessel to nearby structures.",
+     "start": 120.9,
+     "end": 130.76,
+     "pron": [
+      [
+       "tunica externa",
+       "TOO-nih-kuh ek-STER-nuh"
+      ],
+      [
+       "adventitia",
+       "ad-ven-TISH-ee-uh"
+      ]
+     ]
+    }
+   ],
+   "end": 131.86
+  },
+  {
+   "lec": "L21 · Slide 10–16",
+   "title": "Arteries",
+   "img": "L21_016.jpg",
+   "terms": [
+    "Away from heart",
+    "Elastic",
+    "Muscular",
+    "Arterioles"
+   ],
+   "seg": "core",
+   "slide": "10–16",
+   "start": 131.86,
+   "tstart": 131.86,
+   "tend": 132.57,
+   "lines": [
+    {
+     "text": "**Arteries** carry blood **away from the heart**, usually oxygen-rich. The exception, from Lecture 18: the pulmonary arteries.",
+     "start": 133.27,
+     "end": 141.17
+    },
+    {
+     "text": "They're high pressure and thick walled, with lots of tunica media, and no valves.",
+     "start": 141.62,
+     "end": 146.36
+    },
+    {
+     "text": "**Elastic** arteries, the conducting arteries, are the largest: the aorta and pulmonary trunk. Their elastic fibers are responsible for the pulse.",
+     "start": 146.81,
+     "end": 155.84
+    },
+    {
+     "text": "**Muscular** arteries, the distributing arteries, are medium sized, like the carotid, brachial, and femoral. Extra smooth muscle makes them best at constricting and dilating.",
+     "start": 156.29,
+     "end": 167.34
+    },
+    {
+     "text": "**Arterioles** are the smallest and aren't named. They lead to capillaries and play a big role in regulating blood pressure.",
+     "start": 167.79,
+     "end": 174.87,
+     "pron": [
+      [
+       "arteriole",
+       "ar-TEER-ee-ohl"
+      ]
+     ]
+    }
+   ],
+   "end": 175.97
+  },
+  {
+   "lec": "L21 · Slide 17–20",
+   "title": "Veins, and arteries versus veins",
+   "img": "L21_019.jpg",
+   "terms": [
+    "Toward heart",
+    "Valves",
+    "Tunica externa",
+    "Venules"
+   ],
+   "seg": "core",
+   "slide": "17–20",
+   "start": 175.97,
+   "tstart": 175.97,
+   "tend": 178.06,
+   "lines": [
+    {
+     "text": "**Veins** carry blood back **toward the heart**, usually oxygen-poor. The exception: the pulmonary veins.",
+     "start": 178.76,
+     "end": 185.2
+    },
+    {
+     "text": "They're low pressure and thin walled, with almost no tunica media and a lot of tunica externa.",
+     "start": 185.65,
+     "end": 191.51
+    },
+    {
+     "text": "And they have **valves**, similar to the heart's semilunar valves, to keep low-pressure blood from flowing backward.",
+     "start": 191.96,
+     "end": 197.99,
+     "pron": [
+      [
+       "semilunar",
+       "sem-ee-LOO-ner"
+      ]
+     ]
+    },
+    {
+     "text": "**Venules** are the smallest veins. They drain the capillaries and merge into veins.",
+     "start": 198.44,
+     "end": 203.2,
+     "pron": [
+      [
+       "venule",
+       "VEN-yool"
+      ]
+     ]
+    },
+    {
+     "text": "The comparison table: arteries have a thick tunica media, high pressure, and no valves. Veins have a thick tunica externa, low pressure, and valves.",
+     "start": 203.65,
+     "end": 213.42
+    }
+   ],
+   "end": 214.52
+  },
+  {
+   "lec": "L21 · Slide 21–25",
+   "title": "Capillaries and capillary beds",
+   "img": "L21_025.jpg",
+   "terms": [
+    "Continuous",
+    "Fenestrated",
+    "Sinusoidal",
+    "Vascular shunt"
+   ],
+   "seg": "core",
+   "slide": "21–25",
+   "start": 214.52,
+   "tstart": 214.52,
+   "tend": 216.29,
+   "lines": [
+    {
+     "text": "**Capillaries** are where exchange happens: gases and nutrients pass between blood and tissue.",
+     "start": 216.99,
+     "end": 222.52
+    },
+    {
+     "text": "They're the smallest vessels, connecting arterioles to venules, and they're just one layer of endothelium. Tunica intima only.",
+     "start": 222.97,
+     "end": 231.26
+    },
+    {
+     "text": "**Continuous** capillaries are the most common, with a complete lining.",
+     "start": 231.71,
+     "end": 235.26
+    },
+    {
+     "text": "**Fenestrated** capillaries have thin spots, or pores, found in places like the small intestine and kidneys.",
+     "start": 235.71,
+     "end": 242.34,
+     "pron": [
+      [
+       "fenestrated",
+       "FEN-eh-stray-tid"
+      ]
+     ]
+    },
+    {
+     "text": "**Sinusoidal** capillaries, also called discontinuous, have large gaps and an incomplete basement membrane.",
+     "start": 242.79,
+     "end": 249.61,
+     "pron": [
+      [
+       "sinusoidal",
+       "sy-nuh-SOY-dul"
+      ]
+     ]
+    },
+    {
+     "text": "Capillaries work in beds. A **vascular shunt** connects the arteriole straight to the venule, and the true capillaries do the exchange.",
+     "start": 250.06,
+     "end": 258.09
+    }
+   ],
+   "end": 259.19
+  },
+  {
+   "lec": "L21 · Slide 27–33",
+   "title": "The aorta and the aortic arch",
+   "img": "L21_030.jpg",
+   "terms": [
+    "Ascending aorta",
+    "Brachiocephalic trunk",
+    "Common carotid",
+    "Subclavian"
+   ],
+   "seg": "core",
+   "slide": "27–33",
+   "start": 259.19,
+   "tstart": 259.19,
+   "tend": 261.26,
+   "lines": [
+    {
+     "text": "Now the tour. Blood leaves the left ventricle in the **ascending aorta**, whose only branches are the coronary arteries.",
+     "start": 261.96,
+     "end": 269.42
+    },
+    {
+     "text": "The aorta curves left into the **aortic arch**, which has three branches.",
+     "start": 269.87,
+     "end": 274.13
+    },
+    {
+     "text": "First, the **brachiocephalic trunk**, which splits into the right common carotid and right subclavian arteries.",
+     "start": 274.58,
+     "end": 281.34,
+     "pron": [
+      [
+       "brachiocephalic",
+       "bray-kee-oh-seh-FAL-ik"
+      ],
+      [
+       "subclavian",
+       "sub-KLAY-vee-un"
+      ]
+     ]
+    },
+    {
+     "text": "Second, the left **common carotid**. Third, the left **subclavian**.",
+     "start": 281.79,
+     "end": 285.87
+    },
+    {
+     "text": "So the right side's carotid and subclavian come off the brachiocephalic trunk, and the left side's come straight off the arch.",
+     "start": 286.32,
+     "end": 293.71
+    }
+   ],
+   "end": 294.81
+  },
+  {
+   "lec": "L21 · Slide 35–39",
+   "title": "Head and neck arteries",
+   "img": "L21_039.jpg",
+   "terms": [
+    "External carotid",
+    "Internal carotid",
+    "Vertebral",
+    "Circle of Willis"
+   ],
+   "seg": "core",
+   "slide": "35–39",
+   "start": 294.81,
+   "tstart": 294.81,
+   "tend": 296.13,
+   "lines": [
+    {
+     "text": "Each common carotid splits in two. The **external carotid** supplies structures outside the skull. The **internal carotid** supplies the brain.",
+     "start": 296.83,
+     "end": 305.51
+    },
+    {
+     "text": "The **vertebral** arteries branch from the subclavians, run up the neck, and fuse inside the skull into the basilar artery.",
+     "start": 305.96,
+     "end": 312.84
+    },
+    {
+     "text": "The internal carotids and the basilar artery join into the **circle of Willis**, a ring of arteries under the brain.",
+     "start": 313.29,
+     "end": 320.08
+    },
+    {
+     "text": "If one vessel is blocked, the ring offers a detour, and it evens out blood pressure in the brain.",
+     "start": 320.53,
+     "end": 326.3
+    }
+   ],
+   "end": 327.4
+  },
+  {
+   "lec": "L21 · Slide 40–47",
+   "title": "Head and neck veins",
+   "img": "L21_044.jpg",
+   "terms": [
+    "External jugular",
+    "Internal jugular",
+    "Brachiocephalic veins",
+    "SVC"
+   ],
+   "seg": "core",
+   "slide": "40–47",
+   "start": 327.4,
+   "tstart": 327.4,
+   "tend": 328.62,
+   "lines": [
+    {
+     "text": "Veins retrace the path. The **external jugular** drains the superficial head and neck. The vertebral vein drains the back of the brain and the neck.",
+     "start": 329.32,
+     "end": 338.35,
+     "pron": [
+      [
+       "jugular",
+       "JUG-yoo-ler"
+      ]
+     ]
+    },
+    {
+     "text": "The **internal jugular** drains the cranial cavity.",
+     "start": 338.8,
+     "end": 341.73
+    },
+    {
+     "text": "Each internal jugular joins the subclavian vein to form a **brachiocephalic vein**.",
+     "start": 342.18,
+     "end": 348.02
+    },
+    {
+     "text": "The right and left brachiocephalic veins merge into the superior vena cava.",
+     "start": 348.47,
+     "end": 353.35,
+     "pron": [
+      [
+       "vena cava",
+       "VEE-nuh KAY-vuh"
+      ]
+     ]
+    }
+   ],
+   "end": 354.45
+  },
+  {
+   "lec": "L21 · Slide 49–60",
+   "title": "Upper limb arteries",
+   "img": "L21_058.jpg",
+   "terms": [
+    "Axillary",
+    "Brachial",
+    "Radial",
+    "Ulnar",
+    "Palmar arches"
+   ],
+   "seg": "core",
+   "slide": "49–60",
+   "start": 354.45,
+   "tstart": 354.45,
+   "tend": 355.59,
+   "lines": [
+    {
+     "text": "The subclavian artery has three branches: the axillary, the vertebral, and the internal thoracic, which supplies the chest wall.",
+     "start": 356.29,
+     "end": 364.16,
+     "pron": [
+      [
+       "axillary",
+       "AK-sih-lair-ee"
+      ]
+     ]
+    },
+    {
+     "text": "Watch the name change as one artery travels down the arm.",
+     "start": 364.61,
+     "end": 368.13
+    },
+    {
+     "text": "Past the first rib, the subclavian becomes the **axillary** artery, supplying the shoulder.",
+     "start": 368.58,
+     "end": 373.85
+    },
+    {
+     "text": "Past the teres major muscle, it becomes the **brachial** artery, supplying the arm.",
+     "start": 374.3,
+     "end": 379.15
+    },
+    {
+     "text": "At the elbow, it splits into the **radial** artery on the thumb side and the **ulnar** artery on the pinky side.",
+     "start": 379.6,
+     "end": 385.85
+    },
+    {
+     "text": "They join in two **palmar arches**, deep and superficial, which feed the digital arteries of the fingers.",
+     "start": 386.3,
+     "end": 392.32
+    },
+    {
+     "text": "The thumb has its own principal artery. That's why you shouldn't take a pulse with your thumb: you'd feel your own.",
+     "start": 392.77,
+     "end": 398.74
+    }
+   ],
+   "end": 399.84
+  },
+  {
+   "lec": "L21 · Slide 61–70",
+   "title": "Upper limb veins",
+   "img": "L21_066.jpg",
+   "terms": [
+    "Basilic",
+    "Cephalic",
+    "Axillary vein",
+    "Subclavian vein"
+   ],
+   "seg": "core",
+   "slide": "61–70",
+   "start": 399.84,
+   "tstart": 399.84,
+   "tend": 400.92,
+   "lines": [
+    {
+     "text": "Deep veins mirror the arteries: digital veins, palmar arches, radial, ulnar, and brachial veins.",
+     "start": 401.62,
+     "end": 407.96
+    },
+    {
+     "text": "Two special superficial veins aren't paired with any artery.",
+     "start": 408.41,
+     "end": 411.92
+    },
+    {
+     "text": "The **basilic** vein runs up the medial side. The **cephalic** vein runs up the lateral side.",
+     "start": 412.37,
+     "end": 417.87,
+     "pron": [
+      [
+       "basilic",
+       "buh-SIL-ik"
+      ],
+      [
+       "cephalic",
+       "seh-FAL-ik"
+      ]
+     ]
+    },
+    {
+     "text": "The basilic joins the brachial veins to form the **axillary vein**, which becomes the **subclavian vein**, then the brachiocephalic vein, then the superior vena cava.",
+     "start": 418.32,
+     "end": 428.9
+    }
+   ],
+   "end": 430.0
+  },
+  {
+   "lec": "L21 · Slide 72–75",
+   "title": "Thorax",
+   "img": "L21_073.jpg",
+   "terms": [
+    "Thoracic aorta",
+    "Azygos",
+    "Hemiazygos"
+   ],
+   "seg": "core",
+   "slide": "72–75",
+   "start": 430.0,
+   "tstart": 430.0,
+   "tend": 430.7,
+   "lines": [
+    {
+     "text": "The aortic arch curves behind the heart and descends as the **thoracic aorta**, above the diaphragm. It supplies the chest wall and chest organs, except the heart.",
+     "start": 431.4,
+     "end": 441.87
+    },
+    {
+     "text": "The chest drains through the **azygos** vein, on the right side of the back wall. It collects all the intercostal veins and empties into the superior vena cava.",
+     "start": 442.32,
+     "end": 452.12,
+     "pron": [
+      [
+       "azygos",
+       "AZ-ih-gus"
+      ]
+     ]
+    },
+    {
+     "text": "The **hemiazygos** vein, on the left, drains into the azygos.",
+     "start": 452.57,
+     "end": 456.08
+    }
+   ],
+   "end": 457.18
+  },
+  {
+   "lec": "L21 · Slide 77–87",
+   "title": "Abdominal arteries",
+   "img": "L21_081.jpg",
+   "terms": [
+    "Celiac trunk",
+    "Superior mesenteric",
+    "Renal",
+    "Inferior mesenteric",
+    "Common iliac"
+   ],
+   "seg": "core",
+   "slide": "77–87",
+   "start": 457.18,
+   "tstart": 457.18,
+   "tend": 458.45,
+   "lines": [
+    {
+     "text": "Below the diaphragm it's the **abdominal aorta**. Its branches, top to bottom:",
+     "start": 459.15,
+     "end": 464.16
+    },
+    {
+     "text": "The **celiac trunk**, with three branches: left gastric to the stomach, splenic to the spleen, and common hepatic to the liver and gallbladder.",
+     "start": 464.61,
+     "end": 473.06,
+     "pron": [
+      [
+       "celiac",
+       "SEE-lee-ak"
+      ]
+     ]
+    },
+    {
+     "text": "The **superior mesenteric** artery, to most of the small intestine and the first part of the colon.",
+     "start": 473.51,
+     "end": 479.4,
+     "pron": [
+      [
+       "mesenteric",
+       "mez-en-TAIR-ik"
+      ]
+     ]
+    },
+    {
+     "text": "The **renal** arteries to the kidneys, and the gonadal arteries to the ovaries or testes.",
+     "start": 479.85,
+     "end": 484.83
+    },
+    {
+     "text": "The **inferior mesenteric** artery, to the last part of the colon and the rectum. Then the lumbar arteries to the trunk muscles.",
+     "start": 485.28,
+     "end": 493.12
+    },
+    {
+     "text": "Finally the aorta splits into the **common iliac** arteries. Each gives an internal iliac to the pelvis and an external iliac to the leg.",
+     "start": 493.57,
+     "end": 502.04,
+     "pron": [
+      [
+       "iliac",
+       "IL-ee-ak"
+      ]
+     ]
+    }
+   ],
+   "end": 503.14
+  },
+  {
+   "lec": "L21 · Slide 88–90",
+   "title": "Abdominal veins and the hepatic portal system",
+   "img": "L21_090.jpg",
+   "terms": [
+    "IVC",
+    "Renal veins",
+    "Hepatic veins",
+    "Hepatic portal system"
+   ],
+   "seg": "core",
+   "slide": "88–90",
+   "start": 503.14,
+   "tstart": 503.14,
+   "tend": 506.02,
+   "lines": [
+    {
+     "text": "The abdomen drains into the inferior vena cava, through the lumbar, renal, right suprarenal, right gonadal, and **hepatic** veins.",
+     "start": 506.72,
+     "end": 515.29
+    },
+    {
+     "text": "But blood from the stomach, intestines, and spleen takes a detour first: the **hepatic portal system**.",
+     "start": 515.74,
+     "end": 521.6
+    },
+    {
+     "text": "The splenic vein and the superior and inferior mesenteric veins carry that blood to the liver.",
+     "start": 522.05,
+     "end": 527.68
+    },
+    {
+     "text": "The liver processes it before it reaches the heart. That blood is full of nutrients, may carry toxins, and includes old red blood cell parts from the spleen to recycle.",
+     "start": 528.13,
+     "end": 538.57
+    }
+   ],
+   "end": 539.67
+  },
+  {
+   "lec": "L21 · Slide 92–101",
+   "title": "Lower limb arteries",
+   "img": "L21_099.jpg",
+   "terms": [
+    "Femoral",
+    "Popliteal",
+    "Anterior tibial",
+    "Posterior tibial",
+    "Dorsalis pedis"
+   ],
+   "seg": "core",
+   "slide": "92–101",
+   "start": 539.67,
+   "tstart": 539.67,
+   "tend": 540.89,
+   "lines": [
+    {
+     "text": "The same name-change trick works in the leg.",
+     "start": 541.59,
+     "end": 543.86
+    },
+    {
+     "text": "The external iliac passes under the inguinal ligament and becomes the **femoral** artery, supplying the hip and thigh.",
+     "start": 544.31,
+     "end": 551.22,
+     "pron": [
+      [
+       "inguinal",
+       "ING-gwih-nul"
+      ]
+     ]
+    },
+    {
+     "text": "Behind the knee, it becomes the **popliteal** artery, supplying the knee.",
+     "start": 551.67,
+     "end": 555.65,
+     "pron": [
+      [
+       "popliteal",
+       "pop-lih-TEE-ul"
+      ]
+     ]
+    },
+    {
+     "text": "It splits into the **anterior tibial**, front of the leg, and the **posterior tibial**, back of the leg. The posterior tibial gives off the fibular artery and the medial and lateral plantar arteries.",
+     "start": 556.1,
+     "end": 567.98
+    },
+    {
+     "text": "The anterior tibial crosses the front of the ankle and becomes the **dorsalis pedis**, supplying the top of the foot.",
+     "start": 568.43,
+     "end": 575.49,
+     "pron": [
+      [
+       "dorsalis pedis",
+       "dor-SAL-is PEE-dis"
+      ]
+     ]
+    },
+    {
+     "text": "It joins the lateral plantar artery in the plantar arch, which feeds the toes.",
+     "start": 575.94,
+     "end": 580.58
+    }
+   ],
+   "end": 581.68
+  },
+  {
+   "lec": "L21 · Slide 102–110",
+   "title": "Lower limb veins",
+   "img": "L21_107.jpg",
+   "terms": [
+    "Great saphenous",
+    "Femoral vein",
+    "Common iliac vein",
+    "IVC"
+   ],
+   "seg": "core",
+   "slide": "102–110",
+   "start": 581.68,
+   "tstart": 581.68,
+   "tend": 582.82,
+   "lines": [
+    {
+     "text": "Deep veins mirror the arteries: tibial and fibular veins, popliteal vein, femoral vein.",
+     "start": 583.52,
+     "end": 589.46
+    },
+    {
+     "text": "The special superficial vein is the **great saphenous** vein. It starts at the medial ankle and runs up the inside of the leg. It's the longest vein in the body.",
+     "start": 589.91,
+     "end": 600.01,
+     "pron": [
+      [
+       "saphenous",
+       "suh-FEE-nus"
+      ]
+     ]
+    },
+    {
+     "text": "The femoral vein becomes the external iliac vein, which joins the internal iliac to form the **common iliac vein**.",
+     "start": 600.46,
+     "end": 607.87
+    },
+    {
+     "text": "The two common iliac veins merge into the inferior vena cava, and blood is back at the heart.",
+     "start": 608.32,
+     "end": 614.09
+    }
+   ],
+   "end": 615.19
+  },
+  {
+   "lec": "Beyond the slides",
+   "title": "On the table",
+   "img": null,
+   "terms": [
+    "Endangerment sites",
+    "Toward the heart",
+    "Varicosities"
+   ],
+   "seg": "table",
+   "start": 615.19,
+   "tstart": 615.19,
+   "tend": 615.94,
+   "lines": [
+    {
+     "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
+     "start": 616.64,
+     "end": 622.59
+    },
+    {
+     "text": "Several MA1 endangerment sites are really today's vessels close to the surface: the carotid in the front of the neck, the brachial in the inner arm, the femoral in the upper inner thigh, and the popliteal behind the knee.",
+     "start": 623.04,
+     "end": 636.16
+    },
+    {
+     "text": "Light, broad pressure only in those spots.",
+     "start": 636.61,
+     "end": 638.96
+    },
+    {
+     "text": "Remember why MA1 teaches effleurage toward the heart: veins carry blood that way, and their valves help keep it moving.",
+     "start": 639.41,
+     "end": 647.12
+    },
+    {
+     "text": "And varicose veins, often in the great saphenous, are a local contraindication. Work around them.",
+     "start": 647.57,
+     "end": 653.79
+    }
+   ],
+   "end": 654.89
+  },
+  {
+   "lec": "After class",
+   "title": "Quick check",
+   "img": null,
+   "terms": [
+    "5 questions"
+   ],
+   "seg": "check",
+   "start": 654.89,
+   "tstart": 654.89,
+   "tend": 655.59,
+   "lines": [
+    {
+     "text": "Quick check. Answer out loud or in your head before the answer plays.",
+     "start": 656.29,
+     "end": 660.12
+    },
+    {
+     "text": "Which tunica lets a vessel constrict and dilate?",
+     "start": 660.57,
+     "end": 663.31
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 663.76,
+     "end": 667.76
+    },
+    {
+     "text": "**The tunica media**, with its smooth muscle.",
+     "start": 667.76,
+     "end": 670.13
+    },
+    {
+     "text": "Which vessels have valves: arteries or veins?",
+     "start": 670.58,
+     "end": 673.34
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 673.79,
+     "end": 677.79
+    },
+    {
+     "text": "**Veins.**",
+     "start": 677.79,
+     "end": 678.47
+    },
+    {
+     "text": "Name the three branches of the aortic arch.",
+     "start": 678.92,
+     "end": 681.64
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 5.0,
+     "start": 682.09,
+     "end": 687.09
+    },
+    {
+     "text": "**Brachiocephalic trunk, left common carotid, left subclavian.**",
+     "start": 687.09,
+     "end": 690.92
+    },
+    {
+     "text": "The femoral artery becomes what behind the knee?",
+     "start": 691.37,
+     "end": 694.04
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 694.49,
+     "end": 698.49
+    },
+    {
+     "text": "**The popliteal artery.**",
+     "start": 698.49,
+     "end": 699.76
+    },
+    {
+     "text": "What's the longest vein in the body?",
+     "start": 700.21,
+     "end": 701.98
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 702.43,
+     "end": 706.43
+    },
+    {
+     "text": "**The great saphenous vein.**",
+     "start": 706.43,
+     "end": 707.81
+    }
+   ],
+   "end": 708.91
+  },
+  {
+   "lec": "After class",
+   "title": "Recap",
+   "img": null,
+   "terms": [
+    "Intima · media · externa",
+    "Away · toward · exchange",
+    "Head to toe"
+   ],
+   "seg": "recap",
+   "start": 708.91,
+   "tstart": 708.91,
+   "tend": 709.52,
+   "lines": [
+    {
+     "text": "Vessel walls have three tunics: intima, media, externa.",
+     "start": 710.22,
+     "end": 714.02
+    },
+    {
+     "text": "Arteries carry blood away under high pressure. Veins bring it back with valves. Capillaries do the exchange.",
+     "start": 714.47,
+     "end": 721.08
+    },
+    {
+     "text": "Arteries change names as they travel, and veins mostly retrace them, ending in the superior or inferior vena cava.",
+     "start": 721.53,
+     "end": 729.17
+    },
+    {
+     "text": "Next lecture, on Friday: the lymphatic and immune systems.",
+     "start": 729.62,
+     "end": 733.33
+    }
+   ],
+   "end": 734.43
+  }
+ ],
+ "duration": 734.43,
+ "audio": "stories/p21.mp3"
+}

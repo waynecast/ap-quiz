@@ -44,6 +44,17 @@
   "lecture_date": "2026-12-08"
  },
  {
+  "id": "p21",
+  "group": "prebrief",
+  "num": 21,
+  "title": "L21 · Blood Vessels",
+  "subtitle": "Vessel layers, arteries, veins, capillaries, and a head-to-toe tour of the major vessels",
+  "lectures": "Lecture 21 · Thu 12/10",
+  "duration": 734.43,
+  "release": "2026-12-09T06:00:00-05:00",
+  "lecture_date": "2026-12-10"
+ },
+ {
   "id": "calcium",
   "group": "thread",
   "num": 1,
