@@ -1,0 +1,938 @@
+{
+ "id": "p24",
+ "group": "prebrief",
+ "num": 24,
+ "title": "L24 · Digestive System II",
+ "subtitle": "Small and large intestines, liver, gallbladder, pancreas, digestive hormones",
+ "lectures": "Lecture 24 · Thu 12/17",
+ "lecture_date": "2026-12-17",
+ "release": "2026-12-16T06:00:00-05:00",
+ "deck": "AP - 24 Digestive System II.pptx",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "lec": "Before class",
+   "title": "A client on your table",
+   "img": null,
+   "terms": [
+    "Right shoulder pain",
+    "Gallbladder",
+    "Referred pain"
+   ],
+   "seg": "case",
+   "start": 0.4,
+   "tstart": 0.4,
+   "tend": 1.62,
+   "lines": [
+    {
+     "text": "Welcome to the pre-brief for Lecture 24: the digestive system, part two.",
+     "start": 2.32,
+     "end": 7.24
+    },
+    {
+     "text": "Picture a client with nagging pain in her **right shoulder**. Nothing you do on the shoulder helps.",
+     "start": 7.69,
+     "end": 12.92
+    },
+    {
+     "text": "One slide tomorrow points out that **gallbladder** pain can be **referred** to the right shoulder.",
+     "start": 13.37,
+     "end": 18.11
+    },
+    {
+     "text": "This lecture finishes the GI tract and covers the liver, gallbladder, and pancreas, right before MA1's abdominal massage class.",
+     "start": 18.56,
+     "end": 27.58
+    }
+   ],
+   "end": 28.68
+  },
+  {
+   "lec": "Today's map",
+   "title": "Today's map",
+   "img": null,
+   "terms": [
+    "Small intestine",
+    "Large intestine",
+    "Liver",
+    "Gallbladder",
+    "Pancreas",
+    "Hormones"
+   ],
+   "seg": "map",
+   "slide": "2",
+   "start": 28.68,
+   "tstart": 28.68,
+   "tend": 29.53,
+   "lines": [
+    {
+     "text": "Here's the order your professor will follow.",
+     "start": 30.23,
+     "end": 32.24
+    },
+    {
+     "text": "The **small intestine**: its regions and how it boosts absorption.",
+     "start": 32.69,
+     "end": 36.43
+    },
+    {
+     "text": "The **large intestine**: cecum to anal canal.",
+     "start": 36.88,
+     "end": 39.67,
+     "pron": [
+      [
+       "cecum",
+       "SEE-kum"
+      ]
+     ]
+    },
+    {
+     "text": "The accessory organs: **liver**, **gallbladder**, and **pancreas**, and the ducts connecting them to the small intestine.",
+     "start": 40.12,
+     "end": 46.79
+    },
+    {
+     "text": "And the three digestive **hormones** that coordinate it all.",
+     "start": 47.24,
+     "end": 50.22
+    }
+   ],
+   "end": 51.32
+  },
+  {
+   "lec": "Callbacks",
+   "title": "You already know this",
+   "img": null,
+   "terms": [
+    "L23 · Chyme, CCK, secretin",
+    "L15 · Insulin & glucagon",
+    "L21 · Hepatic portal",
+    "L22 · MALT"
+   ],
+   "seg": "callback",
+   "start": 51.32,
+   "tstart": 51.32,
+   "tend": 52.43,
+   "lines": [
+    {
+     "text": "Four ideas come back today.",
+     "start": 53.13,
+     "end": 54.75
+    },
+    {
+     "text": "**Lecture 23**: acidic **chyme** leaving the stomach, and the hormones gastrin, cholecystokinin, and secretin. Today you'll see the rest of their jobs.",
+     "start": 55.2,
+     "end": 64.94,
+     "pron": [
+      [
+       "chyme",
+       "kyme"
+      ],
+      [
+       "gastrin",
+       "GAS-trin"
+      ],
+      [
+       "cholecystokinin",
+       "koh-luh-sis-tuh-KY-nin"
+      ],
+      [
+       "secretin",
+       "sih-KREE-tin"
+      ]
+     ]
+    },
+    {
+     "text": "**Lecture 15**: the pancreas's endocrine side, **insulin and glucagon** from the islets. Today is its digestive side.",
+     "start": 65.39,
+     "end": 73.61
+    },
+    {
+     "text": "**Lecture 21**: the **hepatic portal system**, carrying nutrient-rich blood from the intestines to the liver.",
+     "start": 74.06,
+     "end": 80.71
+    },
+    {
+     "text": "**Lecture 22**: **MALT**, including Peyer's patches in the ileum and the appendix.",
+     "start": 81.16,
+     "end": 86.25,
+     "pron": [
+      [
+       "Peyer's",
+       "PY-erz"
+      ],
+      [
+       "ileum",
+       "IL-ee-um"
+      ]
+     ]
+    }
+   ],
+   "end": 87.35
+  },
+  {
+   "lec": "L24 · Slide 4",
+   "title": "What the small intestine does",
+   "img": null,
+   "terms": [
+    "Absorption",
+    "Segmentation",
+    "Lipase",
+    "Complete digestion"
+   ],
+   "seg": "core",
+   "slide": "4",
+   "start": 87.35,
+   "tstart": 87.35,
+   "tend": 88.86,
+   "lines": [
+    {
+     "text": "The small intestine is where digestion of every molecule is completed.",
+     "start": 89.56,
+     "end": 93.81
+    },
+    {
+     "text": "It does most of the body's **absorption**, mainly in the jejunum and ileum.",
+     "start": 94.26,
+     "end": 98.56,
+     "pron": [
+      [
+       "jejunum",
+       "jih-JOO-num"
+      ]
+     ]
+    },
+    {
+     "text": "Mechanically, it mixes chyme with secretions through **segmentation**, a back-and-forth motion.",
+     "start": 99.01,
+     "end": 104.65
+    },
+    {
+     "text": "Chemically, intestinal juice combines mucin with enzymes from the accessory organs. **Lipase** starts the chemical digestion of fats.",
+     "start": 105.1,
+     "end": 113.78
+    }
+   ],
+   "end": 114.88
+  },
+  {
+   "lec": "L24 · Slide 5–6",
+   "title": "Duodenum, jejunum, ileum",
+   "img": "L24_06.jpg",
+   "terms": [
+    "~20 feet",
+    "Duodenum",
+    "Jejunum",
+    "Ileum",
+    "Ileocecal valve"
+   ],
+   "seg": "core",
+   "slide": "5–6",
+   "start": 114.88,
+   "tstart": 114.88,
+   "tend": 116.8,
+   "lines": [
+    {
+     "text": "It's the longest part of the GI tract, about **20 feet**. Three regions.",
+     "start": 117.5,
+     "end": 122.03
+    },
+    {
+     "text": "The **duodenum** comes first, connecting to the stomach and wrapping around the head of the pancreas. It receives secretions from the stomach, pancreas, liver, and gallbladder.",
+     "start": 122.48,
+     "end": 132.63,
+     "pron": [
+      [
+       "duodenum",
+       "doo-uh-DEE-num"
+      ]
+     ]
+    },
+    {
+     "text": "The **jejunum** is the middle part.",
+     "start": 133.08,
+     "end": 135.0
+    },
+    {
+     "text": "The **ileum** is the last and longest part, about 11 feet. The **ileocecal valve** is the sphincter between it and the large intestine.",
+     "start": 135.45,
+     "end": 143.88,
+     "pron": [
+      [
+       "ileocecal",
+       "il-ee-oh-SEE-kul"
+      ]
+     ]
+    },
+    {
+     "text": "Memory trick for the order: Dow Jones Industrial. Duodenum, jejunum, ileum.",
+     "start": 144.33,
+     "end": 149.85
+    }
+   ],
+   "end": 150.95
+  },
+  {
+   "lec": "L24 · Slide 7–8",
+   "title": "Three ways to add surface area",
+   "img": "L24_08.jpg",
+   "terms": [
+    "Plicae circulares",
+    "Villi",
+    "Microvilli"
+   ],
+   "seg": "core",
+   "slide": "7–8",
+   "start": 150.95,
+   "tstart": 150.95,
+   "tend": 152.6,
+   "lines": [
+    {
+     "text": "Every modification here does one thing: increase surface area to increase absorption.",
+     "start": 153.3,
+     "end": 158.48
+    },
+    {
+     "text": "**Plicae circulares** are circular folds of the mucosa and submucosa. They act like speed bumps, slowing chyme down. Most numerous in the duodenum and jejunum.",
+     "start": 158.93,
+     "end": 169.87,
+     "pron": [
+      [
+       "plicae circulares",
+       "PLY-see sur-kyoo-LAIR-eez"
+      ],
+      [
+       "mucosa",
+       "myoo-KOH-suh"
+      ],
+      [
+       "submucosa",
+       "sub-myoo-KOH-suh"
+      ]
+     ]
+    },
+    {
+     "text": "**Villi** are microscopic fingerlike projections on those folds, with blood and lymphatic capillaries inside. Most numerous in the jejunum.",
+     "start": 170.32,
+     "end": 179.15,
+     "pron": [
+      [
+       "villi",
+       "VIL-eye"
+      ]
+     ]
+    },
+    {
+     "text": "**Microvilli** are tiny extensions of the simple columnar cells' membranes, called the brush border. They also help with digestion.",
+     "start": 179.6,
+     "end": 187.66,
+     "pron": [
+      [
+       "microvilli",
+       "my-kroh-VIL-eye"
+      ]
+     ]
+    },
+    {
+     "text": "Folds, fingers, and fingers on the fingers.",
+     "start": 188.11,
+     "end": 190.59
+    }
+   ],
+   "end": 191.69
+  },
+  {
+   "lec": "L24 · Slide 9",
+   "title": "Cecum and appendix",
+   "img": "L24_12.jpg",
+   "terms": [
+    "Water absorption",
+    "Cecum",
+    "Appendix",
+    "Peritonitis"
+   ],
+   "seg": "core",
+   "slide": "9",
+   "start": 191.69,
+   "tstart": 191.69,
+   "tend": 192.96,
+   "lines": [
+    {
+     "text": "The large intestine's main job is absorbing **water** to make solid waste.",
+     "start": 193.66,
+     "end": 198.19
+    },
+    {
+     "text": "The **cecum** is its first part, connected to the ileum, in the lower right quadrant.",
+     "start": 198.64,
+     "end": 203.36
+    },
+    {
+     "text": "The **appendix** is a thin, fingerlike sac lined with lymphatic nodules.",
+     "start": 203.81,
+     "end": 208.34
+    },
+    {
+     "text": "If it ruptures in appendicitis, bacteria can spill into the abdomen and cause peritonitis, a life-threatening inflammation of the peritoneum.",
+     "start": 208.79,
+     "end": 217.87,
+     "pron": [
+      [
+       "peritoneum",
+       "pair-ih-tuh-NEE-um"
+      ]
+     ]
+    }
+   ],
+   "end": 218.97
+  },
+  {
+   "lec": "L24 · Slide 10–14",
+   "title": "The colon, rectum, and anal canal",
+   "img": "L24_13.jpg",
+   "terms": [
+    "Ascending",
+    "Transverse",
+    "Descending",
+    "Sigmoid",
+    "Flexures"
+   ],
+   "seg": "core",
+   "slide": "10–14",
+   "start": 218.97,
+   "tstart": 218.97,
+   "tend": 221.12,
+   "lines": [
+    {
+     "text": "The colon has four segments.",
+     "start": 221.82,
+     "end": 223.41
+    },
+    {
+     "text": "The **ascending** colon runs up the right side. It turns at the right colic flexure, also called the hepatic flexure, near the liver.",
+     "start": 223.86,
+     "end": 232.07
+    },
+    {
+     "text": "The **transverse** colon crosses horizontally. It turns at the left colic flexure, or splenic flexure, near the spleen.",
+     "start": 232.52,
+     "end": 239.96
+    },
+    {
+     "text": "The **descending** colon runs down the left side, and the **sigmoid** colon is the S-shaped curve into the pelvis.",
+     "start": 240.41,
+     "end": 246.86,
+     "pron": [
+      [
+       "sigmoid",
+       "SIG-moyd"
+      ]
+     ]
+    },
+    {
+     "text": "The **rectum** is the straight part that stores feces.",
+     "start": 247.31,
+     "end": 249.9
+    },
+    {
+     "text": "The anal canal ends the tract, with an involuntary internal sphincter of smooth muscle and a voluntary external sphincter of skeletal muscle.",
+     "start": 250.35,
+     "end": 259.11
+    },
+    {
+     "text": "The deck's memory line for the nerves that control it: S2 to 4 keeps poop off the floor.",
+     "start": 259.56,
+     "end": 264.76
+    }
+   ],
+   "end": 265.86
+  },
+  {
+   "lec": "L24 · Slide 15–16",
+   "title": "Teniae coli and haustra",
+   "img": null,
+   "terms": [
+    "Teniae coli",
+    "Haustra",
+    "Diverticulosis",
+    "Diverticulitis"
+   ],
+   "seg": "core",
+   "slide": "15–16",
+   "start": 265.86,
+   "tstart": 265.86,
+   "tend": 267.49,
+   "lines": [
+    {
+     "text": "**Teniae coli** are three thin bands of longitudinal smooth muscle that bunch the large intestine into pouches, like elastic in a waistband.",
+     "start": 268.19,
+     "end": 277.58,
+     "pron": [
+      [
+       "teniae coli",
+       "TEE-nee-ee KOH-ly"
+      ]
+     ]
+    },
+    {
+     "text": "Those pouches are called **haustra**.",
+     "start": 278.03,
+     "end": 279.8,
+     "pron": [
+      [
+       "haustra",
+       "HAW-struh"
+      ]
+     ]
+    },
+    {
+     "text": "A low-fiber diet can lead to **diverticulosis**: small bulges in the intestinal lining.",
+     "start": 280.25,
+     "end": 286.0,
+     "pron": [
+      [
+       "diverticulosis",
+       "dy-ver-tik-yoo-LOH-sis"
+      ]
+     ]
+    },
+    {
+     "text": "**Diverticulitis** is inflammation of those bulges. It's painful and can be life-threatening.",
+     "start": 286.45,
+     "end": 292.03,
+     "pron": [
+      [
+       "diverticulitis",
+       "dy-ver-tik-yoo-LY-tis"
+      ]
+     ]
+    }
+   ],
+   "end": 293.13
+  },
+  {
+   "lec": "L24 · Slide 18–20",
+   "title": "The liver and bile",
+   "img": "L24_19.jpg",
+   "terms": [
+    "Upper right quadrant",
+    "Bile",
+    "Emulsification",
+    "Bilirubin"
+   ],
+   "seg": "core",
+   "slide": "18–20",
+   "start": 293.13,
+   "tstart": 293.13,
+   "tend": 294.15,
+   "lines": [
+    {
+     "text": "The three major accessory organs all release their secretions into the duodenum.",
+     "start": 294.85,
+     "end": 299.62
+    },
+    {
+     "text": "The **liver** sits in the **upper right quadrant**. Its digestive job is making **bile**.",
+     "start": 300.07,
+     "end": 304.86
+    },
+    {
+     "text": "Bile does mechanical digestion of fats, called **emulsification**: it breaks big fat globules into tiny droplets, the way dish soap breaks up grease.",
+     "start": 305.31,
+     "end": 315.15,
+     "pron": [
+      [
+       "emulsification",
+       "ih-mul-sih-fih-KAY-shun"
+      ]
+     ]
+    },
+    {
+     "text": "Bile also neutralizes acidic chyme, and it gets rid of **bilirubin**, a waste product from broken-down red blood cells.",
+     "start": 315.6,
+     "end": 323.39,
+     "pron": [
+      [
+       "bilirubin",
+       "bil-ih-ROO-bin"
+      ]
+     ]
+    }
+   ],
+   "end": 324.49
+  },
+  {
+   "lec": "L24 · Slide 21",
+   "title": "The gallbladder",
+   "img": "L24_19.jpg",
+   "terms": [
+    "Stores bile",
+    "Concentrates",
+    "Right shoulder"
+   ],
+   "seg": "core",
+   "slide": "21",
+   "start": 324.49,
+   "tstart": 324.49,
+   "tend": 325.31,
+   "lines": [
+    {
+     "text": "The **gallbladder** is attached to the underside of the liver.",
+     "start": 326.01,
+     "end": 328.96
+    },
+    {
+     "text": "It **stores**, **concentrates**, and releases bile into the duodenum. The liver makes bile. The gallbladder only holds it.",
+     "start": 329.41,
+     "end": 336.42
+    },
+    {
+     "text": "The slide lists the classic risk factors as the five F's: female, forty, fat, flatulent, and family history.",
+     "start": 336.87,
+     "end": 344.21
+    },
+    {
+     "text": "And it notes that gallbladder pain can be referred to the **right shoulder**.",
+     "start": 344.66,
+     "end": 348.27
+    }
+   ],
+   "end": 349.37
+  },
+  {
+   "lec": "L24 · Slide 22–24",
+   "title": "The pancreas",
+   "img": null,
+   "terms": [
+    "Endocrine",
+    "Exocrine",
+    "Pancreatic juice",
+    "Inactive enzymes"
+   ],
+   "seg": "core",
+   "slide": "22–24",
+   "start": 349.37,
+   "tstart": 349.37,
+   "tend": 350.19,
+   "lines": [
+    {
+     "text": "The **pancreas** sits in the upper left quadrant. It has two sides.",
+     "start": 350.89,
+     "end": 354.63
+    },
+    {
+     "text": "**Endocrine**: insulin and glucagon, from Lecture 15.",
+     "start": 355.08,
+     "end": 358.66
+    },
+    {
+     "text": "**Exocrine**: **pancreatic juice**, which is digestive enzymes plus an alkaline fluid.",
+     "start": 359.11,
+     "end": 364.37
+    },
+    {
+     "text": "Enzymes for every macromolecule. For proteins: trypsinogen, chymotrypsinogen, and procarboxypeptidase. For carbohydrates: pancreatic amylase. For fats: pancreatic lipase. For nucleic acids: pancreatic nucleases.",
+     "start": 364.82,
+     "end": 381.86,
+     "pron": [
+      [
+       "trypsinogen",
+       "trip-SIN-uh-jen"
+      ],
+      [
+       "amylase",
+       "AM-ih-lays"
+      ]
+     ]
+    },
+    {
+     "text": "These enzymes are secreted **inactive**, and switch on only when they mix with chyme in the duodenum.",
+     "start": 382.31,
+     "end": 388.04
+    },
+    {
+     "text": "If they activated early, they'd digest the pancreas itself. That's pancreatitis.",
+     "start": 388.49,
+     "end": 393.78,
+     "pron": [
+      [
+       "pancreatitis",
+       "pan-kree-uh-TY-tis"
+      ]
+     ]
+    }
+   ],
+   "end": 394.88
+  },
+  {
+   "lec": "L24 · Slide 25–26",
+   "title": "The ducts",
+   "img": "L24_26.jpg",
+   "terms": [
+    "Hepatic ducts",
+    "Cystic duct",
+    "Common bile duct",
+    "Pancreatic duct"
+   ],
+   "seg": "core",
+   "slide": "25–26",
+   "start": 394.88,
+   "tstart": 394.88,
+   "tend": 395.58,
+   "lines": [
+    {
+     "text": "A set of ducts delivers these secretions to the duodenum.",
+     "start": 396.28,
+     "end": 399.61
+    },
+    {
+     "text": "The right and left **hepatic ducts** drain bile from the liver and merge into the common hepatic duct.",
+     "start": 400.06,
+     "end": 406.15
+    },
+    {
+     "text": "The **cystic duct** connects the gallbladder.",
+     "start": 406.6,
+     "end": 408.71
+    },
+    {
+     "text": "The common hepatic and cystic ducts join to form the **common bile duct**.",
+     "start": 409.16,
+     "end": 413.46
+    },
+    {
+     "text": "The **pancreatic duct** carries pancreatic juice, and joins the common bile duct at the duodenum.",
+     "start": 413.91,
+     "end": 419.7
+    }
+   ],
+   "end": 420.8
+  },
+  {
+   "lec": "L24 · Slide 27–28",
+   "title": "Three hormones run digestion",
+   "img": null,
+   "terms": [
+    "Gastrin",
+    "CCK",
+    "Secretin"
+   ],
+   "seg": "core",
+   "slide": "27–28",
+   "start": 420.8,
+   "tstart": 420.8,
+   "tend": 422.45,
+   "lines": [
+    {
+     "text": "The summary table has three hormones.",
+     "start": 423.15,
+     "end": 425.26
+    },
+    {
+     "text": "**Gastrin**, from the stomach, released when food arrives, especially protein. It speeds up the stomach and its secretions.",
+     "start": 425.71,
+     "end": 433.16
+    },
+    {
+     "text": "Cholecystokinin, **CCK**, from the small intestine, released when fatty acids and amino acids arrive. It slows the stomach, makes the gallbladder release bile, and makes the pancreas release pancreatic juice.",
+     "start": 433.61,
+     "end": 446.93,
+     "say": "Cholecystokinin, from the small intestine, released when fatty acids and amino acids arrive. It slows the stomach, makes the gallbladder release bile, and makes the pancreas release pancreatic juice."
+    },
+    {
+     "text": "**Secretin**, from the small intestine, released when acidic chyme arrives. It slows the stomach, and makes the liver and pancreas release alkaline fluid to neutralize the acid.",
+     "start": 447.38,
+     "end": 458.71
+    },
+    {
+     "text": "A quick way to remember: chole means bile, so cholecystokinin moves bile. Secretin answers acid.",
+     "start": 459.16,
+     "end": 465.68
+    }
+   ],
+   "end": 466.78
+  },
+  {
+   "lec": "Beyond the slides",
+   "title": "On the table",
+   "img": null,
+   "terms": [
+    "Clockwise",
+    "Ascending → descending",
+    "Referred pain"
+   ],
+   "seg": "table",
+   "start": 466.78,
+   "tstart": 466.78,
+   "tend": 467.53,
+   "lines": [
+    {
+     "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
+     "start": 468.23,
+     "end": 474.17
+    },
+    {
+     "text": "MA1's abdominal massage class is next week. Its direction comes straight from today's map of the colon.",
+     "start": 474.62,
+     "end": 481.86
+    },
+    {
+     "text": "Strokes go clockwise from the client's view: up the ascending colon on the right, across the transverse colon, and down the descending colon on the left. That follows the way contents move.",
+     "start": 482.31,
+     "end": 493.92
+    },
+    {
+     "text": "If a client's right shoulder pain doesn't respond to massage, remember that pain can be referred from organs like the gallbladder. Suggest they check with their doctor, and stay within scope.",
+     "start": 494.37,
+     "end": 505.28
+    }
+   ],
+   "end": 506.38
+  },
+  {
+   "lec": "After class",
+   "title": "Quick check",
+   "img": null,
+   "terms": [
+    "5 questions"
+   ],
+   "seg": "check",
+   "start": 506.38,
+   "tstart": 506.38,
+   "tend": 507.07,
+   "lines": [
+    {
+     "text": "Quick check. Answer out loud or in your head before the answer plays.",
+     "start": 507.77,
+     "end": 511.61
+    },
+    {
+     "text": "Name the three regions of the small intestine in order.",
+     "start": 512.06,
+     "end": 515.26
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 515.71,
+     "end": 519.71
+    },
+    {
+     "text": "**Duodenum, jejunum, ileum.**",
+     "start": 519.71,
+     "end": 521.68
+    },
+    {
+     "text": "What are the three modifications that increase surface area?",
+     "start": 522.13,
+     "end": 525.38
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 5.0,
+     "start": 525.83,
+     "end": 530.83
+    },
+    {
+     "text": "**Plicae circulares, villi, and microvilli.**",
+     "start": 530.83,
+     "end": 533.64
+    },
+    {
+     "text": "Which organ makes bile, and which one stores it?",
+     "start": 534.09,
+     "end": 536.67
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 537.12,
+     "end": 541.12
+    },
+    {
+     "text": "**The liver makes it. The gallbladder stores and concentrates it.**",
+     "start": 541.12,
+     "end": 544.63
+    },
+    {
+     "text": "Why are pancreatic enzymes released in an inactive form?",
+     "start": 545.08,
+     "end": 548.65
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 549.1,
+     "end": 553.1
+    },
+    {
+     "text": "**So they don't digest the pancreas.** Early activation is pancreatitis.",
+     "start": 553.1,
+     "end": 557.47
+    },
+    {
+     "text": "Which hormone tells the gallbladder to release bile?",
+     "start": 557.92,
+     "end": 560.53
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 560.98,
+     "end": 564.98
+    },
+    {
+     "text": "**Cholecystokinin.**",
+     "start": 564.98,
+     "end": 566.17
+    }
+   ],
+   "end": 567.27
+  },
+  {
+   "lec": "After class",
+   "title": "Recap",
+   "img": null,
+   "terms": [
+    "Absorb",
+    "Dry out",
+    "Help out",
+    "Coordinate"
+   ],
+   "seg": "recap",
+   "start": 567.27,
+   "tstart": 567.27,
+   "tend": 567.88,
+   "lines": [
+    {
+     "text": "The small intestine finishes digestion and absorbs nutrients, with folds, villi, and microvilli for surface area.",
+     "start": 568.58,
+     "end": 576.17
+    },
+    {
+     "text": "The large intestine absorbs water: cecum, colon, rectum, anal canal.",
+     "start": 576.62,
+     "end": 581.77
+    },
+    {
+     "text": "The liver makes bile, the gallbladder stores it, and the pancreas sends enzymes and alkaline fluid, all into the duodenum.",
+     "start": 582.22,
+     "end": 589.67
+    },
+    {
+     "text": "Gastrin, cholecystokinin, and secretin coordinate it all.",
+     "start": 590.12,
+     "end": 593.89
+    },
+    {
+     "text": "Next lecture, on Friday: nutrition, metabolism, and body temperature.",
+     "start": 594.34,
+     "end": 599.11
+    }
+   ],
+   "end": 600.21
+  }
+ ],
+ "duration": 600.21,
+ "audio": "stories/p24.mp3"
+}
