@@ -1,0 +1,1193 @@
+{
+ "id": "p26",
+ "group": "prebrief",
+ "num": 26,
+ "title": "L26 · Respiratory System",
+ "subtitle": "Airway from nose to alveoli, lungs, breathing mechanics, gas exchange and transport",
+ "lectures": "Lecture 26 · Tue 12/22",
+ "lecture_date": "2026-12-22",
+ "release": "2026-12-21T06:00:00-05:00",
+ "deck": "AP - 26 The Respiratory System.pptx",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "lec": "Before class",
+   "title": "A client on your table",
+   "img": null,
+   "terms": [
+    "Tight neck",
+    "Shoulder breathing",
+    "Scalenes"
+   ],
+   "seg": "case",
+   "start": 0.4,
+   "tstart": 0.4,
+   "tend": 1.62,
+   "lines": [
+    {
+     "text": "Welcome to the pre-brief for Lecture 26: the respiratory system.",
+     "start": 2.32,
+     "end": 6.57
+    },
+    {
+     "text": "Picture a client whose neck and upper chest are always tight. You notice her shoulders rise with every breath.",
+     "start": 7.02,
+     "end": 13.18
+    },
+    {
+     "text": "Tomorrow you'll learn which muscles should do the work of breathing, and which ones are only meant for deep, forced breaths.",
+     "start": 13.63,
+     "end": 19.99
+    },
+    {
+     "text": "Those backup muscles are ones you massage every day: the sternocleidomastoid, the scalenes, and pectoralis minor.",
+     "start": 20.44,
+     "end": 27.9,
+     "pron": [
+      [
+       "sternocleidomastoid",
+       "ster-noh-kly-doh-MAS-toyd"
+      ],
+      [
+       "scalene",
+       "SKAY-leen"
+      ]
+     ]
+    }
+   ],
+   "end": 29.0
+  },
+  {
+   "lec": "Today's map",
+   "title": "Today's map",
+   "img": null,
+   "terms": [
+    "Upper tract",
+    "Lower tract",
+    "Bronchial tree",
+    "Lungs",
+    "Four processes"
+   ],
+   "seg": "map",
+   "slide": "2",
+   "start": 29.0,
+   "tstart": 29.0,
+   "tend": 29.85,
+   "lines": [
+    {
+     "text": "This is a big deck. Here's the order.",
+     "start": 30.55,
+     "end": 32.65
+    },
+    {
+     "text": "Functions, then the **upper tract**: nose, nasal cavity, and pharynx.",
+     "start": 33.1,
+     "end": 37.32
+    },
+    {
+     "text": "The **lower tract**: larynx, trachea, the **bronchial tree**, and the alveoli.",
+     "start": 37.77,
+     "end": 42.06,
+     "pron": [
+      [
+       "larynx",
+       "LAIR-inks"
+      ],
+      [
+       "trachea",
+       "TRAY-kee-uh"
+      ],
+      [
+       "alveoli",
+       "al-VEE-uh-ly"
+      ]
+     ]
+    },
+    {
+     "text": "The **lungs** themselves, right versus left.",
+     "start": 42.51,
+     "end": 44.89
+    },
+    {
+     "text": "Then physiology, in **four processes**: ventilation, external respiration, gas transport, and internal respiration. And how breathing is regulated.",
+     "start": 45.34,
+     "end": 55.44
+    }
+   ],
+   "end": 56.54
+  },
+  {
+   "lec": "Callbacks",
+   "title": "You already know this",
+   "img": null,
+   "terms": [
+    "L8 · Skull bones",
+    "L5 · Cartilage & epithelium",
+    "L17 · Hemoglobin",
+    "L20 · Chemoreceptors"
+   ],
+   "seg": "callback",
+   "start": 56.54,
+   "tstart": 56.54,
+   "tend": 57.65,
+   "lines": [
+    {
+     "text": "Lots comes back today.",
+     "start": 58.35,
+     "end": 59.77
+    },
+    {
+     "text": "**Lecture 8**: the **skull**. Ethmoid, sphenoid, vomer, the nasal conchae, and the paranasal sinuses all reappear.",
+     "start": 60.22,
+     "end": 67.94,
+     "pron": [
+      [
+       "ethmoid",
+       "ETH-moyd"
+      ],
+      [
+       "sphenoid",
+       "SFEE-noyd"
+      ],
+      [
+       "conchae",
+       "KONG-kee"
+      ],
+      [
+       "paranasal",
+       "pair-uh-NAY-zul"
+      ]
+     ]
+    },
+    {
+     "text": "**Lecture 5**: **hyaline and elastic cartilage**, and the epithelium types. Simple squamous is back, this time in the alveoli.",
+     "start": 68.39,
+     "end": 76.79
+    },
+    {
+     "text": "**Lecture 17**: **hemoglobin**, four irons carrying four oxygens.",
+     "start": 77.24,
+     "end": 81.77,
+     "pron": [
+      [
+       "hemoglobin",
+       "HEE-muh-gloh-bin"
+      ]
+     ]
+    },
+    {
+     "text": "**Lecture 20**: **chemoreceptors** that sense carbon dioxide, pH, and oxygen. They also drive breathing.",
+     "start": 82.22,
+     "end": 89.62,
+     "pron": [
+      [
+       "chemoreceptor",
+       "kee-moh-ree-SEP-ter"
+      ]
+     ]
+    }
+   ],
+   "end": 90.72
+  },
+  {
+   "lec": "L26 · Slide 3–4",
+   "title": "Functions and organization",
+   "img": null,
+   "terms": [
+    "Gas exchange",
+    "pH",
+    "Upper tract",
+    "Lower tract"
+   ],
+   "seg": "core",
+   "slide": "3–4",
+   "start": 90.72,
+   "tstart": 90.72,
+   "tend": 92.43,
+   "lines": [
+    {
+     "text": "The main functions: exchanging oxygen and carbon dioxide between blood and the outside air, and regulating pH.",
+     "start": 93.13,
+     "end": 101.03
+    },
+    {
+     "text": "Extras: filtering, warming, and humidifying air, smell, and making sounds for speech.",
+     "start": 101.48,
+     "end": 106.94
+    },
+    {
+     "text": "The **upper tract** is the nose, nasal cavity, and pharynx.",
+     "start": 107.39,
+     "end": 110.92
+    },
+    {
+     "text": "The **lower tract** is the larynx, trachea, bronchi, bronchioles, and alveoli.",
+     "start": 111.37,
+     "end": 116.0,
+     "pron": [
+      [
+       "bronchi",
+       "BRONG-ky"
+      ],
+      [
+       "bronchiole",
+       "BRONG-kee-ohl"
+      ]
+     ]
+    }
+   ],
+   "end": 117.1
+  },
+  {
+   "lec": "L26 · Slide 6–9",
+   "title": "Nose and nasal cavity",
+   "img": "L26_09.jpg",
+   "terms": [
+    "Nares",
+    "Nasal septum",
+    "Conchae",
+    "Meatuses"
+   ],
+   "seg": "core",
+   "slide": "6–9",
+   "start": 117.1,
+   "tstart": 117.1,
+   "tend": 118.62,
+   "lines": [
+    {
+     "text": "The nose is nasal bones, hyaline cartilage, and dense irregular connective tissue covered by skin. The nostrils are called **nares**.",
+     "start": 119.32,
+     "end": 128.62,
+     "pron": [
+      [
+       "nares",
+       "NAIR-eez"
+      ]
+     ]
+    },
+    {
+     "text": "The nasal cavity warms, humidifies, and cleans incoming air. The palates form its floor.",
+     "start": 129.07,
+     "end": 134.82
+    },
+    {
+     "text": "The **nasal septum** divides it in two: cartilage in front, and the ethmoid and vomer bones in back.",
+     "start": 135.27,
+     "end": 141.43
+    },
+    {
+     "text": "Three pairs of **conchae**, superior, middle, and inferior, stir up the air. The passages between them are called **meatuses**.",
+     "start": 141.88,
+     "end": 149.59,
+     "pron": [
+      [
+       "meatus",
+       "mee-AY-tus"
+      ]
+     ]
+    }
+   ],
+   "end": 150.69
+  },
+  {
+   "lec": "L26 · Slide 10–11",
+   "title": "Paranasal sinuses: FEMS",
+   "img": "L26_11.jpg",
+   "terms": [
+    "Frontal",
+    "Ethmoid",
+    "Maxillary",
+    "Sphenoid"
+   ],
+   "seg": "core",
+   "slide": "10–11",
+   "start": 150.69,
+   "tstart": 150.69,
+   "tend": 153.23,
+   "lines": [
+    {
+     "text": "**Paranasal sinuses** are air spaces in the skull bones that connect to the nasal cavity. They filter air and lighten the skull.",
+     "start": 153.93,
+     "end": 161.9
+    },
+    {
+     "text": "Four pairs. Memory trick: **FEMS**. Frontal, ethmoid, maxillary, sphenoid.",
+     "start": 162.35,
+     "end": 167.41,
+     "say": "Four pairs. Memory trick: fems. Frontal, ethmoid, maxillary, sphenoid."
+    }
+   ],
+   "end": 168.51
+  },
+  {
+   "lec": "L26 · Slide 12–14",
+   "title": "Pharynx",
+   "img": "L26_14.jpg",
+   "terms": [
+    "Nasopharynx",
+    "Oropharynx",
+    "Laryngopharynx",
+    "Eustachian tubes"
+   ],
+   "seg": "core",
+   "slide": "12–14",
+   "start": 168.51,
+   "tstart": 168.51,
+   "tend": 169.24,
+   "lines": [
+    {
+     "text": "You met the pharynx in Lecture 23. Today adds what travels where.",
+     "start": 169.94,
+     "end": 174.14
+    },
+    {
+     "text": "The **nasopharynx** carries air only. The **Eustachian tubes**, or auditory tubes, connect it to the middle ear to equalize pressure.",
+     "start": 174.59,
+     "end": 182.53,
+     "pron": [
+      [
+       "nasopharynx",
+       "nay-zoh-FAIR-inks"
+      ],
+      [
+       "Eustachian",
+       "yoo-STAY-shun"
+      ]
+     ]
+    },
+    {
+     "text": "The **oropharynx** and **laryngopharynx** carry both air and food. The laryngopharynx continues into both the larynx and the esophagus.",
+     "start": 182.98,
+     "end": 191.58,
+     "pron": [
+      [
+       "oropharynx",
+       "or-oh-FAIR-inks"
+      ],
+      [
+       "laryngopharynx",
+       "luh-ring-goh-FAIR-inks"
+      ]
+     ]
+    }
+   ],
+   "end": 192.68
+  },
+  {
+   "lec": "L26 · Slide 16–19",
+   "title": "Larynx: the voice box",
+   "img": "L26_19.jpg",
+   "terms": [
+    "Epiglottis",
+    "Thyroid cartilage",
+    "Adam's apple",
+    "Cricoid cartilage"
+   ],
+   "seg": "core",
+   "slide": "16–19",
+   "start": 192.68,
+   "tstart": 192.68,
+   "tend": 194.2,
+   "lines": [
+    {
+     "text": "The **larynx**, or voice box, separates air from food, conducts air, makes sound, and takes part in sneezing and coughing.",
+     "start": 194.9,
+     "end": 202.3
+    },
+    {
+     "text": "The **epiglottis**, made of elastic cartilage, closes over the larynx when you swallow.",
+     "start": 202.75,
+     "end": 207.67,
+     "pron": [
+      [
+       "epiglottis",
+       "ep-ih-GLOT-is"
+      ]
+     ]
+    },
+    {
+     "text": "The **thyroid cartilage** is shield-shaped hyaline cartilage. Its front point is the laryngeal prominence, or **Adam's apple**.",
+     "start": 208.12,
+     "end": 216.02
+    },
+    {
+     "text": "The **cricoid cartilage** sits just below it.",
+     "start": 216.47,
+     "end": 218.9,
+     "pron": [
+      [
+       "cricoid",
+       "KRY-koyd"
+      ]
+     ]
+    }
+   ],
+   "end": 220.0
+  },
+  {
+   "lec": "L26 · Slide 20–21",
+   "title": "Vocal folds",
+   "img": "L26_21.jpg",
+   "terms": [
+    "True vocal cords",
+    "False vocal cords",
+    "Glottis"
+   ],
+   "seg": "core",
+   "slide": "20–21",
+   "start": 220.0,
+   "tstart": 220.0,
+   "tend": 221.02,
+   "lines": [
+    {
+     "text": "The vocal ligaments are elastic connective tissue covered by mucosa, forming the vocal folds, or **true vocal cords**. They vibrate to make sound. They're white because they have no blood supply.",
+     "start": 221.72,
+     "end": 234.16,
+     "pron": [
+      [
+       "mucosa",
+       "myoo-KOH-suh"
+      ]
+     ]
+    },
+    {
+     "text": "The vestibular folds, or **false vocal cords**, sit above them and protect them.",
+     "start": 234.61,
+     "end": 239.18
+    },
+    {
+     "text": "The **glottis** is the vocal folds plus the space between them.",
+     "start": 239.63,
+     "end": 242.84,
+     "pron": [
+      [
+       "glottis",
+       "GLOT-is"
+      ]
+     ]
+    }
+   ],
+   "end": 243.94
+  },
+  {
+   "lec": "L26 · Slide 22–24",
+   "title": "Trachea and carina",
+   "img": "L26_24.jpg",
+   "terms": [
+    "C-shaped rings",
+    "Open in back",
+    "Carina"
+   ],
+   "seg": "core",
+   "slide": "22–24",
+   "start": 243.94,
+   "tstart": 243.94,
+   "tend": 245.2,
+   "lines": [
+    {
+     "text": "The **trachea**, or windpipe, is held open by **C-shaped rings** of cartilage.",
+     "start": 245.9,
+     "end": 250.47
+    },
+    {
+     "text": "The open side of each C faces back, because the esophagus sits right behind it.",
+     "start": 250.92,
+     "end": 255.82
+    },
+    {
+     "text": "The **carina** is the internal ridge where the trachea splits into the two main bronchi. It's extremely sensitive and triggers a forceful cough.",
+     "start": 256.27,
+     "end": 264.88,
+     "pron": [
+      [
+       "carina",
+       "kuh-RY-nuh"
+      ]
+     ]
+    }
+   ],
+   "end": 265.98
+  },
+  {
+   "lec": "L26 · Slide 25–29",
+   "title": "The bronchial tree",
+   "img": "L26_29.jpg",
+   "terms": [
+    "Primary",
+    "Secondary",
+    "Tertiary",
+    "Bronchioles"
+   ],
+   "seg": "core",
+   "slide": "25–29",
+   "start": 265.98,
+   "tstart": 265.98,
+   "tend": 267.04,
+   "lines": [
+    {
+     "text": "The **primary** bronchi enter each lung at the hilum.",
+     "start": 267.74,
+     "end": 270.38,
+     "pron": [
+      [
+       "hilum",
+       "HY-lum"
+      ]
+     ]
+    },
+    {
+     "text": "The right primary bronchus is short, wide, and vertical, so inhaled objects lodge there more often. The left is long, narrow, and curved.",
+     "start": 270.83,
+     "end": 279.95
+    },
+    {
+     "text": "**Secondary**, or lobar, bronchi go to each lobe: three on the right, two on the left.",
+     "start": 280.4,
+     "end": 285.38
+    },
+    {
+     "text": "**Tertiary**, or segmental, bronchi serve the lung segments. All bronchi have hyaline cartilage.",
+     "start": 285.83,
+     "end": 292.16
+    },
+    {
+     "text": "**Bronchioles** have no cartilage, a thick layer of smooth muscle, and a diameter under a millimeter. Terminal bronchioles end the conducting zone. Respiratory bronchioles begin the respiratory zone.",
+     "start": 292.61,
+     "end": 305.19
+    }
+   ],
+   "end": 306.29
+  },
+  {
+   "lec": "L26 · Slide 30–32",
+   "title": "Conducting zone versus respiratory zone",
+   "img": "L26_32.jpg",
+   "terms": [
+    "Conducting zone",
+    "Respiratory zone",
+    "Alveolar sacs"
+   ],
+   "seg": "core",
+   "slide": "30–32",
+   "start": 306.29,
+   "tstart": 306.29,
+   "tend": 308.83,
+   "lines": [
+    {
+     "text": "The **conducting zone** only moves air: nose, pharynx, larynx, trachea, bronchi, and terminal bronchioles.",
+     "start": 309.53,
+     "end": 316.45
+    },
+    {
+     "text": "The **respiratory zone** does gas exchange: respiratory bronchioles, alveolar ducts, and alveoli.",
+     "start": 316.9,
+     "end": 322.99
+    },
+    {
+     "text": "Respiratory bronchioles have simple cuboidal epithelium. Alveolar ducts have simple squamous.",
+     "start": 323.44,
+     "end": 329.47
+    },
+    {
+     "text": "**Alveolar sacs** are clusters of alveoli, like bunches of grapes.",
+     "start": 329.92,
+     "end": 333.85
+    }
+   ],
+   "end": 334.95
+  },
+  {
+   "lec": "L26 · Slide 33–36",
+   "title": "The alveolus",
+   "img": "L26_36.jpg",
+   "terms": [
+    "Type I pneumocytes",
+    "Type II · surfactant",
+    "Dust cells",
+    "Respiratory membrane"
+   ],
+   "seg": "core",
+   "slide": "33–36",
+   "start": 334.95,
+   "tstart": 334.95,
+   "tend": 335.81,
+   "lines": [
+    {
+     "text": "Each lung has **300 to 400 million** alveoli, wrapped in pulmonary capillaries. They give the lung its spongy feel.",
+     "start": 336.51,
+     "end": 344.74
+    },
+    {
+     "text": "**Type one pneumocytes**, simple squamous cells, form 95 percent of the wall.",
+     "start": 345.19,
+     "end": 350.06,
+     "pron": [
+      [
+       "pneumocyte",
+       "NOO-muh-site"
+      ]
+     ]
+    },
+    {
+     "text": "**Type two pneumocytes**, or surfactant cells, secrete an oily **surfactant** that keeps alveoli from collapsing.",
+     "start": 350.51,
+     "end": 356.91,
+     "pron": [
+      [
+       "surfactant",
+       "ser-FAK-tunt"
+      ]
+     ]
+    },
+    {
+     "text": "**Dust cells** are macrophages that engulf microorganisms.",
+     "start": 357.36,
+     "end": 361.21,
+     "pron": [
+      [
+       "macrophage",
+       "MAK-ruh-fayj"
+      ]
+     ]
+    },
+    {
+     "text": "Gases cross the **respiratory membrane**: the alveolar wall, the capillary wall, and their fused basement membranes.",
+     "start": 361.66,
+     "end": 368.54
+    }
+   ],
+   "end": 369.64
+  },
+  {
+   "lec": "L26 · Slide 38–41",
+   "title": "Right lung, left lung, and pleura",
+   "img": "L26_40.jpg",
+   "terms": [
+    "3 lobes vs 2",
+    "Fissures",
+    "Cardiac notch",
+    "Pleura"
+   ],
+   "seg": "core",
+   "slide": "38–41",
+   "start": 369.64,
+   "tstart": 369.64,
+   "tend": 371.63,
+   "lines": [
+    {
+     "text": "The lungs are cone-shaped, with an apex on top, a base on the diaphragm, and a hilum where bronchi and vessels enter.",
+     "start": 372.33,
+     "end": 379.54
+    },
+    {
+     "text": "The **right lung** has three lobes, superior, middle, and inferior, separated by the horizontal and oblique fissures.",
+     "start": 379.99,
+     "end": 387.14
+    },
+    {
+     "text": "The **left lung** has two lobes and one oblique fissure, plus the lingula and the **cardiac notch**, which makes room for the heart.",
+     "start": 387.59,
+     "end": 394.81,
+     "pron": [
+      [
+       "lingula",
+       "LING-gyoo-luh"
+      ]
+     ]
+    },
+    {
+     "text": "The **pleura** is the lungs' serous membrane: visceral pleura on the lung, parietal pleura on the chest wall, and serous fluid between.",
+     "start": 395.26,
+     "end": 403.5,
+     "pron": [
+      [
+       "pleura",
+       "PLOOR-uh"
+      ]
+     ]
+    }
+   ],
+   "end": 404.6
+  },
+  {
+   "lec": "L26 · Slide 43–48",
+   "title": "Inspiration: active",
+   "img": "L26_46.jpg",
+   "terms": [
+    "Diaphragm",
+    "External intercostals",
+    "SCM · scalenes · pec minor",
+    "Boyle's law"
+   ],
+   "seg": "core",
+   "slide": "43–48",
+   "start": 404.6,
+   "tstart": 404.6,
+   "tend": 406.3,
+   "lines": [
+    {
+     "text": "Four processes run at once. The first is **pulmonary ventilation**, or breathing, with two phases.",
+     "start": 407.0,
+     "end": 413.44
+    },
+    {
+     "text": "**Inspiration** is active: muscles must contract.",
+     "start": 413.89,
+     "end": 417.06
+    },
+    {
+     "text": "The primary muscles, always used, are the **diaphragm** and the **external intercostals**.",
+     "start": 417.51,
+     "end": 422.62
+    },
+    {
+     "text": "For a forced or deep breath in, add the sternocleidomastoid, the scalenes, and pectoralis minor.",
+     "start": 423.07,
+     "end": 429.22
+    },
+    {
+     "text": "Contracting these muscles increases the volume of the chest. By **Boyle's law**, volume and pressure are inverse. More volume, less pressure, and air rushes in.",
+     "start": 429.67,
+     "end": 440.04
+    }
+   ],
+   "end": 441.14
+  },
+  {
+   "lec": "L26 · Slide 49–52",
+   "title": "Expiration: passive",
+   "img": "L26_50.jpg",
+   "terms": [
+    "Passive",
+    "Abdominals",
+    "Internal intercostals"
+   ],
+   "seg": "core",
+   "slide": "49–52",
+   "start": 441.14,
+   "tstart": 441.14,
+   "tend": 442.79,
+   "lines": [
+    {
+     "text": "**Expiration** is passive. No muscles need to contract.",
+     "start": 443.49,
+     "end": 446.89
+    },
+    {
+     "text": "The muscles relax, chest volume drops, pressure rises, and air rushes out.",
+     "start": 447.34,
+     "end": 451.79
+    },
+    {
+     "text": "For a forced breath out, the abdominals and internal intercostals help.",
+     "start": 452.24,
+     "end": 456.45
+    }
+   ],
+   "end": 457.55
+  },
+  {
+   "lec": "L26 · Slide 53–55",
+   "title": "Volumes and capacities",
+   "img": "L26_55.jpg",
+   "terms": [
+    "Tidal volume",
+    "Reserve volumes",
+    "Residual volume",
+    "Vital capacity"
+   ],
+   "seg": "core",
+   "slide": "53–55",
+   "start": 457.55,
+   "tstart": 457.55,
+   "tend": 459.1,
+   "lines": [
+    {
+     "text": "Four volumes. **Tidal volume** is one normal breath.",
+     "start": 459.8,
+     "end": 463.09
+    },
+    {
+     "text": "Inspiratory reserve volume is the extra you can force in. Expiratory reserve volume is the extra you can force out.",
+     "start": 463.54,
+     "end": 471.43
+    },
+    {
+     "text": "**Residual volume** is what stays in the lungs even after a forced exhale.",
+     "start": 471.88,
+     "end": 476.39
+    },
+    {
+     "text": "Capacities are sums. Inspiratory capacity is tidal plus inspiratory reserve. Functional residual capacity is expiratory reserve plus residual.",
+     "start": 476.84,
+     "end": 487.89
+    },
+    {
+     "text": "**Vital capacity** is everything you can move: tidal plus both reserves. Total lung capacity is all four volumes.",
+     "start": 488.34,
+     "end": 496.02
+    }
+   ],
+   "end": 497.12
+  },
+  {
+   "lec": "L26 · Slide 56–58",
+   "title": "External respiration",
+   "img": "L26_57.jpg",
+   "terms": [
+    "Alveoli ↔ blood",
+    "Partial pressure",
+    "Dalton's law",
+    "Henry's law"
+   ],
+   "seg": "core",
+   "slide": "56–58",
+   "start": 497.12,
+   "tstart": 497.12,
+   "tend": 498.49,
+   "lines": [
+    {
+     "text": "**External respiration**, or alveolar gas exchange, moves gases between the alveoli and the pulmonary capillaries.",
+     "start": 499.19,
+     "end": 506.61
+    },
+    {
+     "text": "Each gas moves down its own **partial pressure** gradient. Oxygen moves from alveoli into blood. Carbon dioxide moves from blood into alveoli.",
+     "start": 507.06,
+     "end": 516.84
+    },
+    {
+     "text": "**Dalton's law**: total gas pressure is the sum of each gas's partial pressure.",
+     "start": 517.29,
+     "end": 521.99
+    },
+    {
+     "text": "**Henry's law**: how much gas dissolves in a liquid depends on that gas's partial pressure.",
+     "start": 522.44,
+     "end": 527.78
+    }
+   ],
+   "end": 528.88
+  },
+  {
+   "lec": "L26 · Slide 59–61",
+   "title": "Gas transport",
+   "img": "L26_61.jpg",
+   "terms": [
+    "98% on hemoglobin",
+    "70% bicarbonate",
+    "Temperature effect",
+    "Bohr effect"
+   ],
+   "seg": "core",
+   "slide": "59–61",
+   "start": 528.88,
+   "tstart": 528.88,
+   "tend": 529.97,
+   "lines": [
+    {
+     "text": "**Gas transport** is the cardiovascular system's job.",
+     "start": 530.67,
+     "end": 533.93
+    },
+    {
+     "text": "Oxygen: 98 percent rides on hemoglobin's iron as oxyhemoglobin. 2 percent dissolves in plasma.",
+     "start": 534.38,
+     "end": 542.11,
+     "pron": [
+      [
+       "oxyhemoglobin",
+       "ok-see-HEE-muh-gloh-bin"
+      ]
+     ]
+    },
+    {
+     "text": "Carbon dioxide: 70 percent travels as bicarbonate in plasma, 23 percent rides on hemoglobin's globin, and 7 percent dissolves.",
+     "start": 542.56,
+     "end": 552.73
+    },
+    {
+     "text": "Hemoglobin's grip on oxygen changes. Cooperative binding: each oxygen that binds makes the next one bind more easily.",
+     "start": 553.18,
+     "end": 561.75
+    },
+    {
+     "text": "Two things make hemoglobin let go: higher temperature, and more hydrogen ions from carbon dioxide. That second one is the **Bohr effect**.",
+     "start": 562.2,
+     "end": 571.66
+    },
+    {
+     "text": "So hot, busy, acidic tissues get more oxygen, right where it's needed.",
+     "start": 572.11,
+     "end": 576.51
+    }
+   ],
+   "end": 577.61
+  },
+  {
+   "lec": "L26 · Slide 62–63",
+   "title": "Internal respiration",
+   "img": "L26_63.jpg",
+   "terms": [
+    "Blood ↔ tissues",
+    "Systemic gas exchange"
+   ],
+   "seg": "core",
+   "slide": "62–63",
+   "start": 577.61,
+   "tstart": 577.61,
+   "tend": 578.97,
+   "lines": [
+    {
+     "text": "**Internal respiration**, or systemic gas exchange, happens between systemic capillaries and the body's cells.",
+     "start": 579.67,
+     "end": 586.72
+    },
+    {
+     "text": "Same rule, opposite direction: oxygen moves from blood into tissues, and carbon dioxide moves from tissues into blood.",
+     "start": 587.17,
+     "end": 595.21
+    }
+   ],
+   "end": 596.31
+  },
+  {
+   "lec": "L26 · Slide 65–66",
+   "title": "Regulating breathing",
+   "img": null,
+   "terms": [
+    "Medulla & pons",
+    "Phrenic nerve",
+    "12–15 breaths/min",
+    "Chemoreceptors"
+   ],
+   "seg": "core",
+   "slide": "65–66",
+   "start": 596.31,
+   "tstart": 596.31,
+   "tend": 597.49,
+   "lines": [
+    {
+     "text": "The **respiratory center** is in the brainstem: the medulla oblongata and the pons.",
+     "start": 598.19,
+     "end": 603.13
+    },
+    {
+     "text": "It drives the breathing muscles through the phrenic and intercostal nerves, setting rhythm and depth.",
+     "start": 603.58,
+     "end": 608.94,
+     "pron": [
+      [
+       "phrenic",
+       "FREN-ik"
+      ]
+     ]
+    },
+    {
+     "text": "Normal quiet breathing, called eupnea, is **12 to 15 breaths a minute**.",
+     "start": 609.39,
+     "end": 613.91,
+     "pron": [
+      [
+       "eupnea",
+       "YOOP-nee-uh"
+      ]
+     ]
+    },
+    {
+     "text": "Chemoreceptors monitor hydrogen ions, oxygen, and carbon dioxide.",
+     "start": 614.36,
+     "end": 619.49
+    },
+    {
+     "text": "Age, gender, activity, speech, emotions, and conscious control also change breathing.",
+     "start": 619.94,
+     "end": 625.84
+    }
+   ],
+   "end": 626.94
+  },
+  {
+   "lec": "Beyond the slides",
+   "title": "On the table",
+   "img": null,
+   "terms": [
+    "Accessory muscles",
+    "Positioning",
+    "Breathing"
+   ],
+   "seg": "table",
+   "start": 626.94,
+   "tstart": 626.94,
+   "tend": 627.69,
+   "lines": [
+    {
+     "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
+     "start": 628.39,
+     "end": 634.33
+    },
+    {
+     "text": "When the sternocleidomastoid, scalenes, and pec minor work on every breath instead of just forced breaths, they get tight. That's our client from the opening.",
+     "start": 634.78,
+     "end": 644.18
+    },
+    {
+     "text": "Clients with breathing conditions may be more comfortable partly reclined or side-lying than flat. MA1's positioning class covers this.",
+     "start": 644.63,
+     "end": 653.93
+    },
+    {
+     "text": "Face-down time can congest the sinuses. A short stint prone, or a well-adjusted face cradle, helps.",
+     "start": 654.38,
+     "end": 660.96
+    },
+    {
+     "text": "And slow, easy breathing on the table is a simple way to help a client relax.",
+     "start": 661.41,
+     "end": 666.3
+    }
+   ],
+   "end": 667.4
+  },
+  {
+   "lec": "After class",
+   "title": "Quick check",
+   "img": null,
+   "terms": [
+    "5 questions"
+   ],
+   "seg": "check",
+   "start": 667.4,
+   "tstart": 667.4,
+   "tend": 668.09,
+   "lines": [
+    {
+     "text": "Quick check. Answer out loud or in your head before the answer plays.",
+     "start": 668.79,
+     "end": 672.63
+    },
+    {
+     "text": "Name the four pairs of paranasal sinuses.",
+     "start": 673.08,
+     "end": 675.7
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 676.15,
+     "end": 680.15
+    },
+    {
+     "text": "**Frontal, ethmoid, maxillary, sphenoid.** FEMS.",
+     "start": 680.15,
+     "end": 683.83
+    },
+    {
+     "text": "Which lung has three lobes?",
+     "start": 684.28,
+     "end": 685.73
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 686.18,
+     "end": 690.18
+    },
+    {
+     "text": "**The right lung.**",
+     "start": 690.18,
+     "end": 691.03
+    },
+    {
+     "text": "What do type two pneumocytes secrete?",
+     "start": 691.48,
+     "end": 693.35
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 693.8,
+     "end": 697.8
+    },
+    {
+     "text": "**Surfactant**, which keeps alveoli from collapsing.",
+     "start": 697.8,
+     "end": 700.59
+    },
+    {
+     "text": "Is normal expiration active or passive?",
+     "start": 701.04,
+     "end": 703.55
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 704.0,
+     "end": 708.0
+    },
+    {
+     "text": "**Passive.** Inspiration is active.",
+     "start": 708.0,
+     "end": 710.12
+    },
+    {
+     "text": "How is most carbon dioxide carried in the blood?",
+     "start": 710.57,
+     "end": 713.27
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 713.72,
+     "end": 717.72
+    },
+    {
+     "text": "**As bicarbonate in plasma**, about 70 percent.",
+     "start": 717.72,
+     "end": 720.87
+    }
+   ],
+   "end": 721.97
+  },
+  {
+   "lec": "After class",
+   "title": "Recap",
+   "img": null,
+   "terms": [
+    "Conduct",
+    "Exchange",
+    "Ventilate",
+    "Transport"
+   ],
+   "seg": "recap",
+   "start": 721.97,
+   "tstart": 721.97,
+   "tend": 722.57,
+   "lines": [
+    {
+     "text": "Air is conducted from the nose to the terminal bronchioles, and exchanged in the respiratory bronchioles, alveolar ducts, and alveoli.",
+     "start": 723.27,
+     "end": 731.44
+    },
+    {
+     "text": "Inspiration is active, driven by the diaphragm and external intercostals. Expiration is passive.",
+     "start": 731.89,
+     "end": 738.63
+    },
+    {
+     "text": "Oxygen and carbon dioxide move down their partial pressure gradients, in the lungs and again in the tissues, with hemoglobin carrying most of the oxygen.",
+     "start": 739.08,
+     "end": 749.06
+    },
+    {
+     "text": "Next up is winter break. A&P picks up on Tuesday, January 5th, with the urinary system.",
+     "start": 749.51,
+     "end": 755.71
+    }
+   ],
+   "end": 756.81
+  }
+ ],
+ "duration": 756.81,
+ "audio": "stories/p26.mp3"
+}

@@ -70,7 +70,7 @@ IPA = {
  "meissner's": "mˈaɪsnɚz",
  "krause": "kɹˈaʊz",
  "lysis": "lˈaɪsɪs",
- "rh": "ˈɑːɹ ˈeɪtʃ",
+ "rh": "ˈɑːɹ ˈeɪtʃ", "hilum": "hˈaɪləm",
  "vasodilation": "vˌeɪzoʊdaɪlˈeɪʃən", "vasoconstriction": "vˌeɪzoʊkənstɹˈɪkʃən",
  "vasoconstrictor": "vˌeɪzoʊkənstɹˈɪktɚ",
  "ism": "ˌaɪˌɛsˈɛm",
