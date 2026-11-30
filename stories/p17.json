@@ -1121,15 +1121,15 @@
     {
      "text": "Step one, **vascular spasm**. Smooth muscle in the injured vessel wall contracts. That's **vasoconstriction**.",
      "start": 629.1,
-     "end": 635.96
+     "end": 636.08
     },
     {
      "text": "It slows blood flow and limits how much leaks out.",
-     "start": 636.41,
-     "end": 639.22
+     "start": 636.53,
+     "end": 639.34
     }
    ],
-   "end": 640.32
+   "end": 640.44
   },
   {
    "lec": "L17 · Slide 42–43",
@@ -1142,19 +1142,19 @@
    ],
    "seg": "core",
    "slide": "42–43",
-   "start": 640.32,
-   "tstart": 640.32,
-   "tend": 642.07,
+   "start": 640.44,
+   "tstart": 640.44,
+   "tend": 642.19,
    "lines": [
     {
      "text": "Step two, the **platelet plug**. Damage **exposes collagen** fibers in the vessel wall.",
-     "start": 642.77,
-     "end": 647.89
+     "start": 642.89,
+     "end": 648.01
     },
     {
      "text": "Platelets stick to that collagen through **von Willebrand factor**, a bridge between the two.",
-     "start": 648.34,
-     "end": 653.34,
+     "start": 648.46,
+     "end": 653.46,
      "pron": [
       [
        "von Willebrand",
@@ -1164,16 +1164,16 @@
     },
     {
      "text": "Stuck platelets draw in more platelets, which draw in more. That's **positive feedback**, your Lecture 1 example.",
-     "start": 653.79,
-     "end": 660.42
+     "start": 653.91,
+     "end": 660.54
     },
     {
      "text": "The plug blocks blood from flowing out through the damaged wall.",
-     "start": 660.87,
-     "end": 663.99
+     "start": 660.99,
+     "end": 664.11
     }
    ],
-   "end": 665.09
+   "end": 665.21
   },
   {
    "lec": "L17 · Slide 44–47",
@@ -1187,14 +1187,14 @@
    ],
    "seg": "core",
    "slide": "44–47",
-   "start": 665.09,
-   "tstart": 665.09,
-   "tend": 666.88,
+   "start": 665.21,
+   "tstart": 665.21,
+   "tend": 667.0,
    "lines": [
     {
      "text": "Step three, **coagulation**: the clot itself. It needs calcium, clotting factors I through XIII, platelets, and vitamin K.",
-     "start": 667.58,
-     "end": 675.92,
+     "start": 667.7,
+     "end": 676.04,
      "say": "Step three, coagulation: the clot itself. It needs calcium, clotting factors one through thirteen, platelets, and vitamin K.",
      "pron": [
       [
@@ -1205,18 +1205,18 @@
     },
     {
      "text": "The **intrinsic** pathway starts with damage inside the vessel wall. The **extrinsic** pathway starts with damage to tissue outside the vessel.",
-     "start": 676.37,
-     "end": 684.9
+     "start": 676.49,
+     "end": 685.02
     },
     {
      "text": "Both converge on a common pathway.",
-     "start": 685.35,
-     "end": 687.3
+     "start": 685.47,
+     "end": 687.42
     },
     {
      "text": "Active factor X helps make prothrombin activator. That turns prothrombin into **thrombin**.",
-     "start": 687.75,
-     "end": 693.82,
+     "start": 687.87,
+     "end": 693.94,
      "say": "Active factor ten helps make prothrombin activator. That turns prothrombin into thrombin.",
      "pron": [
       [
@@ -1231,8 +1231,8 @@
     },
     {
      "text": "Thrombin turns soluble fibrinogen into insoluble **fibrin**.",
-     "start": 694.27,
-     "end": 698.39,
+     "start": 694.39,
+     "end": 698.5,
      "pron": [
       [
        "fibrin",
@@ -1242,16 +1242,16 @@
     },
     {
      "text": "Fibrin forms a spiderweb mesh that traps red cells, white cells, and platelets. That's the clot.",
-     "start": 698.84,
-     "end": 704.85
+     "start": 698.95,
+     "end": 704.97
     },
     {
      "text": "Remember those dissolved fibers from Lecture 5? This is them, turned solid.",
-     "start": 705.3,
-     "end": 710.03
+     "start": 705.42,
+     "end": 710.14
     }
    ],
-   "end": 711.13
+   "end": 711.24
   },
   {
    "lec": "L17 · Slide 48",
@@ -1264,24 +1264,24 @@
    ],
    "seg": "core",
    "slide": "48",
-   "start": 711.13,
-   "tstart": 711.13,
-   "tend": 712.09,
+   "start": 711.24,
+   "tstart": 711.24,
+   "tend": 712.2,
    "lines": [
     {
      "text": "A clot is only temporary.",
-     "start": 712.79,
-     "end": 714.44
+     "start": 712.9,
+     "end": 714.56
     },
     {
      "text": "**Retraction** begins almost right away. The clot shrinks as the vessel walls are pulled closer together.",
-     "start": 714.89,
-     "end": 720.94
+     "start": 715.01,
+     "end": 721.06
     },
     {
      "text": "**Fibrinolysis** begins within 2 days. **Plasmin** breaks down the fibrin framework.",
-     "start": 721.39,
-     "end": 726.49,
+     "start": 721.51,
+     "end": 726.6,
      "pron": [
       [
        "fibrinolysis",
@@ -1294,7 +1294,7 @@
      ]
     }
    ],
-   "end": 727.59
+   "end": 727.7
   },
   {
    "lec": "L17 · Slide 49",
@@ -1307,19 +1307,19 @@
    ],
    "seg": "core",
    "slide": "49",
-   "start": 727.59,
-   "tstart": 727.59,
-   "tend": 729.66,
+   "start": 727.7,
+   "tstart": 727.7,
+   "tend": 729.78,
    "lines": [
     {
      "text": "Three words that are easy to mix up.",
-     "start": 730.36,
-     "end": 732.37
+     "start": 730.48,
+     "end": 732.49
     },
     {
      "text": "A **thrombus** stays put on the vessel wall. It can be a clot, calcium, fat, or another deposit.",
-     "start": 732.82,
-     "end": 738.84,
+     "start": 732.94,
+     "end": 738.95,
      "pron": [
       [
        "thrombus",
@@ -1329,8 +1329,8 @@
     },
     {
      "text": "An **embolus** is a piece that has broken away and travels.",
-     "start": 739.29,
-     "end": 742.71,
+     "start": 739.4,
+     "end": 742.83,
      "pron": [
       [
        "embolus",
@@ -1340,8 +1340,8 @@
     },
     {
      "text": "An **embolism** is an embolus stuck in a smaller vessel, blocking blood flow.",
-     "start": 743.16,
-     "end": 747.69,
+     "start": 743.28,
+     "end": 747.8,
      "pron": [
       [
        "embolism",
@@ -1351,11 +1351,11 @@
     },
     {
      "text": "Stays. Travels. Stuck.",
-     "start": 748.14,
-     "end": 749.72
+     "start": 748.25,
+     "end": 749.83
     }
    ],
-   "end": 750.82
+   "end": 750.93
   },
   {
    "lec": "L17 · Slide 50–59",
@@ -1369,29 +1369,29 @@
    ],
    "seg": "core",
    "slide": "50–59",
-   "start": 750.82,
-   "tstart": 750.82,
-   "tend": 752.63,
+   "start": 750.93,
+   "tstart": 750.93,
+   "tend": 752.74,
    "lines": [
     {
      "text": "The deck ends with diseases marked FYI. Here's the short version.",
-     "start": 753.33,
-     "end": 757.47
+     "start": 753.44,
+     "end": 757.58
     },
     {
      "text": "**Anemia** means too few red cells, or blood that carries less oxygen. Iron deficiency is the most common type.",
-     "start": 757.92,
-     "end": 765.18
+     "start": 758.03,
+     "end": 765.3
     },
     {
      "text": "Several of the eight anemias tie back to today: missing iron or B vitamins, sickle cell's abnormal hemoglobin, and aplastic anemia from damaged marrow.",
-     "start": 765.63,
-     "end": 776.13
+     "start": 765.75,
+     "end": 776.25
     },
     {
      "text": "**Polycythemia** is too many red cells. The secondary type responds to high altitude, exercise, or COPD.",
-     "start": 776.58,
-     "end": 784.5,
+     "start": 776.7,
+     "end": 784.61,
      "pron": [
       [
        "polycythemia",
@@ -1401,8 +1401,8 @@
     },
     {
      "text": "Leukocytosis is a normal rise in white cells during infection. **Leukemia** is cancer of the cells that make white cells.",
-     "start": 784.95,
-     "end": 792.86,
+     "start": 785.06,
+     "end": 792.98,
      "pron": [
       [
        "leukemia",
@@ -1412,8 +1412,8 @@
     },
     {
      "text": "Thrombocytopenia is a low platelet count. **Hemophilia** is a genetic bleeding disorder from missing clotting factors.",
-     "start": 793.31,
-     "end": 800.85,
+     "start": 793.43,
+     "end": 800.97,
      "pron": [
       [
        "thrombocytopenia",
@@ -1427,11 +1427,11 @@
     },
     {
      "text": "And liver disease causes easy bruising, because the liver makes clotting factors.",
-     "start": 801.3,
-     "end": 805.98
+     "start": 801.42,
+     "end": 806.1
     }
    ],
-   "end": 807.08
+   "end": 807.2
   },
   {
    "lec": "Beyond the slides",
@@ -1445,35 +1445,35 @@
     "Gloves"
    ],
    "seg": "table",
-   "start": 807.08,
-   "tstart": 807.08,
-   "tend": 807.83,
+   "start": 807.2,
+   "tstart": 807.2,
+   "tend": 807.95,
    "lines": [
     {
      "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
-     "start": 808.53,
-     "end": 814.48
+     "start": 808.65,
+     "end": 814.59
     },
     {
      "text": "Back to our client. New York's guidelines list medication that increases bleeding as a caution. Modify the massage: lighter pressure, and no deep, specific work.",
-     "start": 814.93,
-     "end": 825.55
+     "start": 815.04,
+     "end": 825.67
     },
     {
      "text": "Deep vein thrombosis, **DVT**, is on the same caution list. A thrombus in a deep leg vein could break loose and become an embolus.",
-     "start": 826.0,
-     "end": 833.66,
+     "start": 826.12,
+     "end": 833.77,
      "say": "Deep vein thrombosis is on the same caution list. A thrombus in a deep leg vein could break loose and become an embolus."
     },
     {
      "text": "If you suspect a clot, don't massage the area, and refer the client to a doctor.",
-     "start": 834.11,
-     "end": 838.71
+     "start": 834.22,
+     "end": 838.83
     },
     {
      "text": "A **hematoma**, blood pooled in tissue, is a local contraindication. Massage the rest of the body and avoid that spot.",
-     "start": 839.16,
-     "end": 846.95,
+     "start": 839.28,
+     "end": 847.07,
      "pron": [
       [
        "hematoma",
@@ -1483,22 +1483,22 @@
     },
     {
      "text": "Remember the **Big 3** from MA1: fever, acute, inflammation. Redness, swelling, heat. Now you know part of the chemistry: histamine widens vessels and makes capillaries leaky.",
-     "start": 847.4,
-     "end": 859.35,
+     "start": 847.52,
+     "end": 859.46,
      "say": "Remember the Big 3 from M A one: fever, acute, inflammation. Redness, swelling, heat. Now you know part of the chemistry: histamine widens vessels and makes capillaries leaky."
     },
     {
      "text": "Universal precautions: wear **gloves** whenever you might touch blood or body fluids.",
-     "start": 859.8,
-     "end": 864.95
+     "start": 859.91,
+     "end": 865.07
     },
     {
      "text": "And the tired client? Fatigue has many causes. Note it in your SOAP notes, and stay within scope: we don't diagnose.",
-     "start": 865.4,
-     "end": 872.68
+     "start": 865.52,
+     "end": 872.8
     }
    ],
-   "end": 873.78
+   "end": 873.9
   },
   {
    "lec": "After class",
@@ -1508,97 +1508,97 @@
     "5 questions"
    ],
    "seg": "check",
-   "start": 873.78,
-   "tstart": 873.78,
-   "tend": 874.47,
+   "start": 873.9,
+   "tstart": 873.9,
+   "tend": 874.59,
    "lines": [
     {
      "text": "Quick check. Answer out loud or in your head before the answer plays.",
-     "start": 875.17,
-     "end": 879.01
+     "start": 875.29,
+     "end": 879.13
     },
     {
      "text": "Which blood type is the universal donor?",
-     "start": 879.46,
-     "end": 881.73
+     "start": 879.58,
+     "end": 881.85
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 882.18,
-     "end": 886.18
+     "start": 882.3,
+     "end": 886.3
     },
     {
      "text": "**Type O.** It has no A or B antigens to trigger a reaction.",
-     "start": 886.18,
-     "end": 889.89
+     "start": 886.3,
+     "end": 890.0
     },
     {
      "text": "Name the five white blood cells, from most to least numerous.",
-     "start": 890.34,
-     "end": 893.73
+     "start": 890.45,
+     "end": 893.85
     },
     {
      "text": "Pause and answer.",
      "pause": 6.0,
-     "start": 894.18,
-     "end": 900.18
+     "start": 894.3,
+     "end": 900.3
     },
     {
      "text": "**Never Let Monkeys Eat Bananas**: neutrophil, lymphocyte, monocyte, eosinophil, basophil.",
-     "start": 900.18,
-     "end": 906.31
+     "start": 900.3,
+     "end": 906.43
     },
     {
      "text": "What does thrombin do?",
-     "start": 906.76,
-     "end": 907.97
+     "start": 906.88,
+     "end": 908.09
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 908.42,
-     "end": 912.42
+     "start": 908.54,
+     "end": 912.54
     },
     {
      "text": "**It turns soluble fibrinogen into insoluble fibrin**, the mesh of the clot.",
-     "start": 912.42,
-     "end": 917.28
+     "start": 912.54,
+     "end": 917.4
     },
     {
      "text": "How many oxygen molecules can one hemoglobin carry?",
-     "start": 917.73,
-     "end": 921.04
+     "start": 917.85,
+     "end": 921.16
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 921.49,
-     "end": 925.49
+     "start": 921.61,
+     "end": 925.61
     },
     {
      "text": "**Four.** One on each heme's iron.",
-     "start": 925.49,
-     "end": 927.3
+     "start": 925.61,
+     "end": 927.42
     },
     {
      "text": "Thrombus or embolus: which one travels?",
-     "start": 927.75,
-     "end": 930.21
+     "start": 927.87,
+     "end": 930.33
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 930.66,
-     "end": 934.66
+     "start": 930.78,
+     "end": 934.78
     },
     {
      "text": "**The embolus.** A thrombus stays put.",
-     "start": 934.66,
-     "end": 936.82
+     "start": 934.78,
+     "end": 936.93
     }
    ],
-   "end": 937.92
+   "end": 938.03
   },
   {
    "lec": "After class",
@@ -1611,39 +1611,39 @@
     "Spasm · plug · clot"
    ],
    "seg": "recap",
-   "start": 937.92,
-   "tstart": 937.92,
-   "tend": 938.52,
+   "start": 938.03,
+   "tstart": 938.03,
+   "tend": 938.64,
    "lines": [
     {
      "text": "Blood is the only **liquid CT**: plasma plus formed elements.",
-     "start": 939.22,
-     "end": 943.14
+     "start": 939.34,
+     "end": 943.26
     },
     {
      "text": "Red cells carry oxygen on hemoglobin's iron. White cells defend. Platelets clot.",
-     "start": 943.59,
-     "end": 949.31
+     "start": 943.71,
+     "end": 949.43
     },
     {
      "text": "Blood type comes down to **antigens** on the red cell and **antibodies** in the plasma.",
-     "start": 949.76,
-     "end": 954.83
+     "start": 949.88,
+     "end": 954.94
     },
     {
      "text": "Hemostasis is spasm, plug, then coagulation, where thrombin turns fibrinogen into fibrin.",
-     "start": 955.28,
-     "end": 961.78
+     "start": 955.39,
+     "end": 961.9
     },
     {
      "text": "Next lecture, on Thursday: the heart, the pump that moves all of this.",
-     "start": 962.23,
-     "end": 966.39
+     "start": 962.35,
+     "end": 966.51
     }
    ],
-   "end": 967.49
+   "end": 967.61
   }
  ],
- "duration": 967.49,
+ "duration": 967.61,
  "audio": "stories/p17.mp3"
 }
