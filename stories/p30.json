@@ -1,0 +1,1039 @@
+{
+ "id": "p30",
+ "group": "prebrief",
+ "num": 30,
+ "title": "L30 · Female Reproductive System",
+ "subtitle": "Ovaries and follicles, uterine tubes, uterus, vagina, vulva, breasts, the two cycles",
+ "lectures": "Lecture 30 · Tue 1/12",
+ "lecture_date": "2027-01-12",
+ "release": "2027-01-11T06:00:00-05:00",
+ "deck": "AP - 30 Female Reproductive System.pptx",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "lec": "Before class",
+   "title": "A client on your table",
+   "img": null,
+   "terms": [
+    "Cramping",
+    "Low back ache",
+    "Day 2"
+   ],
+   "seg": "case",
+   "start": 0.4,
+   "tstart": 0.4,
+   "tend": 1.62,
+   "lines": [
+    {
+     "text": "Welcome to the pre-brief for Lecture 30: the female reproductive system.",
+     "start": 2.32,
+     "end": 6.66
+    },
+    {
+     "text": "Picture a client on **day 2** of her period. She has **cramping** and a dull **low back ache**, and lying face down feels uncomfortable.",
+     "start": 7.11,
+     "end": 14.75
+    },
+    {
+     "text": "Tomorrow you'll learn which layer of the uterus is being shed, which muscle layer is contracting, and which hormones run the whole cycle.",
+     "start": 15.2,
+     "end": 23.29
+    },
+    {
+     "text": "There are two cycles to keep straight, the ovarian and the menstrual. This episode lines them up side by side.",
+     "start": 23.74,
+     "end": 30.4
+    }
+   ],
+   "end": 31.5
+  },
+  {
+   "lec": "Today's map",
+   "title": "Today's map",
+   "img": null,
+   "terms": [
+    "Ovaries & follicles",
+    "Tubes & uterus",
+    "Vagina & vulva",
+    "Breasts",
+    "Two cycles"
+   ],
+   "seg": "map",
+   "slide": "2",
+   "start": 31.5,
+   "tstart": 31.5,
+   "tend": 32.34,
+   "lines": [
+    {
+     "text": "Here's the order your professor will follow.",
+     "start": 33.04,
+     "end": 35.06
+    },
+    {
+     "text": "The **ovaries**, and the seven stages of **ovarian follicles**.",
+     "start": 35.51,
+     "end": 39.0
+    },
+    {
+     "text": "The uterine **tubes**, the **uterus** and its layers, the **vagina**, and the **vulva**.",
+     "start": 39.45,
+     "end": 43.55
+    },
+    {
+     "text": "The **mammary glands**.",
+     "start": 44.0,
+     "end": 45.1
+    },
+    {
+     "text": "Then the **ovarian cycle**, run by FSH and LH, and the **menstrual cycle**, run by estrogen and progesterone.",
+     "start": 45.55,
+     "end": 53.35
+    }
+   ],
+   "end": 54.45
+  },
+  {
+   "lec": "Callbacks",
+   "title": "You already know this",
+   "img": null,
+   "terms": [
+    "L29 · Meiosis & homologues",
+    "L15 · FSH, LH, estrogen",
+    "L6 · Apocrine glands",
+    "L11 · Pelvis"
+   ],
+   "seg": "callback",
+   "start": 54.45,
+   "tstart": 54.45,
+   "tend": 55.56,
+   "lines": [
+    {
+     "text": "Four ideas come back today.",
+     "start": 56.26,
+     "end": 57.87
+    },
+    {
+     "text": "**Lecture 29**: **meiosis**, which halves the chromosome count, and the male organs. Today's deck pairs each female organ with its male counterpart.",
+     "start": 58.32,
+     "end": 68.06
+    },
+    {
+     "text": "**Lecture 15**: **FSH** and **LH** from the anterior pituitary, and **estrogen** and progesterone from the ovaries.",
+     "start": 68.51,
+     "end": 76.42
+    },
+    {
+     "text": "**Lecture 6**: **apocrine** sweat glands. Mammary glands are modified apocrine glands.",
+     "start": 76.87,
+     "end": 82.37
+    },
+    {
+     "text": "**Lecture 11**: the **pelvis**. The pubic symphysis, ischial tuberosities, and coccyx outline the perineum.",
+     "start": 82.82,
+     "end": 89.82,
+     "pron": [
+      [
+       "perineum",
+       "pair-ih-NEE-um"
+      ]
+     ]
+    }
+   ],
+   "end": 90.92
+  },
+  {
+   "lec": "L30 · Slide 3–4",
+   "title": "Function and parts",
+   "img": null,
+   "terms": [
+    "Ova",
+    "Fertilization",
+    "Primary: ovaries",
+    "Secondary organs"
+   ],
+   "seg": "core",
+   "slide": "3–4",
+   "start": 90.92,
+   "tstart": 90.92,
+   "tend": 92.16,
+   "lines": [
+    {
+     "text": "The system produces eggs, or **ova**, and provides a place for fertilization, implantation, development of the embryo, and delivery.",
+     "start": 92.86,
+     "end": 101.37
+    },
+    {
+     "text": "The **primary** organs are the **ovaries**, which make gametes and hormones.",
+     "start": 101.82,
+     "end": 105.76
+    },
+    {
+     "text": "**Secondary** organs: uterine tubes, uterus, vagina, the external genitalia called the vulva, and the mammary glands.",
+     "start": 106.21,
+     "end": 113.85
+    }
+   ],
+   "end": 114.95
+  },
+  {
+   "lec": "L30 · Slide 6–9",
+   "title": "Ovaries and their ligaments",
+   "img": "L30_08.jpg",
+   "terms": [
+    "Estrogen & progesterone",
+    "Broad",
+    "Ovarian",
+    "Suspensory"
+   ],
+   "seg": "core",
+   "slide": "6–9",
+   "start": 114.95,
+   "tstart": 114.95,
+   "tend": 116.45,
+   "lines": [
+    {
+     "text": "The ovaries are paired oval organs in the pelvis, beside the uterus. They make ova, plus **estrogen** and **progesterone**.",
+     "start": 117.15,
+     "end": 124.76
+    },
+    {
+     "text": "Three ligaments hold them. The **broad** ligament is a drape of peritoneum over the uterus.",
+     "start": 125.21,
+     "end": 130.71,
+     "pron": [
+      [
+       "peritoneum",
+       "pair-ih-tuh-NEE-um"
+      ]
+     ]
+    },
+    {
+     "text": "The **ovarian** ligament anchors each ovary to the side of the uterus.",
+     "start": 131.16,
+     "end": 135.27
+    },
+    {
+     "text": "The **suspensory** ligament runs from the ovary up and out to the pelvic wall. It's the counterpart of the spermatic cord.",
+     "start": 135.72,
+     "end": 143.09
+    },
+    {
+     "text": "Inside, the ovary has a germinal epithelium of simple cuboidal cells, a cortex full of follicles, and a medulla of areolar tissue and vessels.",
+     "start": 143.54,
+     "end": 153.32
+    }
+   ],
+   "end": 154.42
+  },
+  {
+   "lec": "L30 · Slide 10–12",
+   "title": "Follicles: primordial to secondary",
+   "img": "L30_11.jpg",
+   "terms": [
+    "Primordial",
+    "Primary",
+    "Secondary",
+    "Granulosa cells"
+   ],
+   "seg": "core",
+   "slide": "10–12",
+   "start": 154.42,
+   "tstart": 154.42,
+   "tend": 156.56,
+   "lines": [
+    {
+     "text": "A follicle is an oocyte surrounded by support cells. Seven stages to learn, in order.",
+     "start": 157.26,
+     "end": 162.98,
+     "pron": [
+      [
+       "oocyte",
+       "OH-uh-site"
+      ]
+     ]
+    },
+    {
+     "text": "**Primordial** follicles are present at birth: a primary oocyte with one layer of flat cells.",
+     "start": 163.43,
+     "end": 169.17
+    },
+    {
+     "text": "A **primary** follicle has one layer of cuboidal cells, called granulosa cells. It secretes estrogen.",
+     "start": 169.62,
+     "end": 176.36,
+     "pron": [
+      [
+       "granulosa",
+       "gran-yoo-LOH-suh"
+      ]
+     ]
+    },
+    {
+     "text": "A **secondary** follicle has many layers of granulosa cells.",
+     "start": 176.81,
+     "end": 180.47
+    }
+   ],
+   "end": 181.57
+  },
+  {
+   "lec": "L30 · Slide 13–15",
+   "title": "Antral and mature follicles",
+   "img": "L30_15.jpg",
+   "terms": [
+    "Antral",
+    "Antrum",
+    "Mature follicle",
+    "Secondary oocyte"
+   ],
+   "seg": "core",
+   "slide": "13–15",
+   "start": 181.57,
+   "tstart": 181.57,
+   "tend": 183.33,
+   "lines": [
+    {
+     "text": "An **antral** follicle develops a fluid-filled space, the **antrum**, which pushes the oocyte to one side.",
+     "start": 184.03,
+     "end": 190.31,
+     "pron": [
+      [
+       "antrum",
+       "AN-trum"
+      ]
+     ]
+    },
+    {
+     "text": "A **mature** follicle holds a secondary oocyte, many granulosa layers, and a large antrum.",
+     "start": 190.76,
+     "end": 196.83
+    },
+    {
+     "text": "Usually only one mature follicle forms each month.",
+     "start": 197.28,
+     "end": 200.54
+    }
+   ],
+   "end": 201.64
+  },
+  {
+   "lec": "L30 · Slide 16–19",
+   "title": "After ovulation, and oogenesis",
+   "img": "L30_17.jpg",
+   "terms": [
+    "Corpus luteum",
+    "Corpus albicans",
+    "Oogenesis"
+   ],
+   "seg": "core",
+   "slide": "16–19",
+   "start": 201.64,
+   "tstart": 201.64,
+   "tend": 203.92,
+   "lines": [
+    {
+     "text": "After ovulation, the leftover follicle becomes the **corpus luteum**, which secretes progesterone.",
+     "start": 204.62,
+     "end": 210.7,
+     "pron": [
+      [
+       "corpus luteum",
+       "KOR-pus LOO-tee-um"
+      ]
+     ]
+    },
+    {
+     "text": "It breaks down into the **corpus albicans**, a white scar that the ovary reabsorbs.",
+     "start": 211.15,
+     "end": 216.05,
+     "pron": [
+      [
+       "corpus albicans",
+       "KOR-pus AL-bih-kanz"
+      ]
+     ]
+    },
+    {
+     "text": "Luteum means yellow. Albicans means white.",
+     "start": 216.5,
+     "end": 219.31
+    },
+    {
+     "text": "**Oogenesis** is the maturing of a primary oocyte into a secondary oocyte. It's a type of meiosis.",
+     "start": 219.76,
+     "end": 226.57,
+     "pron": [
+      [
+       "oogenesis",
+       "oh-uh-JEN-uh-sis"
+      ]
+     ]
+    },
+    {
+     "text": "One note: the slide says the oocyte ends with 26 chromosomes. Meiosis leaves 23, the same as sperm, so that's worth confirming in class.",
+     "start": 227.02,
+     "end": 237.14
+    }
+   ],
+   "end": 238.24
+  },
+  {
+   "lec": "L30 · Slide 21–23",
+   "title": "Uterine tubes",
+   "img": "L30_23.jpg",
+   "terms": [
+    "Infundibulum",
+    "Fimbriae",
+    "Ampulla",
+    "Isthmus"
+   ],
+   "seg": "core",
+   "slide": "21–23",
+   "start": 238.24,
+   "tstart": 238.24,
+   "tend": 239.31,
+   "lines": [
+    {
+     "text": "The **uterine tubes**, also called fallopian tubes or oviducts, carry the oocyte to the uterus. They're also where fertilization happens.",
+     "start": 240.01,
+     "end": 248.89
+    },
+    {
+     "text": "Three parts, outside in. The **infundibulum** is the funnel-shaped end, edged with **fimbriae**, fingerlike folds that sweep the egg in.",
+     "start": 249.34,
+     "end": 257.72,
+     "pron": [
+      [
+       "infundibulum",
+       "in-fun-DIB-yoo-lum"
+      ],
+      [
+       "fimbriae",
+       "FIM-bree-ee"
+      ]
+     ]
+    },
+    {
+     "text": "The **ampulla** is the wide middle section, where fertilization usually occurs.",
+     "start": 258.17,
+     "end": 262.79
+    },
+    {
+     "text": "The **isthmus** is the narrow section leading to the uterus.",
+     "start": 263.24,
+     "end": 266.52
+    }
+   ],
+   "end": 267.62
+  },
+  {
+   "lec": "L30 · Slide 24–26",
+   "title": "Uterus: regions",
+   "img": "L30_26.jpg",
+   "terms": [
+    "Fundus",
+    "Body",
+    "Isthmus",
+    "Cervix · os"
+   ],
+   "seg": "core",
+   "slide": "24–26",
+   "start": 267.62,
+   "tstart": 267.62,
+   "tend": 269.05,
+   "lines": [
+    {
+     "text": "The **uterus** is a hollow, upside-down pear of muscle in the pelvis. It's the site of implantation, it supports the embryo, it sheds its lining when there's no pregnancy, and it pushes out the baby at birth.",
+     "start": 269.75,
+     "end": 282.55
+    },
+    {
+     "text": "Four regions, top to bottom: the **fundus**, the domed top; the **body**; the narrow **isthmus**; and the **cervix**, which projects into the vagina.",
+     "start": 283.0,
+     "end": 291.56,
+     "pron": [
+      [
+       "fundus",
+       "FUN-dus"
+      ]
+     ]
+    },
+    {
+     "text": "The cervix has an internal os on top and an external os at the bottom. Os means opening.",
+     "start": 292.01,
+     "end": 298.31
+    }
+   ],
+   "end": 299.41
+  },
+  {
+   "lec": "L30 · Slide 27–30",
+   "title": "Uterus: layers and ligaments",
+   "img": "L30_29.jpg",
+   "terms": [
+    "Perimetrium",
+    "Myometrium",
+    "Endometrium",
+    "Functionalis vs basalis"
+   ],
+   "seg": "core",
+   "slide": "27–30",
+   "start": 299.41,
+   "tstart": 299.41,
+   "tend": 301.39,
+   "lines": [
+    {
+     "text": "Three layers, outside in. The **perimetrium** is serosa, continuous with the broad ligament.",
+     "start": 302.09,
+     "end": 307.81,
+     "pron": [
+      [
+       "perimetrium",
+       "pair-ih-MEE-tree-um"
+      ],
+      [
+       "serosa",
+       "seh-ROH-suh"
+      ]
+     ]
+    },
+    {
+     "text": "The **myometrium** is thick smooth muscle in three layers: circular, longitudinal, and oblique, like the stomach.",
+     "start": 308.26,
+     "end": 315.35,
+     "pron": [
+      [
+       "myometrium",
+       "my-oh-MEE-tree-um"
+      ]
+     ]
+    },
+    {
+     "text": "The **endometrium** is the lining. Its superficial **stratum functionalis** is shed during menstruation, and it's where an embryo implants.",
+     "start": 315.8,
+     "end": 324.16,
+     "pron": [
+      [
+       "endometrium",
+       "en-doh-MEE-tree-um"
+      ],
+      [
+       "stratum functionalis",
+       "STRAY-tum funk-shuh-NAL-is"
+      ]
+     ]
+    },
+    {
+     "text": "The deep **stratum basalis** is permanent and regrows the functional layer.",
+     "start": 324.61,
+     "end": 328.64,
+     "pron": [
+      [
+       "stratum basalis",
+       "STRAY-tum buh-SAL-is"
+      ]
+     ]
+    },
+    {
+     "text": "Three more ligaments hold the uterus: the round ligament, which runs through the inguinal canal to the labia majora; the transverse cervical ligaments; and the uterosacral ligaments to the sacrum.",
+     "start": 329.09,
+     "end": 341.33,
+     "pron": [
+      [
+       "inguinal",
+       "ING-gwih-nul"
+      ]
+     ]
+    }
+   ],
+   "end": 342.43
+  },
+  {
+   "lec": "L30 · Slide 31–33",
+   "title": "Vagina",
+   "img": "L30_33.jpg",
+   "terms": [
+    "~4 inches",
+    "pH ~4",
+    "Stratified squamous"
+   ],
+   "seg": "core",
+   "slide": "31–33",
+   "start": 342.43,
+   "tstart": 342.43,
+   "tend": 343.16,
+   "lines": [
+    {
+     "text": "The **vagina** is a thick fibromuscular tube, about 4 inches long, connecting the uterus to the outside.",
+     "start": 343.86,
+     "end": 350.38
+    },
+    {
+     "text": "It's acidic, around pH 4, with a ribbed inner surface.",
+     "start": 350.83,
+     "end": 354.55
+    },
+    {
+     "text": "Three layers: adventitia, smooth muscle, and a mucosa of nonkeratinized stratified squamous epithelium.",
+     "start": 355.0,
+     "end": 362.43,
+     "pron": [
+      [
+       "adventitia",
+       "ad-ven-TISH-ee-uh"
+      ],
+      [
+       "mucosa",
+       "myoo-KOH-suh"
+      ]
+     ]
+    },
+    {
+     "text": "The hymen is a thin membrane near the opening, which can be perforated by many everyday activities.",
+     "start": 362.88,
+     "end": 369.06
+    }
+   ],
+   "end": 370.16
+  },
+  {
+   "lec": "L30 · Slide 35–42",
+   "title": "Vulva and homologues",
+   "img": null,
+   "terms": [
+    "Mons pubis",
+    "Labia majora & minora",
+    "Bartholin glands",
+    "Clitoris"
+   ],
+   "seg": "core",
+   "slide": "35–42",
+   "start": 370.16,
+   "tstart": 370.16,
+   "tend": 371.52,
+   "lines": [
+    {
+     "text": "The **vulva** is the external genitalia.",
+     "start": 372.22,
+     "end": 374.52
+    },
+    {
+     "text": "The **mons pubis** is a fat pad over the pubic symphysis, for cushioning.",
+     "start": 374.97,
+     "end": 379.22
+    },
+    {
+     "text": "The **labia majora** are outer folds of skin, the counterpart of the scrotum.",
+     "start": 379.67,
+     "end": 384.06
+    },
+    {
+     "text": "The **labia minora** are inner folds that border the vestibule, which holds the urethral and vaginal openings.",
+     "start": 384.51,
+     "end": 391.17
+    },
+    {
+     "text": "The greater vestibular, or **Bartholin**, glands lubricate the vagina. They're the counterpart of the bulbourethral glands.",
+     "start": 391.62,
+     "end": 399.37,
+     "pron": [
+      [
+       "bulbourethral",
+       "bul-boh-yoo-REE-thrul"
+      ]
+     ]
+    },
+    {
+     "text": "The **clitoris** is erectile tissue, the counterpart of the penis.",
+     "start": 399.82,
+     "end": 403.48
+    },
+    {
+     "text": "The homologues slide pairs them up: ovary and testis, clitoris and penis, labia majora and scrotum, Bartholin and bulbourethral glands.",
+     "start": 403.93,
+     "end": 413.59
+    }
+   ],
+   "end": 414.69
+  },
+  {
+   "lec": "L30 · Slide 43–44",
+   "title": "Perineum",
+   "img": null,
+   "terms": [
+    "Urogenital triangle",
+    "Anal triangle",
+    "Episiotomy"
+   ],
+   "seg": "core",
+   "slide": "43–44",
+   "start": 414.69,
+   "tstart": 414.69,
+   "tend": 415.39,
+   "lines": [
+    {
+     "text": "The **perineum** is the diamond-shaped floor of the pelvis, in both sexes.",
+     "start": 416.09,
+     "end": 420.45
+    },
+    {
+     "text": "It's bounded by the pubic symphysis in front, the ischial tuberosities at the sides, and the coccyx in back.",
+     "start": 420.9,
+     "end": 427.31
+    },
+    {
+     "text": "The front half is the **urogenital triangle**. The back half is the **anal triangle**.",
+     "start": 427.76,
+     "end": 432.93
+    },
+    {
+     "text": "An **episiotomy** is a cut through the perineum during labor to widen the birth canal.",
+     "start": 433.38,
+     "end": 438.62,
+     "pron": [
+      [
+       "episiotomy",
+       "eh-pee-zee-OT-uh-mee"
+      ]
+     ]
+    }
+   ],
+   "end": 439.72
+  },
+  {
+   "lec": "L30 · Slide 45–48",
+   "title": "Mammary glands",
+   "img": "L30_47.jpg",
+   "terms": [
+    "Modified apocrine",
+    "Areola",
+    "Lactiferous ducts",
+    "Gynecomastia"
+   ],
+   "seg": "core",
+   "slide": "45–48",
+   "start": 439.72,
+   "tstart": 439.72,
+   "tend": 440.73,
+   "lines": [
+    {
+     "text": "**Mammary glands** sit on the front chest wall in both sexes. They're modified apocrine sweat glands that make milk.",
+     "start": 441.43,
+     "end": 448.36
+    },
+    {
+     "text": "The nipple has many tiny openings. The **areola** around it contains oil glands.",
+     "start": 448.81,
+     "end": 453.7
+    },
+    {
+     "text": "**Lactiferous ducts** drain each lobe toward the nipple. Lactiferous sinuses store milk just behind it.",
+     "start": 454.15,
+     "end": 460.4,
+     "pron": [
+      [
+       "lactiferous",
+       "lak-TIF-er-us"
+      ]
+     ]
+    },
+    {
+     "text": "**Gynecomastia** is breast formation in men, a possible sign of a pituitary tumor or steroid use.",
+     "start": 460.85,
+     "end": 467.71,
+     "pron": [
+      [
+       "gynecomastia",
+       "gy-nuh-koh-MAS-tee-uh"
+      ]
+     ]
+    },
+    {
+     "text": "Breast cancer affects about 1 in 8 women in the US. Risk factors include family history, BRCA gene mutations, and long-term estrogen exposure.",
+     "start": 468.16,
+     "end": 479.27
+    }
+   ],
+   "end": 480.37
+  },
+  {
+   "lec": "L30 · Slide 50–55",
+   "title": "The ovarian cycle",
+   "img": "L30_55.jpg",
+   "terms": [
+    "Follicular · FSH",
+    "Ovulation · LH peak",
+    "Luteal · corpus luteum"
+   ],
+   "seg": "core",
+   "slide": "50–55",
+   "start": 480.37,
+   "tstart": 480.37,
+   "tend": 481.57,
+   "lines": [
+    {
+     "text": "A woman is born with every oocyte she'll ever have. From puberty on, FSH and LH drive a monthly cycle in the ovary, with three phases.",
+     "start": 482.27,
+     "end": 491.85
+    },
+    {
+     "text": "**Follicular phase**, days 1 to 13: FSH stimulates follicles to develop from primordial to mature.",
+     "start": 492.3,
+     "end": 499.36
+    },
+    {
+     "text": "**Ovulation**, day 14: an LH peak releases a secondary oocyte from the mature follicle toward the uterine tube. The ovaries usually take turns.",
+     "start": 499.81,
+     "end": 509.98
+    },
+    {
+     "text": "**Luteal phase**, days 15 to 28: the leftover follicle becomes the corpus luteum, secreting estrogen and progesterone to prepare the uterine lining.",
+     "start": 510.43,
+     "end": 521.5
+    },
+    {
+     "text": "Without fertilization, the corpus luteum lasts 10 to 13 days, then becomes the corpus albicans. Hormones drop, and the lining is shed.",
+     "start": 521.95,
+     "end": 531.16
+    },
+    {
+     "text": "Menarche, the first period, is around age 11 to 13. Menopause, the end of cycles, is around 45 to 55.",
+     "start": 531.61,
+     "end": 540.45,
+     "pron": [
+      [
+       "menarche",
+       "MEN-ar-kee"
+      ]
+     ]
+    }
+   ],
+   "end": 541.55
+  },
+  {
+   "lec": "L30 · Slide 56–61",
+   "title": "The menstrual cycle",
+   "img": "L30_59.jpg",
+   "terms": [
+    "Menstrual · days 1–5",
+    "Proliferative · estrogen",
+    "Secretory · progesterone"
+   ],
+   "seg": "core",
+   "slide": "56–61",
+   "start": 541.55,
+   "tstart": 541.55,
+   "tend": 542.75,
+   "lines": [
+    {
+     "text": "The **menstrual cycle** is what happens to the uterine lining, under estrogen and progesterone. About 28 days, three phases.",
+     "start": 543.45,
+     "end": 551.87
+    },
+    {
+     "text": "**Menstrual phase**, days 1 to 5: the stratum functionalis is shed.",
+     "start": 552.32,
+     "end": 556.49
+    },
+    {
+     "text": "**Proliferative phase**, days 6 to 14: estrogen rebuilds a new functional layer.",
+     "start": 556.94,
+     "end": 562.37
+    },
+    {
+     "text": "**Secretory phase**, days 15 to 28: progesterone adds blood vessels and uterine glands.",
+     "start": 562.82,
+     "end": 569.27
+    },
+    {
+     "text": "Line them up: the follicular phase in the ovary matches menstrual plus proliferative in the uterus. The luteal phase matches the secretory phase. Ovulation sits at day 14 in the middle.",
+     "start": 569.72,
+     "end": 582.11
+    }
+   ],
+   "end": 583.21
+  },
+  {
+   "lec": "Beyond the slides",
+   "title": "On the table",
+   "img": null,
+   "terms": [
+    "Comfort",
+    "Draping",
+    "Lymphedema"
+   ],
+   "seg": "table",
+   "start": 583.21,
+   "tstart": 583.21,
+   "tend": 583.96,
+   "lines": [
+    {
+     "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
+     "start": 584.66,
+     "end": 590.6
+    },
+    {
+     "text": "For a client with menstrual cramps, lying face down can be uncomfortable. Offer side-lying or supine positions, and pillows for support.",
+     "start": 591.05,
+     "end": 599.95
+    },
+    {
+     "text": "Draping and boundaries matter here as in every session. Follow NYIM's draping policy and MA1's ethics guidelines.",
+     "start": 600.4,
+     "end": 608.06
+    },
+    {
+     "text": "Many breast cancer survivors have had lymph nodes removed, which brings back the lymphedema caution from Lecture 22.",
+     "start": 608.51,
+     "end": 615.99,
+     "pron": [
+      [
+       "lymphedema",
+       "lim-fuh-DEE-muh"
+      ]
+     ]
+    }
+   ],
+   "end": 617.09
+  },
+  {
+   "lec": "After class",
+   "title": "Quick check",
+   "img": null,
+   "terms": [
+    "5 questions"
+   ],
+   "seg": "check",
+   "start": 617.09,
+   "tstart": 617.09,
+   "tend": 617.78,
+   "lines": [
+    {
+     "text": "Quick check. Answer out loud or in your head before the answer plays.",
+     "start": 618.48,
+     "end": 622.32
+    },
+    {
+     "text": "What does the corpus luteum secrete?",
+     "start": 622.77,
+     "end": 624.74
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 625.19,
+     "end": 629.19
+    },
+    {
+     "text": "**Progesterone**, plus estrogen.",
+     "start": 629.19,
+     "end": 631.26
+    },
+    {
+     "text": "Where does fertilization usually occur?",
+     "start": 631.71,
+     "end": 633.89
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 634.34,
+     "end": 638.34
+    },
+    {
+     "text": "**The ampulla of the uterine tube.**",
+     "start": 638.34,
+     "end": 640.21
+    },
+    {
+     "text": "Which layer of the endometrium is shed during menstruation?",
+     "start": 640.66,
+     "end": 644.24
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 644.69,
+     "end": 648.69
+    },
+    {
+     "text": "**The stratum functionalis.**",
+     "start": 648.69,
+     "end": 650.1
+    },
+    {
+     "text": "Which hormone peaks to trigger ovulation?",
+     "start": 650.55,
+     "end": 652.83
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 653.28,
+     "end": 657.28
+    },
+    {
+     "text": "**LH**, luteinizing hormone.",
+     "start": 657.28,
+     "end": 659.27
+    },
+    {
+     "text": "Which hormone rebuilds the endometrium during the proliferative phase?",
+     "start": 659.72,
+     "end": 663.78
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 664.23,
+     "end": 668.23
+    },
+    {
+     "text": "**Estrogen.**",
+     "start": 668.23,
+     "end": 668.99
+    }
+   ],
+   "end": 670.09
+  },
+  {
+   "lec": "After class",
+   "title": "Recap",
+   "img": null,
+   "terms": [
+    "Follicles",
+    "Organs",
+    "Two cycles"
+   ],
+   "seg": "recap",
+   "start": 670.09,
+   "tstart": 670.09,
+   "tend": 670.69,
+   "lines": [
+    {
+     "text": "Follicles mature from primordial to mature, then become the corpus luteum and corpus albicans.",
+     "start": 671.39,
+     "end": 677.37
+    },
+    {
+     "text": "The oocyte travels through the infundibulum, ampulla, and isthmus to the uterus, whose endometrium is built and shed each month.",
+     "start": 677.82,
+     "end": 686.0
+    },
+    {
+     "text": "The ovarian cycle runs on FSH and LH: follicular, ovulation, luteal. The menstrual cycle runs on estrogen and progesterone: menstrual, proliferative, secretory.",
+     "start": 686.45,
+     "end": 699.47
+    },
+    {
+     "text": "Next lecture, on Thursday: pregnancy.",
+     "start": 699.92,
+     "end": 702.39
+    }
+   ],
+   "end": 703.49
+  }
+ ],
+ "duration": 703.49,
+ "audio": "stories/p30.mp3"
+}

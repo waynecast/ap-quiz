@@ -143,6 +143,17 @@
   "lecture_date": "2027-01-08"
  },
  {
+  "id": "p30",
+  "group": "prebrief",
+  "num": 30,
+  "title": "L30 · Female Reproductive System",
+  "subtitle": "Ovaries and follicles, uterine tubes, uterus, vagina, vulva, breasts, the two cycles",
+  "lectures": "Lecture 30 · Tue 1/12",
+  "duration": 703.49,
+  "release": "2027-01-11T06:00:00-05:00",
+  "lecture_date": "2027-01-12"
+ },
+ {
   "id": "calcium",
   "group": "thread",
   "num": 1,
