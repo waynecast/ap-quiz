@@ -680,10 +680,10 @@
     {
      "text": "And fever is the first of MA1's Big 3. A feverish client gets rescheduled.",
      "start": 454.93,
-     "end": 460.35
+     "end": 460.38
     }
    ],
-   "end": 461.45
+   "end": 461.48
   },
   {
    "lec": "After class",
@@ -693,97 +693,97 @@
     "5 questions"
    ],
    "seg": "check",
-   "start": 461.45,
-   "tstart": 461.45,
-   "tend": 462.15,
+   "start": 461.48,
+   "tstart": 461.48,
+   "tend": 462.18,
    "lines": [
     {
      "text": "Quick check. Answer out loud or in your head before the answer plays.",
-     "start": 462.85,
-     "end": 466.69
+     "start": 462.88,
+     "end": 466.71
     },
     {
      "text": "How many kilocalories per gram do fats provide?",
-     "start": 467.14,
-     "end": 469.8
+     "start": 467.16,
+     "end": 469.82
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 470.25,
-     "end": 474.25
+     "start": 470.27,
+     "end": 474.27
     },
     {
      "text": "**Nine.** Carbs and protein provide four.",
-     "start": 474.25,
-     "end": 476.67
+     "start": 474.27,
+     "end": 476.7
     },
     {
      "text": "Which vitamins are fat soluble?",
-     "start": 477.12,
-     "end": 478.96
+     "start": 477.15,
+     "end": 478.98
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 479.41,
-     "end": 483.41
+     "start": 479.43,
+     "end": 483.43
     },
     {
      "text": "**A, D, E, and K.**",
-     "start": 483.41,
-     "end": 484.72
+     "start": 483.43,
+     "end": 484.74
     },
     {
      "text": "Does catabolism build up or break down?",
-     "start": 485.17,
-     "end": 487.53
+     "start": 485.19,
+     "end": 487.55
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 487.98,
-     "end": 491.98
+     "start": 488.0,
+     "end": 492.0
     },
     {
      "text": "**Breaks down.** Anabolism builds up.",
-     "start": 491.98,
-     "end": 494.17
+     "start": 492.0,
+     "end": 494.2
     },
     {
      "text": "What does gluconeogenesis make?",
-     "start": 494.62,
-     "end": 496.35
+     "start": 494.65,
+     "end": 496.38
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 496.8,
-     "end": 500.8
+     "start": 496.83,
+     "end": 500.83
     },
     {
      "text": "**New glucose**, from non-carbohydrate molecules.",
-     "start": 500.8,
-     "end": 503.86
+     "start": 500.83,
+     "end": 503.89
     },
     {
      "text": "Which way does the body lose the most heat?",
-     "start": 504.31,
-     "end": 506.47
+     "start": 504.34,
+     "end": 506.5
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 506.92,
-     "end": 510.92
+     "start": 506.95,
+     "end": 510.95
     },
     {
      "text": "**Radiation**, almost half.",
-     "start": 510.92,
-     "end": 512.63
+     "start": 510.95,
+     "end": 512.65
     }
    ],
-   "end": 513.73
+   "end": 513.75
   },
   {
    "lec": "After class",
@@ -796,39 +796,39 @@
     "Core vs shell"
    ],
    "seg": "recap",
-   "start": 513.73,
-   "tstart": 513.73,
-   "tend": 514.33,
+   "start": 513.75,
+   "tstart": 513.75,
+   "tend": 514.36,
    "lines": [
     {
      "text": "Macronutrients give energy: 4 kilocalories per gram for carbs and protein, 9 for fat. Vitamins and minerals don't.",
-     "start": 515.03,
-     "end": 523.28
+     "start": 515.06,
+     "end": 523.31
     },
     {
      "text": "Fat-soluble vitamins A, D, E, and K are stored. B and C are not.",
-     "start": 523.73,
-     "end": 528.91
+     "start": 523.76,
+     "end": 528.94
     },
     {
      "text": "Catabolism breaks down, anabolism builds up.",
-     "start": 529.36,
-     "end": 532.43
+     "start": 529.39,
+     "end": 532.46
     },
     {
      "text": "The hypothalamus keeps core temperature steady, and the body loses heat by radiation, conduction, convection, and evaporation.",
-     "start": 532.88,
-     "end": 541.22
+     "start": 532.91,
+     "end": 541.25
     },
     {
      "text": "Next lecture, on Tuesday: the respiratory system. And Quiz 7 that same day, on Lectures 23 to 25.",
-     "start": 541.67,
-     "end": 549.33
+     "start": 541.7,
+     "end": 549.36
     }
    ],
-   "end": 550.43
+   "end": 550.46
   }
  ],
- "duration": 550.43,
+ "duration": 550.46,
  "audio": "stories/p25.mp3"
 }
