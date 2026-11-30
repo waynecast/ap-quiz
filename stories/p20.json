@@ -730,20 +730,20 @@
     {
      "text": "Massage's reflex effects include relaxation and lower blood pressure, from MA1. That's part of why clients get dizzy getting up.",
      "start": 531.24,
-     "end": 539.99
+     "end": 539.91
     },
     {
      "text": "So when you send a client home, have them **sit up slowly**, pause at the edge of the table, then stand. That gives the baroreceptor reflex time to catch up.",
-     "start": 540.44,
-     "end": 549.6
+     "start": 540.36,
+     "end": 549.52
     },
     {
      "text": "And now you know what your intake numbers mean. The NYIM clinic's limit is **170 over 100**.",
-     "start": 550.05,
-     "end": 557.42
+     "start": 549.97,
+     "end": 557.34
     }
    ],
-   "end": 558.52
+   "end": 558.44
   },
   {
    "lec": "After class",
@@ -753,97 +753,97 @@
     "5 questions"
    ],
    "seg": "check",
-   "start": 558.52,
-   "tstart": 558.52,
-   "tend": 559.22,
+   "start": 558.44,
+   "tstart": 558.44,
+   "tend": 559.14,
    "lines": [
     {
      "text": "Quick check. Answer out loud or in your head before the answer plays.",
-     "start": 559.92,
-     "end": 563.76
+     "start": 559.84,
+     "end": 563.68
     },
     {
      "text": "What's the formula for cardiac output?",
-     "start": 564.21,
-     "end": 566.34
+     "start": 564.13,
+     "end": 566.27
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 566.79,
-     "end": 570.79
+     "start": 566.72,
+     "end": 570.72
     },
     {
      "text": "**Heart rate times stroke volume.**",
-     "start": 570.79,
-     "end": 572.54
+     "start": 570.72,
+     "end": 572.46
     },
     {
      "text": "Which number is systolic, the top or the bottom?",
-     "start": 572.99,
-     "end": 575.76
+     "start": 572.91,
+     "end": 575.68
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 576.21,
-     "end": 580.21
+     "start": 576.13,
+     "end": 580.13
     },
     {
      "text": "**The top.** Saints over devils.",
-     "start": 580.21,
-     "end": 582.02
+     "start": 580.13,
+     "end": 581.94
     },
     {
      "text": "What are the four factors in peripheral resistance?",
-     "start": 582.47,
-     "end": 585.1
+     "start": 582.39,
+     "end": 585.02
     },
     {
      "text": "Pause and answer.",
      "pause": 5.0,
-     "start": 585.55,
-     "end": 590.55
+     "start": 585.47,
+     "end": 590.47
     },
     {
      "text": "**The DEViL**: diameter, elasticity, viscosity, length.",
-     "start": 590.55,
-     "end": 594.23
+     "start": 590.47,
+     "end": 594.16
     },
     {
      "text": "Which hormone lowers blood pressure?",
-     "start": 594.68,
-     "end": 596.44
+     "start": 594.61,
+     "end": 596.37
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 596.89,
-     "end": 600.89
+     "start": 596.82,
+     "end": 600.82
     },
     {
      "text": "**Atrial natriuretic factor**, from the atria.",
-     "start": 600.89,
-     "end": 603.71
+     "start": 600.82,
+     "end": 603.63
     },
     {
      "text": "Anaphylactic shock is which type?",
-     "start": 604.16,
-     "end": 606.01
+     "start": 604.08,
+     "end": 605.94
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 606.46,
-     "end": 610.46
+     "start": 606.39,
+     "end": 610.39
     },
     {
      "text": "**Distributive.** Vessels dilate and resistance drops.",
-     "start": 610.46,
-     "end": 613.78
+     "start": 610.39,
+     "end": 613.7
     }
    ],
-   "end": 614.88
+   "end": 614.8
   },
   {
    "lec": "After class",
@@ -856,39 +856,39 @@
     "Shock"
    ],
    "seg": "recap",
-   "start": 614.88,
-   "tstart": 614.88,
-   "tend": 615.48,
+   "start": 614.8,
+   "tstart": 614.8,
+   "tend": 615.4,
    "lines": [
     {
      "text": "Cardiac output is heart rate times stroke volume.",
-     "start": 616.18,
-     "end": 619.19
+     "start": 616.1,
+     "end": 619.11
     },
     {
      "text": "Blood pressure depends on cardiac output, peripheral resistance, and blood volume.",
-     "start": 619.64,
-     "end": 624.66
+     "start": 619.56,
+     "end": 624.58
     },
     {
      "text": "Nerves, through the vasomotor center, and four hormones keep it in range.",
-     "start": 625.11,
-     "end": 629.4
+     "start": 625.03,
+     "end": 629.32
     },
     {
      "text": "When pressure crashes, that's shock: hypovolemic, cardiogenic, obstructive, or distributive.",
-     "start": 629.85,
-     "end": 635.81
+     "start": 629.77,
+     "end": 635.73
     },
     {
      "text": "Next lecture, on Thursday: the blood vessels, and the major arteries and veins.",
-     "start": 636.26,
-     "end": 641.13
+     "start": 636.18,
+     "end": 641.05
     }
    ],
-   "end": 642.23
+   "end": 642.15
   }
  ],
- "duration": 642.23,
+ "duration": 642.15,
  "audio": "stories/p20.mp3"
 }
