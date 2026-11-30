@@ -1,0 +1,1003 @@
+{
+ "id": "p27",
+ "group": "prebrief",
+ "num": 27,
+ "title": "L27 · Urinary System",
+ "subtitle": "Kidney structure and blood flow, the nephron, ureters, bladder, urethra",
+ "lectures": "Lecture 27 · Tue 1/5",
+ "lecture_date": "2027-01-05",
+ "release": "2027-01-04T06:00:00-05:00",
+ "deck": "AP - 27 Urinary System.pptx",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "lec": "Before class",
+   "title": "A client on your table",
+   "img": null,
+   "terms": [
+    "Low back",
+    "Below the ribs",
+    "Kidneys"
+   ],
+   "seg": "case",
+   "start": 0.4,
+   "tstart": 0.4,
+   "tend": 1.62,
+   "lines": [
+    {
+     "text": "Welcome back from break, and welcome to the pre-brief for Lecture 27: the urinary system.",
+     "start": 2.32,
+     "end": 8.11
+    },
+    {
+     "text": "Picture yourself working a client's **low back**, just **below the ribs**, on either side of the spine.",
+     "start": 8.56,
+     "end": 13.97
+    },
+    {
+     "text": "Tomorrow you'll learn exactly what sits under your hands there: the **kidneys**, tucked against the back wall of the abdomen.",
+     "start": 14.42,
+     "end": 21.13
+    },
+    {
+     "text": "That's why MA1 lists them as an endangerment site.",
+     "start": 21.58,
+     "end": 25.06
+    }
+   ],
+   "end": 26.16
+  },
+  {
+   "lec": "Today's map",
+   "title": "Today's map",
+   "img": null,
+   "terms": [
+    "Functions",
+    "Kidney structure",
+    "Blood flow",
+    "Nephron",
+    "Urinary tract"
+   ],
+   "seg": "map",
+   "slide": "2",
+   "start": 26.16,
+   "tstart": 26.16,
+   "tend": 27.01,
+   "lines": [
+    {
+     "text": "Here's the order your professor will follow.",
+     "start": 27.71,
+     "end": 29.72
+    },
+    {
+     "text": "The urinary system's parts, and the kidneys' **functions**.",
+     "start": 30.17,
+     "end": 33.2
+    },
+    {
+     "text": "**Kidney structure**, the layers around it and the regions inside it.",
+     "start": 33.65,
+     "end": 37.3
+    },
+    {
+     "text": "The path of **blood flow** through the kidney, vessel by vessel.",
+     "start": 37.75,
+     "end": 41.03
+    },
+    {
+     "text": "The **nephron**, the kidney's filtering unit.",
+     "start": 41.48,
+     "end": 43.8,
+     "pron": [
+      [
+       "nephron",
+       "NEF-ron"
+      ]
+     ]
+    },
+    {
+     "text": "And the **urinary tract**: ureters, bladder, and urethra.",
+     "start": 44.25,
+     "end": 47.57,
+     "pron": [
+      [
+       "ureter",
+       "YOOR-eh-ter"
+      ],
+      [
+       "urethra",
+       "yoo-REE-thruh"
+      ]
+     ]
+    }
+   ],
+   "end": 48.67
+  },
+  {
+   "lec": "Callbacks",
+   "title": "You already know this",
+   "img": null,
+   "terms": [
+    "L15 · EPO & renin",
+    "L20 · ADH, aldosterone, ANF",
+    "L21 · Renal vessels",
+    "L5 · Transitional epithelium"
+   ],
+   "seg": "callback",
+   "start": 48.67,
+   "tstart": 48.67,
+   "tend": 49.78,
+   "lines": [
+    {
+     "text": "Four ideas come back today.",
+     "start": 50.48,
+     "end": 52.1
+    },
+    {
+     "text": "**Lecture 15**: the kidneys release **EPO** when oxygen is low, and **renin** when blood pressure drops.",
+     "start": 52.55,
+     "end": 59.19,
+     "pron": [
+      [
+       "renin",
+       "REE-nin"
+      ]
+     ]
+    },
+    {
+     "text": "**Lecture 20**: three of the blood pressure hormones, **ADH**, **aldosterone**, and **ANF**, all target the kidneys.",
+     "start": 59.64,
+     "end": 67.06,
+     "pron": [
+      [
+       "aldosterone",
+       "al-DOS-ter-ohn"
+      ]
+     ]
+    },
+    {
+     "text": "**Lecture 21**: the **renal arteries** branch off the abdominal aorta, and the renal veins drain into the inferior vena cava. Plus afferent and efferent, meaning toward and away.",
+     "start": 67.51,
+     "end": 79.3,
+     "pron": [
+      [
+       "vena cava",
+       "VEE-nuh KAY-vuh"
+      ]
+     ]
+    },
+    {
+     "text": "**Lecture 5**: **transitional epithelium**, the stretchy lining that changes shape as it fills. It lines the bladder.",
+     "start": 79.75,
+     "end": 87.15
+    }
+   ],
+   "end": 88.25
+  },
+  {
+   "lec": "L27 · Slide 3",
+   "title": "Four parts",
+   "img": null,
+   "terms": [
+    "Kidneys",
+    "Ureters",
+    "Bladder",
+    "Urethra"
+   ],
+   "seg": "core",
+   "slide": "3",
+   "start": 88.25,
+   "tstart": 88.25,
+   "tend": 89.1,
+   "lines": [
+    {
+     "text": "The urinary system has four parts.",
+     "start": 89.8,
+     "end": 91.89
+    },
+    {
+     "text": "The **kidneys** filter blood and turn the filtrate into urine.",
+     "start": 92.34,
+     "end": 95.63
+    },
+    {
+     "text": "The **ureters** carry urine to the bladder.",
+     "start": 96.08,
+     "end": 98.06
+    },
+    {
+     "text": "The **urinary bladder** stores up to a liter of urine.",
+     "start": 98.51,
+     "end": 101.36
+    },
+    {
+     "text": "The **urethra** carries urine out of the body.",
+     "start": 101.81,
+     "end": 104.18
+    }
+   ],
+   "end": 105.28
+  },
+  {
+   "lec": "L27 · Slide 5–7",
+   "title": "The kidneys: location and jobs",
+   "img": "L27_06.jpg",
+   "terms": [
+    "Retroperitoneal",
+    "T12 to L3",
+    "Nephro- · ren-",
+    "Functions"
+   ],
+   "seg": "core",
+   "slide": "5–7",
+   "start": 105.28,
+   "tstart": 105.28,
+   "tend": 107.53,
+   "lines": [
+    {
+     "text": "The kidneys are two bean-shaped organs, each about the size of a pack of cards. The prefixes nephro and ren both mean kidney.",
+     "start": 108.23,
+     "end": 116.44
+    },
+    {
+     "text": "They're **retroperitoneal**: on the back abdominal wall, behind the peritoneum, not wrapped in it.",
+     "start": 116.89,
+     "end": 122.64,
+     "pron": [
+      [
+       "retroperitoneal",
+       "reh-troh-pair-ih-tuh-NEE-ul"
+      ],
+      [
+       "peritoneum",
+       "pair-ih-tuh-NEE-um"
+      ]
+     ]
+    },
+    {
+     "text": "They run from about **T12 to L3**. The right kidney sits a bit lower, because the liver is above it.",
+     "start": 123.09,
+     "end": 129.44
+    },
+    {
+     "text": "Their jobs: filter blood into urine, help control blood pressure, regulate ions like sodium, potassium, calcium, and phosphate, and balance acids and bases.",
+     "start": 129.89,
+     "end": 140.66
+    },
+    {
+     "text": "They also eliminate metabolic wastes like urea and uric acid, clear drugs, and release hormones.",
+     "start": 141.11,
+     "end": 147.32
+    }
+   ],
+   "end": 148.42
+  },
+  {
+   "lec": "L27 · Slide 8–9",
+   "title": "Hilum and the three layers around it",
+   "img": "L27_08.jpg",
+   "terms": [
+    "Renal hilum",
+    "Renal fascia",
+    "Perirenal fat",
+    "Fibrous capsule"
+   ],
+   "seg": "core",
+   "slide": "8–9",
+   "start": 148.42,
+   "tstart": 148.42,
+   "tend": 150.4,
+   "lines": [
+    {
+     "text": "Each kidney is convex on the outside and concave on the inside.",
+     "start": 151.1,
+     "end": 155.05
+    },
+    {
+     "text": "The **renal hilum** is the notch on the medial border, where vessels, nerves, and the ureter connect.",
+     "start": 155.5,
+     "end": 161.11,
+     "pron": [
+      [
+       "hilum",
+       "HY-lum"
+      ]
+     ]
+    },
+    {
+     "text": "Three layers surround it. The outermost, **renal fascia**, is dense irregular connective tissue that anchors the kidney.",
+     "start": 161.56,
+     "end": 168.97
+    },
+    {
+     "text": "Next, the **perirenal fat** capsule, adipose tissue for cushioning.",
+     "start": 169.42,
+     "end": 173.58
+    },
+    {
+     "text": "Then the **fibrous capsule**, attached directly to the kidney to protect it and hold its shape.",
+     "start": 174.03,
+     "end": 179.15
+    }
+   ],
+   "end": 180.25
+  },
+  {
+   "lec": "L27 · Slide 10–11",
+   "title": "Cortex and medulla",
+   "img": "L27_11.jpg",
+   "terms": [
+    "Renal cortex",
+    "Renal medulla",
+    "Renal pyramids",
+    "Renal columns"
+   ],
+   "seg": "core",
+   "slide": "10–11",
+   "start": 180.25,
+   "tstart": 180.25,
+   "tend": 181.34,
+   "lines": [
+    {
+     "text": "Inside are three regions. The **renal cortex** is the outer region.",
+     "start": 182.04,
+     "end": 186.29
+    },
+    {
+     "text": "The **renal medulla** is deeper. It contains the **renal pyramids**, striped cone-shaped sections, 8 to 15 per kidney.",
+     "start": 186.74,
+     "end": 194.4
+    },
+    {
+     "text": "Between the pyramids are **renal columns**, extensions of the cortex that divide the kidney into lobes.",
+     "start": 194.85,
+     "end": 201.02
+    }
+   ],
+   "end": 202.12
+  },
+  {
+   "lec": "L27 · Slide 12–14",
+   "title": "Renal sinus: calyces and pelvis",
+   "img": "L27_13.jpg",
+   "terms": [
+    "Minor calyx",
+    "Major calyx",
+    "Renal pelvis",
+    "Pete May Come Camping And Fishing"
+   ],
+   "seg": "core",
+   "slide": "12–14",
+   "start": 202.12,
+   "tstart": 202.12,
+   "tend": 204.73,
+   "lines": [
+    {
+     "text": "The third region is the **renal sinus**, the inner space that drains urine.",
+     "start": 205.43,
+     "end": 209.83
+    },
+    {
+     "text": "A **minor calyx** cups the tip of each pyramid. Several minor calyces merge into a **major calyx**, 2 or 3 per kidney.",
+     "start": 210.28,
+     "end": 217.9,
+     "pron": [
+      [
+       "calyx",
+       "KAY-liks"
+      ],
+      [
+       "calyces",
+       "KAL-ih-seez"
+      ]
+     ]
+    },
+    {
+     "text": "The major calyces empty into the **renal pelvis**, a funnel that connects to the ureter.",
+     "start": 218.35,
+     "end": 223.47
+    },
+    {
+     "text": "The memory trick, from the inside out: **Pete May Come Camping And Fishing**.",
+     "start": 223.92,
+     "end": 227.95
+    },
+    {
+     "text": "Pelvis, medulla, cortex, then capsule, adipose, fascia.",
+     "start": 228.4,
+     "end": 232.2
+    }
+   ],
+   "end": 233.3
+  },
+  {
+   "lec": "L27 · Slide 15–21",
+   "title": "Blood flow in: artery to arteriole",
+   "img": "L27_19.jpg",
+   "terms": [
+    "Renal",
+    "Segmental",
+    "Interlobar",
+    "Arcuate",
+    "Cortical radiate",
+    "Afferent"
+   ],
+   "seg": "core",
+   "slide": "15–21",
+   "start": 233.3,
+   "tstart": 233.3,
+   "tend": 235.62,
+   "lines": [
+    {
+     "text": "At least a liter of blood flows through the kidneys every minute.",
+     "start": 236.32,
+     "end": 239.69
+    },
+    {
+     "text": "The deck walks the path one vessel per slide. Here it is in order.",
+     "start": 240.14,
+     "end": 243.86
+    },
+    {
+     "text": "The **renal** artery, off the abdominal aorta. It splits into **segmental** arteries.",
+     "start": 244.31,
+     "end": 249.47
+    },
+    {
+     "text": "Then **interlobar** arteries, running between the lobes.",
+     "start": 249.92,
+     "end": 252.88
+    },
+    {
+     "text": "Then **arcuate** arteries, arching along the border of the cortex and medulla.",
+     "start": 253.33,
+     "end": 257.5,
+     "pron": [
+      [
+       "arcuate",
+       "AR-kyoo-it"
+      ]
+     ]
+    },
+    {
+     "text": "Then **cortical radiate** arteries, also called interlobular arteries, radiating out into the cortex.",
+     "start": 257.95,
+     "end": 264.46
+    },
+    {
+     "text": "Then the **afferent arteriole**, carrying blood to the filter.",
+     "start": 264.91,
+     "end": 268.03,
+     "pron": [
+      [
+       "arteriole",
+       "ar-TEER-ee-ohl"
+      ]
+     ]
+    }
+   ],
+   "end": 269.13
+  },
+  {
+   "lec": "L27 · Slide 22–29",
+   "title": "Through the filter and back out",
+   "img": "L27_24.jpg",
+   "terms": [
+    "Glomerulus",
+    "Efferent",
+    "Peritubular capillaries",
+    "Renal vein"
+   ],
+   "seg": "core",
+   "slide": "22–29",
+   "start": 269.13,
+   "tstart": 269.13,
+   "tend": 270.76,
+   "lines": [
+    {
+     "text": "The **glomerulus** is a tangle of capillaries that does the filtering.",
+     "start": 271.46,
+     "end": 275.13,
+     "pron": [
+      [
+       "glomerulus",
+       "gloh-MAIR-yoo-lus"
+      ]
+     ]
+    },
+    {
+     "text": "Blood leaves through the **efferent arteriole**. This is unusual: blood goes from capillaries into another arteriole, not a venule.",
+     "start": 275.58,
+     "end": 283.63,
+     "pron": [
+      [
+       "venule",
+       "VEN-yool"
+      ]
+     ]
+    },
+    {
+     "text": "The efferent arteriole feeds the **peritubular capillaries**, which wrap around the tubules.",
+     "start": 284.08,
+     "end": 289.22,
+     "pron": [
+      [
+       "peritubular",
+       "pair-ih-TOO-byoo-ler"
+      ]
+     ]
+    },
+    {
+     "text": "Then the veins retrace the arteries: cortical radiate veins, arcuate veins, interlobar veins, and the **renal vein**, back to the inferior vena cava.",
+     "start": 289.67,
+     "end": 299.54
+    },
+    {
+     "text": "One shortcut for the order: renal, segmental, interlobar, arcuate, cortical radiate. Big to small, center to edge.",
+     "start": 299.99,
+     "end": 308.1
+    }
+   ],
+   "end": 309.2
+  },
+  {
+   "lec": "L27 · Slide 30–32",
+   "title": "The nephron",
+   "img": "L27_32.jpg",
+   "terms": [
+    "Functional unit",
+    "Renal corpuscle",
+    "Renal tubule"
+   ],
+   "seg": "core",
+   "slide": "30–32",
+   "start": 309.2,
+   "tstart": 309.2,
+   "tend": 310.01,
+   "lines": [
+    {
+     "text": "The **nephron** is the microscopic filtering unit of the kidney. It sits mostly in the cortex.",
+     "start": 310.71,
+     "end": 316.39
+    },
+    {
+     "text": "It has two parts: the **renal corpuscle**, and the **renal tubule**.",
+     "start": 316.84,
+     "end": 320.5
+    }
+   ],
+   "end": 321.6
+  },
+  {
+   "lec": "L27 · Slide 33–34",
+   "title": "The renal corpuscle",
+   "img": "L27_34.jpg",
+   "terms": [
+    "Glomerulus",
+    "Glomerular capsule",
+    "Bowman's capsule"
+   ],
+   "seg": "core",
+   "slide": "33–34",
+   "start": 321.6,
+   "tstart": 321.6,
+   "tend": 322.84,
+   "lines": [
+    {
+     "text": "The renal corpuscle is the enlarged start of the nephron, in the cortex. Two structures.",
+     "start": 323.54,
+     "end": 329.26
+    },
+    {
+     "text": "The **glomerulus**, the capillary filter. Blood enters through the afferent arteriole and leaves through the efferent.",
+     "start": 329.71,
+     "end": 336.36
+    },
+    {
+     "text": "The **glomerular capsule**, also called **Bowman's capsule**, is a cup around the glomerulus that catches the filtrate.",
+     "start": 336.81,
+     "end": 343.78,
+     "pron": [
+      [
+       "Bowman's",
+       "BOH-munz"
+      ]
+     ]
+    }
+   ],
+   "end": 344.88
+  },
+  {
+   "lec": "L27 · Slide 35–36",
+   "title": "The renal tubule",
+   "img": "L27_36.jpg",
+   "terms": [
+    "PCT",
+    "Nephron loop",
+    "DCT"
+   ],
+   "seg": "core",
+   "slide": "35–36",
+   "start": 344.88,
+   "tstart": 344.88,
+   "tend": 345.89,
+   "lines": [
+    {
+     "text": "The renal tubule adjusts the filtrate as it flows toward the collecting ducts. Three sections.",
+     "start": 346.59,
+     "end": 352.37
+    },
+    {
+     "text": "The **proximal convoluted tubule** comes first. Its simple cuboidal cells are great at reabsorption.",
+     "start": 352.82,
+     "end": 359.16,
+     "pron": [
+      [
+       "convoluted",
+       "KON-vuh-loo-tid"
+      ]
+     ]
+    },
+    {
+     "text": "The **nephron loop**, also called the loop of Henle, is a hairpin turn that dips into the medulla.",
+     "start": 359.61,
+     "end": 365.09,
+     "pron": [
+      [
+       "Henle",
+       "HEN-lee"
+      ]
+     ]
+    },
+    {
+     "text": "The **distal convoluted tubule** is last, and connects to a collecting duct.",
+     "start": 365.54,
+     "end": 369.83
+    },
+    {
+     "text": "Proximal means near the start. Distal means far from it. Convoluted means twisty.",
+     "start": 370.28,
+     "end": 375.47
+    }
+   ],
+   "end": 376.57
+  },
+  {
+   "lec": "L27 · Slide 37–38",
+   "title": "Collecting ducts",
+   "img": "L27_38.jpg",
+   "terms": [
+    "Not part of nephron",
+    "Pyramids' stripes"
+   ],
+   "seg": "core",
+   "slide": "37–38",
+   "start": 376.57,
+   "tstart": 376.57,
+   "tend": 377.6,
+   "lines": [
+    {
+     "text": "**Collecting ducts** are where nephrons drain. They're **not part of the nephron**.",
+     "start": 378.3,
+     "end": 382.31
+    },
+    {
+     "text": "Several nephrons share one duct. Each duct runs from the distal convoluted tubule down through a pyramid to a minor calyx.",
+     "start": 382.76,
+     "end": 390.84
+    },
+    {
+     "text": "The ducts are what give the pyramids their striped look.",
+     "start": 391.29,
+     "end": 393.94
+    }
+   ],
+   "end": 395.04
+  },
+  {
+   "lec": "L27 · Slide 40–41",
+   "title": "Ureters",
+   "img": "L27_41.jpg",
+   "terms": [
+    "Retroperitoneal",
+    "Smooth muscle",
+    "Peristalsis"
+   ],
+   "seg": "core",
+   "slide": "40–41",
+   "start": 395.04,
+   "tstart": 395.04,
+   "tend": 395.79,
+   "lines": [
+    {
+     "text": "The **ureters** are two long tubes from the renal pelvis to the bladder. They're retroperitoneal too.",
+     "start": 396.49,
+     "end": 402.35
+    },
+    {
+     "text": "Their wall has three tunics: mucosa, muscularis, and adventitia.",
+     "start": 402.8,
+     "end": 407.18,
+     "pron": [
+      [
+       "mucosa",
+       "myoo-KOH-suh"
+      ],
+      [
+       "muscularis",
+       "mus-kyoo-LAIR-is"
+      ],
+      [
+       "adventitia",
+       "ad-ven-TISH-ee-uh"
+      ]
+     ]
+    },
+    {
+     "text": "The muscularis is two layers of smooth muscle. When urine arrives, it contracts in waves to push urine along.",
+     "start": 407.63,
+     "end": 414.57
+    }
+   ],
+   "end": 415.67
+  },
+  {
+   "lec": "L27 · Slide 42–43",
+   "title": "Urinary bladder",
+   "img": "L27_43.jpg",
+   "terms": [
+    "Transitional epithelium",
+    "Detrusor muscle",
+    "~1 liter"
+   ],
+   "seg": "core",
+   "slide": "42–43",
+   "start": 415.67,
+   "tstart": 415.67,
+   "tend": 416.76,
+   "lines": [
+    {
+     "text": "The **urinary bladder** is an expandable, muscular reservoir in the pelvis, also retroperitoneal.",
+     "start": 417.46,
+     "end": 423.65
+    },
+    {
+     "text": "It has four tunics. Its mucosa is **transitional epithelium**, which stretches as it fills.",
+     "start": 424.1,
+     "end": 430.05
+    },
+    {
+     "text": "Its muscularis is three layers of smooth muscle, called the **detrusor muscle**.",
+     "start": 430.5,
+     "end": 434.92,
+     "pron": [
+      [
+       "detrusor",
+       "dih-TROO-ser"
+      ]
+     ]
+    }
+   ],
+   "end": 436.02
+  },
+  {
+   "lec": "L27 · Slide 44–46",
+   "title": "Urethra",
+   "img": "L27_46.jpg",
+   "terms": [
+    "Internal sphincter",
+    "External sphincter",
+    "1.5 vs 7.5 inches"
+   ],
+   "seg": "core",
+   "slide": "44–46",
+   "start": 436.02,
+   "tstart": 436.02,
+   "tend": 436.74,
+   "lines": [
+    {
+     "text": "The **urethra** runs from the bladder to the outside.",
+     "start": 437.44,
+     "end": 440.06
+    },
+    {
+     "text": "Same pattern as the anal canal from Lecture 24: an involuntary **internal** sphincter of smooth muscle, and a voluntary **external** sphincter of skeletal muscle in the pelvic floor.",
+     "start": 440.51,
+     "end": 452.0
+    },
+    {
+     "text": "The female urethra carries urine only, and is about 1 and a half inches long.",
+     "start": 452.45,
+     "end": 457.15
+    },
+    {
+     "text": "The male urethra carries urine and sperm, and is about 7 and a half inches long, in three segments: prostatic, membranous, and spongy.",
+     "start": 457.6,
+     "end": 466.45
+    }
+   ],
+   "end": 467.55
+  },
+  {
+   "lec": "Beyond the slides",
+   "title": "On the table",
+   "img": null,
+   "terms": [
+    "Endangerment site",
+    "No tapotement",
+    "Edema"
+   ],
+   "seg": "table",
+   "start": 467.55,
+   "tstart": 467.55,
+   "tend": 468.3,
+   "lines": [
+    {
+     "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
+     "start": 469.0,
+     "end": 474.95
+    },
+    {
+     "text": "The kidneys sit high, from T12 to L3, protected only partly by the lower ribs. That's why they're an endangerment site. Avoid heavy pressure and tapotement over that area.",
+     "start": 475.4,
+     "end": 487.0
+    },
+    {
+     "text": "Edema from kidney failure is on the same New York caution list as edema from heart failure. Confer with the client's doctor.",
+     "start": 487.45,
+     "end": 495.0
+    },
+    {
+     "text": "And a simple courtesy: offer a restroom break before the session. A full bladder makes it hard to relax face down.",
+     "start": 495.45,
+     "end": 502.51
+    }
+   ],
+   "end": 503.61
+  },
+  {
+   "lec": "After class",
+   "title": "Quick check",
+   "img": null,
+   "terms": [
+    "5 questions"
+   ],
+   "seg": "check",
+   "start": 503.61,
+   "tstart": 503.61,
+   "tend": 504.3,
+   "lines": [
+    {
+     "text": "Quick check. Answer out loud or in your head before the answer plays.",
+     "start": 505.0,
+     "end": 508.84
+    },
+    {
+     "text": "What does retroperitoneal mean?",
+     "start": 509.29,
+     "end": 511.14
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 511.59,
+     "end": 515.59
+    },
+    {
+     "text": "**Behind the peritoneum**, on the back abdominal wall.",
+     "start": 515.59,
+     "end": 518.63
+    },
+    {
+     "text": "Name the kidney's regions and layers, inside out.",
+     "start": 519.08,
+     "end": 522.01
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 5.0,
+     "start": 522.46,
+     "end": 527.46
+    },
+    {
+     "text": "**Pelvis, medulla, cortex, capsule, adipose, fascia.** Pete May Come Camping And Fishing.",
+     "start": 527.46,
+     "end": 533.24
+    },
+    {
+     "text": "Which arteriole carries blood away from the glomerulus?",
+     "start": 533.69,
+     "end": 536.76
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 537.21,
+     "end": 541.21
+    },
+    {
+     "text": "**The efferent arteriole.**",
+     "start": 541.21,
+     "end": 542.49
+    },
+    {
+     "text": "Name the three sections of the renal tubule in order.",
+     "start": 542.94,
+     "end": 546.21
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 5.0,
+     "start": 546.66,
+     "end": 551.66
+    },
+    {
+     "text": "**Proximal convoluted tubule, nephron loop, distal convoluted tubule.**",
+     "start": 551.66,
+     "end": 556.15
+    },
+    {
+     "text": "Are collecting ducts part of the nephron?",
+     "start": 556.6,
+     "end": 558.6
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 559.05,
+     "end": 563.05
+    },
+    {
+     "text": "**No.** Several nephrons drain into each one.",
+     "start": 563.05,
+     "end": 565.7
+    }
+   ],
+   "end": 566.8
+  },
+  {
+   "lec": "After class",
+   "title": "Recap",
+   "img": null,
+   "terms": [
+    "Filter",
+    "Nephron",
+    "Drain"
+   ],
+   "seg": "recap",
+   "start": 566.8,
+   "tstart": 566.8,
+   "tend": 567.41,
+   "lines": [
+    {
+     "text": "The kidneys sit retroperitoneally from T12 to L3, filtering blood into urine and balancing ions, acids, and blood pressure.",
+     "start": 568.11,
+     "end": 577.18
+    },
+    {
+     "text": "Blood flows in from renal artery to afferent arteriole, through the glomerulus, out the efferent arteriole, and around the tubules.",
+     "start": 577.63,
+     "end": 585.79
+    },
+    {
+     "text": "Each nephron is a renal corpuscle plus a renal tubule, draining into collecting ducts, calyces, and the renal pelvis.",
+     "start": 586.24,
+     "end": 594.21
+    },
+    {
+     "text": "Then ureters, bladder, and urethra carry urine out.",
+     "start": 594.66,
+     "end": 597.72
+    },
+    {
+     "text": "Next lecture, on Thursday: how the nephron actually makes urine, and how the kidneys balance acid and base.",
+     "start": 598.17,
+     "end": 605.02
+    }
+   ],
+   "end": 606.12
+  }
+ ],
+ "duration": 606.12,
+ "audio": "stories/p27.mp3"
+}
