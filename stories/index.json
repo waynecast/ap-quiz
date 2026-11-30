@@ -88,6 +88,17 @@
   "lecture_date": "2026-12-17"
  },
  {
+  "id": "p25",
+  "group": "prebrief",
+  "num": 25,
+  "title": "L25 · Nutrition, Metabolism & Body Temperature",
+  "subtitle": "Macro- and micronutrients, vitamins, catabolism vs anabolism, heat balance",
+  "lectures": "Lecture 25 · Fri 12/18",
+  "duration": 550.43,
+  "release": "2026-12-17T06:00:00-05:00",
+  "lecture_date": "2026-12-18"
+ },
+ {
   "id": "calcium",
   "group": "thread",
   "num": 1,

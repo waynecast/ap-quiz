@@ -1,0 +1,834 @@
+{
+ "id": "p25",
+ "group": "prebrief",
+ "num": 25,
+ "title": "L25 · Nutrition, Metabolism & Body Temperature",
+ "title_say": "Lecture 25. Nutrition, metabolism, and body temperature",
+ "subtitle": "Macro- and micronutrients, vitamins, catabolism vs anabolism, heat balance",
+ "lectures": "Lecture 25 · Fri 12/18",
+ "lecture_date": "2026-12-18",
+ "release": "2026-12-17T06:00:00-05:00",
+ "deck": "AP - 25 Nutrition, Metabolism, & Body Temperature.pptx",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "lec": "Before class",
+   "title": "A client on your table",
+   "img": null,
+   "terms": [
+    "Chilly",
+    "Lying still",
+    "Heat loss"
+   ],
+   "seg": "case",
+   "start": 0.4,
+   "tstart": 0.4,
+   "tend": 1.62,
+   "lines": [
+    {
+     "text": "Welcome to the pre-brief for Lecture 25: nutrition, metabolism, and body temperature.",
+     "start": 2.32,
+     "end": 8.33
+    },
+    {
+     "text": "Picture a client who walks in warm, then gets **chilly** twenty minutes into the session, even though the room hasn't changed.",
+     "start": 8.78,
+     "end": 15.67
+    },
+    {
+     "text": "Tomorrow's lecture explains where body heat comes from, and the four ways the body loses it.",
+     "start": 16.12,
+     "end": 21.29
+    },
+    {
+     "text": "It's a shorter deck, and the first half connects everything you learned about digestion to what the body actually does with food.",
+     "start": 21.74,
+     "end": 28.81
+    }
+   ],
+   "end": 29.91
+  },
+  {
+   "lec": "Today's map",
+   "title": "Today's map",
+   "img": null,
+   "terms": [
+    "Nutrients",
+    "Vitamins & minerals",
+    "Metabolism",
+    "Body temperature"
+   ],
+   "seg": "map",
+   "slide": "2",
+   "start": 29.91,
+   "tstart": 29.91,
+   "tend": 30.75,
+   "lines": [
+    {
+     "text": "Here's the order your professor will follow.",
+     "start": 31.45,
+     "end": 33.47
+    },
+    {
+     "text": "The types of **nutrients**: macronutrients and micronutrients, essential and nonessential.",
+     "start": 33.92,
+     "end": 39.49
+    },
+    {
+     "text": "**Vitamins**, fat soluble versus water soluble, and **minerals**.",
+     "start": 39.94,
+     "end": 43.84
+    },
+    {
+     "text": "**Metabolism**: building up versus breaking down.",
+     "start": 44.29,
+     "end": 47.25
+    },
+    {
+     "text": "And **body temperature**, how it's regulated, and how heat leaves the body.",
+     "start": 47.7,
+     "end": 51.83
+    }
+   ],
+   "end": 52.93
+  },
+  {
+   "lec": "Callbacks",
+   "title": "You already know this",
+   "img": null,
+   "terms": [
+    "L3 · Macromolecules",
+    "L14 · ATP",
+    "L15 · Insulin & glucagon",
+    "L1 · Temperature loop"
+   ],
+   "seg": "callback",
+   "start": 52.93,
+   "tstart": 52.93,
+   "tend": 54.04,
+   "lines": [
+    {
+     "text": "A lot comes back today.",
+     "start": 54.74,
+     "end": 56.16
+    },
+    {
+     "text": "**Lecture 3**: the **macromolecules** and their building blocks. Today they're called macronutrients.",
+     "start": 56.61,
+     "end": 62.26
+    },
+    {
+     "text": "**Lecture 14**: the ways muscle makes **ATP**, including aerobic respiration in the mitochondria.",
+     "start": 62.71,
+     "end": 69.35
+    },
+    {
+     "text": "**Lecture 15**: **insulin and glucagon**, and words like glycogenolysis. They're part of metabolism.",
+     "start": 69.8,
+     "end": 76.69
+    },
+    {
+     "text": "**Lecture 1**: the classic negative feedback loop for **temperature**, with the hypothalamus as control center, sweating when hot, and shivering when cold.",
+     "start": 77.14,
+     "end": 86.52,
+     "pron": [
+      [
+       "hypothalamus",
+       "hy-poh-THAL-uh-mus"
+      ]
+     ]
+    }
+   ],
+   "end": 87.62
+  },
+  {
+   "lec": "L25 · Slide 4",
+   "title": "Kinds of nutrients",
+   "img": null,
+   "terms": [
+    "Macronutrients",
+    "Micronutrients",
+    "Essential",
+    "Nonessential"
+   ],
+   "seg": "core",
+   "slide": "4",
+   "start": 87.62,
+   "tstart": 87.62,
+   "tend": 88.82,
+   "lines": [
+    {
+     "text": "Nutrients are sorted two ways: by size and by necessity.",
+     "start": 89.52,
+     "end": 93.23
+    },
+    {
+     "text": "By size: **macronutrients** are carbohydrates, proteins, and lipids. **Micronutrients** are vitamins and minerals.",
+     "start": 93.68,
+     "end": 101.36
+    },
+    {
+     "text": "By necessity: an **essential** nutrient is one the body can't make, so it has to come from the diet.",
+     "start": 101.81,
+     "end": 107.67
+    },
+    {
+     "text": "A **nonessential** nutrient is one the body makes itself.",
+     "start": 108.12,
+     "end": 111.43
+    }
+   ],
+   "end": 112.53
+  },
+  {
+   "lec": "L25 · Slide 5",
+   "title": "Carbohydrates",
+   "img": "L25_05.jpg",
+   "terms": [
+    "→ glucose",
+    "130 g/day",
+    "4 kcal/g"
+   ],
+   "seg": "core",
+   "slide": "5",
+   "start": 112.53,
+   "tstart": 112.53,
+   "tend": 113.59,
+   "lines": [
+    {
+     "text": "All ingested sugars, except cellulose, end up as **glucose**.",
+     "start": 114.29,
+     "end": 118.11
+    },
+    {
+     "text": "Sources include grains, fruits, legumes, and lactose in dairy.",
+     "start": 118.56,
+     "end": 122.52
+    },
+    {
+     "text": "The recommended dietary allowance is **130 grams a day**.",
+     "start": 122.97,
+     "end": 126.96
+    },
+    {
+     "text": "Energy: **4 kilocalories per gram**.",
+     "start": 127.41,
+     "end": 129.74
+    }
+   ],
+   "end": 130.84
+  },
+  {
+   "lec": "L25 · Slide 6–7",
+   "title": "Proteins",
+   "img": "L25_06.jpg",
+   "terms": [
+    "→ amino acids",
+    "Complete vs incomplete",
+    "4 kcal/g"
+   ],
+   "seg": "core",
+   "slide": "6–7",
+   "start": 130.84,
+   "tstart": 130.84,
+   "tend": 131.63,
+   "lines": [
+    {
+     "text": "All ingested proteins end up as **amino acids**.",
+     "start": 132.33,
+     "end": 135.66
+    },
+    {
+     "text": "Animal products are **complete** proteins, with every amino acid. Legumes and nuts are **incomplete**, missing one or more essential amino acids.",
+     "start": 136.11,
+     "end": 145.67
+    },
+    {
+     "text": "The slide gives the allowance as 0.36 grams per pound of body weight.",
+     "start": 146.12,
+     "end": 151.15
+    },
+    {
+     "text": "Energy: also **4 kilocalories per gram**.",
+     "start": 151.6,
+     "end": 154.33
+    },
+    {
+     "text": "The essential amino acids slide lists nine, including histidine, leucine, lysine, tryptophan, and valine. Notice the earlier slide says eight, so check which number your professor wants.",
+     "start": 154.78,
+     "end": 167.45
+    }
+   ],
+   "end": 168.55
+  },
+  {
+   "lec": "L25 · Slide 8–10",
+   "title": "Lipids",
+   "img": "L25_09.jpg",
+   "terms": [
+    "→ fatty acids + glycerol",
+    "Saturated",
+    "Unsaturated",
+    "9 kcal/g"
+   ],
+   "seg": "core",
+   "slide": "8–10",
+   "start": 168.55,
+   "tstart": 168.55,
+   "tend": 169.25,
+   "lines": [
+    {
+     "text": "All ingested lipids end up as **fatty acids and glycerol**.",
+     "start": 169.95,
+     "end": 173.68
+    },
+    {
+     "text": "**Saturated** fats come from animal products and coconut. **Unsaturated** fats come from seeds, nuts, and vegetable oils. Trans fats come from junk food.",
+     "start": 174.13,
+     "end": 184.59
+    },
+    {
+     "text": "Energy: **9 kilocalories per gram**, more than double carbs or protein.",
+     "start": 185.04,
+     "end": 189.69
+    },
+    {
+     "text": "Two essential fatty acids. Alpha-linolenic acid, an omega-3, from salmon, eggs, and flaxseed.",
+     "start": 190.14,
+     "end": 197.01
+    },
+    {
+     "text": "And linoleic acid, an omega-6, from soybeans, corn, and sunflowers.",
+     "start": 197.46,
+     "end": 202.27
+    }
+   ],
+   "end": 203.37
+  },
+  {
+   "lec": "L25 · Slide 11–14",
+   "title": "Vitamins: fat soluble versus water soluble",
+   "img": null,
+   "terms": [
+    "A, D, E, K",
+    "B, C",
+    "Not for energy"
+   ],
+   "seg": "core",
+   "slide": "11–14",
+   "start": 203.37,
+   "tstart": 203.37,
+   "tend": 206.53,
+   "lines": [
+    {
+     "text": "Vitamins are organic compounds. They work as coenzymes and building blocks, and they're **not used for energy**.",
+     "start": 207.23,
+     "end": 214.14
+    },
+    {
+     "text": "**Fat-soluble** vitamins are **A, D, E, and K**. They're stored in the body, so they can build up to toxic levels.",
+     "start": 214.59,
+     "end": 222.39
+    },
+    {
+     "text": "**Water-soluble** vitamins are the **B vitamins and C**. They aren't stored, and extra leaves in the urine.",
+     "start": 222.84,
+     "end": 229.37
+    },
+    {
+     "text": "Memory trick: the fat-soluble ones spell DEKA. Everything else dissolves in water.",
+     "start": 229.82,
+     "end": 235.46
+    }
+   ],
+   "end": 236.56
+  },
+  {
+   "lec": "L25 · Slide 15–16",
+   "title": "Minerals",
+   "img": null,
+   "terms": [
+    "Inorganic",
+    "Major",
+    "Minor"
+   ],
+   "seg": "core",
+   "slide": "15–16",
+   "start": 236.56,
+   "tstart": 236.56,
+   "tend": 237.23,
+   "lines": [
+    {
+     "text": "Minerals are inorganic. They're building blocks, and like vitamins, they're not used for energy.",
+     "start": 237.93,
+     "end": 243.6
+    },
+    {
+     "text": "They're grouped as **major** or **minor**, depending on how much the body needs.",
+     "start": 244.05,
+     "end": 248.19
+    },
+    {
+     "text": "Think of calcium in bone from Lecture 7, or iron in hemoglobin from Lecture 17.",
+     "start": 248.64,
+     "end": 254.23,
+     "pron": [
+      [
+       "hemoglobin",
+       "HEE-muh-gloh-bin"
+      ]
+     ]
+    }
+   ],
+   "end": 255.33
+  },
+  {
+   "lec": "L25 · Slide 18",
+   "title": "Metabolism: lysis and genesis",
+   "img": null,
+   "terms": [
+    "Catabolism",
+    "Anabolism",
+    "-lysis",
+    "-genesis"
+   ],
+   "seg": "core",
+   "slide": "18",
+   "start": 255.33,
+   "tstart": 255.33,
+   "tend": 257.76,
+   "lines": [
+    {
+     "text": "**Metabolism** is all the chemical reactions needed to keep you alive. Two kinds.",
+     "start": 258.46,
+     "end": 263.55
+    },
+    {
+     "text": "**Catabolism** breaks things down into simpler substances. Listen for the ending lysis.",
+     "start": 264.0,
+     "end": 269.34,
+     "pron": [
+      [
+       "catabolism",
+       "kuh-TAB-uh-liz-um"
+      ]
+     ]
+    },
+    {
+     "text": "**Anabolism** builds larger molecules. Listen for the ending genesis.",
+     "start": 269.79,
+     "end": 274.24,
+     "pron": [
+      [
+       "anabolism",
+       "uh-NAB-uh-liz-um"
+      ]
+     ]
+    }
+   ],
+   "end": 275.34
+  },
+  {
+   "lec": "L25 · Slide 19",
+   "title": "Carbohydrate metabolism",
+   "img": null,
+   "terms": [
+    "Glycolysis",
+    "Krebs cycle",
+    "Electron transport chain",
+    "Gluconeogenesis"
+   ],
+   "seg": "core",
+   "slide": "19",
+   "start": 275.34,
+   "tstart": 275.34,
+   "tend": 277.05,
+   "lines": [
+    {
+     "text": "Breaking down carbs to make ATP: **glycolysis**, the **Krebs cycle**, also called the citric acid cycle, and the **electron transport chain**.",
+     "start": 277.75,
+     "end": 286.77,
+     "pron": [
+      [
+       "glycolysis",
+       "gly-KOL-ih-sis"
+      ]
+     ]
+    },
+    {
+     "text": "Glycogenolysis breaks stored glycogen back into glucose.",
+     "start": 287.22,
+     "end": 290.87
+    },
+    {
+     "text": "Building up: glycogenesis stores glucose as glycogen, and **gluconeogenesis** makes new glucose from other molecules.",
+     "start": 291.32,
+     "end": 298.84,
+     "pron": [
+      [
+       "gluconeogenesis",
+       "gloo-koh-nee-oh-JEN-uh-sis"
+      ]
+     ]
+    },
+    {
+     "text": "Gluco, glucose. Neo, new. Genesis, making.",
+     "start": 299.29,
+     "end": 302.58
+    }
+   ],
+   "end": 303.68
+  },
+  {
+   "lec": "L25 · Slide 20–21",
+   "title": "Protein and lipid metabolism",
+   "img": null,
+   "terms": [
+    "Transcription & translation",
+    "Beta oxidation",
+    "Lipolysis",
+    "Lipogenesis"
+   ],
+   "seg": "core",
+   "slide": "20–21",
+   "start": 303.68,
+   "tstart": 303.68,
+   "tend": 305.71,
+   "lines": [
+    {
+     "text": "Proteins can be broken down into amino acids that feed glycolysis and the Krebs cycle for ATP.",
+     "start": 306.41,
+     "end": 313.29
+    },
+    {
+     "text": "They're built up through transcription and translation, from Lecture 4.",
+     "start": 313.74,
+     "end": 317.6
+    },
+    {
+     "text": "Lipids are broken down by **lipolysis**, the breakdown of stored fat, and **beta oxidation**, which turns fatty acids into fuel for ATP.",
+     "start": 318.05,
+     "end": 327.41,
+     "pron": [
+      [
+       "lipolysis",
+       "lih-POL-ih-sis"
+      ]
+     ]
+    },
+    {
+     "text": "**Lipogenesis** builds lipids, from excess calories and excess sugar.",
+     "start": 327.86,
+     "end": 331.95,
+     "pron": [
+      [
+       "lipogenesis",
+       "lip-oh-JEN-uh-sis"
+      ]
+     ]
+    }
+   ],
+   "end": 333.05
+  },
+  {
+   "lec": "L25 · Slide 23",
+   "title": "Normal body temperature",
+   "img": null,
+   "terms": [
+    "97–100 °F",
+    "98.6 °F",
+    "Too hot",
+    "Too cold"
+   ],
+   "seg": "core",
+   "slide": "23",
+   "start": 333.05,
+   "tstart": 333.05,
+   "tend": 334.52,
+   "lines": [
+    {
+     "text": "Metabolism also produces heat.",
+     "start": 335.22,
+     "end": 337.43
+    },
+    {
+     "text": "Normal body temperature is **97 to 100 °F**, with **98.6** as the average. It drifts about 1.8 degrees over a day.",
+     "start": 337.88,
+     "end": 348.17,
+     "say": "Normal body temperature is 97 to 100 degrees Fahrenheit, with 98.6 as the average. It drifts about 1.8 degrees over a day."
+    },
+    {
+     "text": "Too hot speeds up reactions until neurons are depressed, proteins denature, and convulsions can occur. The slide marks 104 degrees as the danger point.",
+     "start": 348.62,
+     "end": 359.36
+    },
+    {
+     "text": "Too cold slows reactions and depresses cell activity.",
+     "start": 359.81,
+     "end": 363.23
+    }
+   ],
+   "end": 364.33
+  },
+  {
+   "lec": "L25 · Slide 24",
+   "title": "Core versus shell",
+   "img": null,
+   "terms": [
+    "Core",
+    "Shell",
+    "Blood",
+    "Hypothalamus"
+   ],
+   "seg": "core",
+   "slide": "24",
+   "start": 364.33,
+   "tstart": 364.33,
+   "tend": 365.24,
+   "lines": [
+    {
+     "text": "**Core** temperature is inside the trunk. It barely changes.",
+     "start": 365.94,
+     "end": 369.52
+    },
+    {
+     "text": "**Shell** temperature is the skin. It swings widely to cool the body down or warm it up.",
+     "start": 369.97,
+     "end": 375.37
+    },
+    {
+     "text": "**Blood** is the major heat carrier between core and shell. That's the Lecture 17 temperature job.",
+     "start": 375.82,
+     "end": 382.0
+    },
+    {
+     "text": "The **hypothalamus** controls it all through negative feedback: sweating, vasodilation or vasoconstriction, and shivering.",
+     "start": 382.45,
+     "end": 390.51
+    }
+   ],
+   "end": 391.61
+  },
+  {
+   "lec": "L25 · Slide 25–26",
+   "title": "Four ways to lose heat",
+   "img": "L25_26.jpg",
+   "terms": [
+    "Radiation",
+    "Conduction",
+    "Convection",
+    "Evaporation"
+   ],
+   "seg": "core",
+   "slide": "25–26",
+   "start": 391.61,
+   "tstart": 391.61,
+   "tend": 392.96,
+   "lines": [
+    {
+     "text": "**Radiation**: heat leaves as infrared waves. Almost half of body heat is lost this way.",
+     "start": 393.66,
+     "end": 399.57
+    },
+    {
+     "text": "**Conduction** is heat moving through direct contact, like a warm hand on a cool surface.",
+     "start": 400.02,
+     "end": 405.39
+    },
+    {
+     "text": "**Convection** is warmed air rising and being replaced by cooler air, like a convection oven's fan. Conduction and convection together account for 15 to 20 percent.",
+     "start": 405.84,
+     "end": 417.03
+    },
+    {
+     "text": "**Evaporation**: water evaporating from the skin carries away a lot of heat.",
+     "start": 417.48,
+     "end": 422.37
+    }
+   ],
+   "end": 423.47
+  },
+  {
+   "lec": "Beyond the slides",
+   "title": "On the table",
+   "img": null,
+   "terms": [
+    "Keep them warm",
+    "Scope",
+    "Fever"
+   ],
+   "seg": "table",
+   "start": 423.47,
+   "tstart": 423.47,
+   "tend": 424.22,
+   "lines": [
+    {
+     "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
+     "start": 424.92,
+     "end": 430.87
+    },
+    {
+     "text": "Our chilly client is lying still, so her muscles make less heat. Relaxation dilates her skin vessels, and exposed skin loses heat by radiation and evaporation. Keep the room warm and have a blanket ready.",
+     "start": 431.32,
+     "end": 445.21
+    },
+    {
+     "text": "Nutrition is outside a massage therapist's scope. You can share general information, but leave diet plans to a doctor or dietitian.",
+     "start": 445.66,
+     "end": 454.48
+    },
+    {
+     "text": "And fever is the first of MA1's Big 3. A feverish client gets rescheduled.",
+     "start": 454.93,
+     "end": 460.35
+    }
+   ],
+   "end": 461.45
+  },
+  {
+   "lec": "After class",
+   "title": "Quick check",
+   "img": null,
+   "terms": [
+    "5 questions"
+   ],
+   "seg": "check",
+   "start": 461.45,
+   "tstart": 461.45,
+   "tend": 462.15,
+   "lines": [
+    {
+     "text": "Quick check. Answer out loud or in your head before the answer plays.",
+     "start": 462.85,
+     "end": 466.69
+    },
+    {
+     "text": "How many kilocalories per gram do fats provide?",
+     "start": 467.14,
+     "end": 469.8
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 470.25,
+     "end": 474.25
+    },
+    {
+     "text": "**Nine.** Carbs and protein provide four.",
+     "start": 474.25,
+     "end": 476.67
+    },
+    {
+     "text": "Which vitamins are fat soluble?",
+     "start": 477.12,
+     "end": 478.96
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 479.41,
+     "end": 483.41
+    },
+    {
+     "text": "**A, D, E, and K.**",
+     "start": 483.41,
+     "end": 484.72
+    },
+    {
+     "text": "Does catabolism build up or break down?",
+     "start": 485.17,
+     "end": 487.53
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 487.98,
+     "end": 491.98
+    },
+    {
+     "text": "**Breaks down.** Anabolism builds up.",
+     "start": 491.98,
+     "end": 494.17
+    },
+    {
+     "text": "What does gluconeogenesis make?",
+     "start": 494.62,
+     "end": 496.35
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 496.8,
+     "end": 500.8
+    },
+    {
+     "text": "**New glucose**, from non-carbohydrate molecules.",
+     "start": 500.8,
+     "end": 503.86
+    },
+    {
+     "text": "Which way does the body lose the most heat?",
+     "start": 504.31,
+     "end": 506.47
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 506.92,
+     "end": 510.92
+    },
+    {
+     "text": "**Radiation**, almost half.",
+     "start": 510.92,
+     "end": 512.63
+    }
+   ],
+   "end": 513.73
+  },
+  {
+   "lec": "After class",
+   "title": "Recap",
+   "img": null,
+   "terms": [
+    "4 · 4 · 9",
+    "DEKA",
+    "Lysis vs genesis",
+    "Core vs shell"
+   ],
+   "seg": "recap",
+   "start": 513.73,
+   "tstart": 513.73,
+   "tend": 514.33,
+   "lines": [
+    {
+     "text": "Macronutrients give energy: 4 kilocalories per gram for carbs and protein, 9 for fat. Vitamins and minerals don't.",
+     "start": 515.03,
+     "end": 523.28
+    },
+    {
+     "text": "Fat-soluble vitamins A, D, E, and K are stored. B and C are not.",
+     "start": 523.73,
+     "end": 528.91
+    },
+    {
+     "text": "Catabolism breaks down, anabolism builds up.",
+     "start": 529.36,
+     "end": 532.43
+    },
+    {
+     "text": "The hypothalamus keeps core temperature steady, and the body loses heat by radiation, conduction, convection, and evaporation.",
+     "start": 532.88,
+     "end": 541.22
+    },
+    {
+     "text": "Next lecture, on Tuesday: the respiratory system. And Quiz 7 that same day, on Lectures 23 to 25.",
+     "start": 541.67,
+     "end": 549.33
+    }
+   ],
+   "end": 550.43
+  }
+ ],
+ "duration": 550.43,
+ "audio": "stories/p25.mp3"
+}
