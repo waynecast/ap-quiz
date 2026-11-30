@@ -677,17 +677,17 @@
     {
      "text": "The lungs are cone-shaped, with an apex on top, a base on the diaphragm, and a hilum where bronchi and vessels enter.",
      "start": 372.33,
-     "end": 379.54
+     "end": 379.81
     },
     {
      "text": "The **right lung** has three lobes, superior, middle, and inferior, separated by the horizontal and oblique fissures.",
-     "start": 379.99,
-     "end": 387.14
+     "start": 380.26,
+     "end": 387.41
     },
     {
      "text": "The **left lung** has two lobes and one oblique fissure, plus the lingula and the **cardiac notch**, which makes room for the heart.",
-     "start": 387.59,
-     "end": 394.81,
+     "start": 387.86,
+     "end": 395.08,
      "pron": [
       [
        "lingula",
@@ -697,8 +697,8 @@
     },
     {
      "text": "The **pleura** is the lungs' serous membrane: visceral pleura on the lung, parietal pleura on the chest wall, and serous fluid between.",
-     "start": 395.26,
-     "end": 403.5,
+     "start": 395.53,
+     "end": 403.77,
      "pron": [
       [
        "pleura",
@@ -707,7 +707,7 @@
      ]
     }
    ],
-   "end": 404.6
+   "end": 404.87
   },
   {
    "lec": "L26 · Slide 43–48",
@@ -721,37 +721,37 @@
    ],
    "seg": "core",
    "slide": "43–48",
-   "start": 404.6,
-   "tstart": 404.6,
-   "tend": 406.3,
+   "start": 404.87,
+   "tstart": 404.87,
+   "tend": 406.57,
    "lines": [
     {
      "text": "Four processes run at once. The first is **pulmonary ventilation**, or breathing, with two phases.",
-     "start": 407.0,
-     "end": 413.44
+     "start": 407.27,
+     "end": 413.71
     },
     {
      "text": "**Inspiration** is active: muscles must contract.",
-     "start": 413.89,
-     "end": 417.06
+     "start": 414.16,
+     "end": 417.34
     },
     {
      "text": "The primary muscles, always used, are the **diaphragm** and the **external intercostals**.",
-     "start": 417.51,
-     "end": 422.62
+     "start": 417.79,
+     "end": 422.89
     },
     {
      "text": "For a forced or deep breath in, add the sternocleidomastoid, the scalenes, and pectoralis minor.",
-     "start": 423.07,
-     "end": 429.22
+     "start": 423.34,
+     "end": 429.49
     },
     {
      "text": "Contracting these muscles increases the volume of the chest. By **Boyle's law**, volume and pressure are inverse. More volume, less pressure, and air rushes in.",
-     "start": 429.67,
-     "end": 440.04
+     "start": 429.94,
+     "end": 440.31
     }
    ],
-   "end": 441.14
+   "end": 441.41
   },
   {
    "lec": "L26 · Slide 49–52",
@@ -764,27 +764,27 @@
    ],
    "seg": "core",
    "slide": "49–52",
-   "start": 441.14,
-   "tstart": 441.14,
-   "tend": 442.79,
+   "start": 441.41,
+   "tstart": 441.41,
+   "tend": 443.06,
    "lines": [
     {
      "text": "**Expiration** is passive. No muscles need to contract.",
-     "start": 443.49,
-     "end": 446.89
+     "start": 443.76,
+     "end": 447.16
     },
     {
      "text": "The muscles relax, chest volume drops, pressure rises, and air rushes out.",
-     "start": 447.34,
-     "end": 451.79
+     "start": 447.61,
+     "end": 452.06
     },
     {
      "text": "For a forced breath out, the abdominals and internal intercostals help.",
-     "start": 452.24,
-     "end": 456.45
+     "start": 452.51,
+     "end": 456.72
     }
    ],
-   "end": 457.55
+   "end": 457.82
   },
   {
    "lec": "L26 · Slide 53–55",
@@ -798,37 +798,37 @@
    ],
    "seg": "core",
    "slide": "53–55",
-   "start": 457.55,
-   "tstart": 457.55,
-   "tend": 459.1,
+   "start": 457.82,
+   "tstart": 457.82,
+   "tend": 459.37,
    "lines": [
     {
      "text": "Four volumes. **Tidal volume** is one normal breath.",
-     "start": 459.8,
-     "end": 463.09
+     "start": 460.07,
+     "end": 463.36
     },
     {
      "text": "Inspiratory reserve volume is the extra you can force in. Expiratory reserve volume is the extra you can force out.",
-     "start": 463.54,
-     "end": 471.43
+     "start": 463.81,
+     "end": 471.71
     },
     {
      "text": "**Residual volume** is what stays in the lungs even after a forced exhale.",
-     "start": 471.88,
-     "end": 476.39
+     "start": 472.16,
+     "end": 476.66
     },
     {
      "text": "Capacities are sums. Inspiratory capacity is tidal plus inspiratory reserve. Functional residual capacity is expiratory reserve plus residual.",
-     "start": 476.84,
-     "end": 487.89
+     "start": 477.11,
+     "end": 488.16
     },
     {
      "text": "**Vital capacity** is everything you can move: tidal plus both reserves. Total lung capacity is all four volumes.",
-     "start": 488.34,
-     "end": 496.02
+     "start": 488.61,
+     "end": 496.29
     }
    ],
-   "end": 497.12
+   "end": 497.39
   },
   {
    "lec": "L26 · Slide 56–58",
@@ -842,32 +842,32 @@
    ],
    "seg": "core",
    "slide": "56–58",
-   "start": 497.12,
-   "tstart": 497.12,
-   "tend": 498.49,
+   "start": 497.39,
+   "tstart": 497.39,
+   "tend": 498.76,
    "lines": [
     {
      "text": "**External respiration**, or alveolar gas exchange, moves gases between the alveoli and the pulmonary capillaries.",
-     "start": 499.19,
-     "end": 506.61
+     "start": 499.46,
+     "end": 506.88
     },
     {
      "text": "Each gas moves down its own **partial pressure** gradient. Oxygen moves from alveoli into blood. Carbon dioxide moves from blood into alveoli.",
-     "start": 507.06,
-     "end": 516.84
+     "start": 507.33,
+     "end": 517.11
     },
     {
      "text": "**Dalton's law**: total gas pressure is the sum of each gas's partial pressure.",
-     "start": 517.29,
-     "end": 521.99
+     "start": 517.56,
+     "end": 522.26
     },
     {
      "text": "**Henry's law**: how much gas dissolves in a liquid depends on that gas's partial pressure.",
-     "start": 522.44,
-     "end": 527.78
+     "start": 522.71,
+     "end": 528.05
     }
    ],
-   "end": 528.88
+   "end": 529.15
   },
   {
    "lec": "L26 · Slide 59–61",
@@ -881,19 +881,19 @@
    ],
    "seg": "core",
    "slide": "59–61",
-   "start": 528.88,
-   "tstart": 528.88,
-   "tend": 529.97,
+   "start": 529.15,
+   "tstart": 529.15,
+   "tend": 530.24,
    "lines": [
     {
      "text": "**Gas transport** is the cardiovascular system's job.",
-     "start": 530.67,
-     "end": 533.93
+     "start": 530.94,
+     "end": 534.21
     },
     {
      "text": "Oxygen: 98 percent rides on hemoglobin's iron as oxyhemoglobin. 2 percent dissolves in plasma.",
-     "start": 534.38,
-     "end": 542.11,
+     "start": 534.66,
+     "end": 542.38,
      "pron": [
       [
        "oxyhemoglobin",
@@ -903,26 +903,26 @@
     },
     {
      "text": "Carbon dioxide: 70 percent travels as bicarbonate in plasma, 23 percent rides on hemoglobin's globin, and 7 percent dissolves.",
-     "start": 542.56,
-     "end": 552.73
+     "start": 542.83,
+     "end": 553.0
     },
     {
      "text": "Hemoglobin's grip on oxygen changes. Cooperative binding: each oxygen that binds makes the next one bind more easily.",
-     "start": 553.18,
-     "end": 561.75
+     "start": 553.45,
+     "end": 562.02
     },
     {
      "text": "Two things make hemoglobin let go: higher temperature, and more hydrogen ions from carbon dioxide. That second one is the **Bohr effect**.",
-     "start": 562.2,
-     "end": 571.66
+     "start": 562.47,
+     "end": 571.93
     },
     {
      "text": "So hot, busy, acidic tissues get more oxygen, right where it's needed.",
-     "start": 572.11,
-     "end": 576.51
+     "start": 572.38,
+     "end": 576.78
     }
    ],
-   "end": 577.61
+   "end": 577.88
   },
   {
    "lec": "L26 · Slide 62–63",
@@ -934,22 +934,22 @@
    ],
    "seg": "core",
    "slide": "62–63",
-   "start": 577.61,
-   "tstart": 577.61,
-   "tend": 578.97,
+   "start": 577.88,
+   "tstart": 577.88,
+   "tend": 579.24,
    "lines": [
     {
      "text": "**Internal respiration**, or systemic gas exchange, happens between systemic capillaries and the body's cells.",
-     "start": 579.67,
-     "end": 586.72
+     "start": 579.94,
+     "end": 586.99
     },
     {
      "text": "Same rule, opposite direction: oxygen moves from blood into tissues, and carbon dioxide moves from tissues into blood.",
-     "start": 587.17,
-     "end": 595.21
+     "start": 587.44,
+     "end": 595.48
     }
    ],
-   "end": 596.31
+   "end": 596.58
   },
   {
    "lec": "L26 · Slide 65–66",
@@ -963,19 +963,19 @@
    ],
    "seg": "core",
    "slide": "65–66",
-   "start": 596.31,
-   "tstart": 596.31,
-   "tend": 597.49,
+   "start": 596.58,
+   "tstart": 596.58,
+   "tend": 597.76,
    "lines": [
     {
      "text": "The **respiratory center** is in the brainstem: the medulla oblongata and the pons.",
-     "start": 598.19,
-     "end": 603.13
+     "start": 598.46,
+     "end": 603.4
     },
     {
      "text": "It drives the breathing muscles through the phrenic and intercostal nerves, setting rhythm and depth.",
-     "start": 603.58,
-     "end": 608.94,
+     "start": 603.85,
+     "end": 609.21,
      "pron": [
       [
        "phrenic",
@@ -985,8 +985,8 @@
     },
     {
      "text": "Normal quiet breathing, called eupnea, is **12 to 15 breaths a minute**.",
-     "start": 609.39,
-     "end": 613.91,
+     "start": 609.66,
+     "end": 614.18,
      "pron": [
       [
        "eupnea",
@@ -996,16 +996,16 @@
     },
     {
      "text": "Chemoreceptors monitor hydrogen ions, oxygen, and carbon dioxide.",
-     "start": 614.36,
-     "end": 619.49
+     "start": 614.63,
+     "end": 619.76
     },
     {
      "text": "Age, gender, activity, speech, emotions, and conscious control also change breathing.",
-     "start": 619.94,
-     "end": 625.84
+     "start": 620.21,
+     "end": 626.11
     }
    ],
-   "end": 626.94
+   "end": 627.21
   },
   {
    "lec": "Beyond the slides",
@@ -1017,37 +1017,37 @@
     "Breathing"
    ],
    "seg": "table",
-   "start": 626.94,
-   "tstart": 626.94,
-   "tend": 627.69,
+   "start": 627.21,
+   "tstart": 627.21,
+   "tend": 627.96,
    "lines": [
     {
      "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
-     "start": 628.39,
-     "end": 634.33
+     "start": 628.66,
+     "end": 634.6
     },
     {
      "text": "When the sternocleidomastoid, scalenes, and pec minor work on every breath instead of just forced breaths, they get tight. That's our client from the opening.",
-     "start": 634.78,
-     "end": 644.18
+     "start": 635.05,
+     "end": 644.45
     },
     {
      "text": "Clients with breathing conditions may be more comfortable partly reclined or side-lying than flat. MA1's positioning class covers this.",
-     "start": 644.63,
-     "end": 653.93
+     "start": 644.9,
+     "end": 654.2
     },
     {
      "text": "Face-down time can congest the sinuses. A short stint prone, or a well-adjusted face cradle, helps.",
-     "start": 654.38,
-     "end": 660.96
+     "start": 654.65,
+     "end": 661.23
     },
     {
      "text": "And slow, easy breathing on the table is a simple way to help a client relax.",
-     "start": 661.41,
-     "end": 666.3
+     "start": 661.68,
+     "end": 666.57
     }
    ],
-   "end": 667.4
+   "end": 667.67
   },
   {
    "lec": "After class",
@@ -1057,97 +1057,97 @@
     "5 questions"
    ],
    "seg": "check",
-   "start": 667.4,
-   "tstart": 667.4,
-   "tend": 668.09,
+   "start": 667.67,
+   "tstart": 667.67,
+   "tend": 668.36,
    "lines": [
     {
      "text": "Quick check. Answer out loud or in your head before the answer plays.",
-     "start": 668.79,
-     "end": 672.63
+     "start": 669.06,
+     "end": 672.9
     },
     {
      "text": "Name the four pairs of paranasal sinuses.",
-     "start": 673.08,
-     "end": 675.7
+     "start": 673.35,
+     "end": 675.97
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 676.15,
-     "end": 680.15
+     "start": 676.42,
+     "end": 680.42
     },
     {
      "text": "**Frontal, ethmoid, maxillary, sphenoid.** FEMS.",
-     "start": 680.15,
-     "end": 683.83
+     "start": 680.42,
+     "end": 684.1
     },
     {
      "text": "Which lung has three lobes?",
-     "start": 684.28,
-     "end": 685.73
+     "start": 684.55,
+     "end": 686.0
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 686.18,
-     "end": 690.18
+     "start": 686.45,
+     "end": 690.45
     },
     {
      "text": "**The right lung.**",
-     "start": 690.18,
-     "end": 691.03
+     "start": 690.45,
+     "end": 691.3
     },
     {
      "text": "What do type two pneumocytes secrete?",
-     "start": 691.48,
-     "end": 693.35
+     "start": 691.75,
+     "end": 693.63
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 693.8,
-     "end": 697.8
+     "start": 694.08,
+     "end": 698.08
     },
     {
      "text": "**Surfactant**, which keeps alveoli from collapsing.",
-     "start": 697.8,
-     "end": 700.59
+     "start": 698.08,
+     "end": 700.86
     },
     {
      "text": "Is normal expiration active or passive?",
-     "start": 701.04,
-     "end": 703.55
+     "start": 701.31,
+     "end": 703.83
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 704.0,
-     "end": 708.0
+     "start": 704.28,
+     "end": 708.28
     },
     {
      "text": "**Passive.** Inspiration is active.",
-     "start": 708.0,
-     "end": 710.12
+     "start": 708.28,
+     "end": 710.39
     },
     {
      "text": "How is most carbon dioxide carried in the blood?",
-     "start": 710.57,
-     "end": 713.27
+     "start": 710.84,
+     "end": 713.54
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 713.72,
-     "end": 717.72
+     "start": 713.99,
+     "end": 717.99
     },
     {
      "text": "**As bicarbonate in plasma**, about 70 percent.",
-     "start": 717.72,
-     "end": 720.87
+     "start": 717.99,
+     "end": 721.14
     }
    ],
-   "end": 721.97
+   "end": 722.24
   },
   {
    "lec": "After class",
@@ -1160,34 +1160,34 @@
     "Transport"
    ],
    "seg": "recap",
-   "start": 721.97,
-   "tstart": 721.97,
-   "tend": 722.57,
+   "start": 722.24,
+   "tstart": 722.24,
+   "tend": 722.84,
    "lines": [
     {
      "text": "Air is conducted from the nose to the terminal bronchioles, and exchanged in the respiratory bronchioles, alveolar ducts, and alveoli.",
-     "start": 723.27,
-     "end": 731.44
+     "start": 723.54,
+     "end": 731.71
     },
     {
      "text": "Inspiration is active, driven by the diaphragm and external intercostals. Expiration is passive.",
-     "start": 731.89,
-     "end": 738.63
+     "start": 732.16,
+     "end": 738.9
     },
     {
      "text": "Oxygen and carbon dioxide move down their partial pressure gradients, in the lungs and again in the tissues, with hemoglobin carrying most of the oxygen.",
-     "start": 739.08,
-     "end": 749.06
+     "start": 739.35,
+     "end": 749.33
     },
     {
      "text": "Next up is winter break. A&P picks up on Tuesday, January 5th, with the urinary system.",
-     "start": 749.51,
-     "end": 755.71
+     "start": 749.78,
+     "end": 755.98
     }
    ],
-   "end": 756.81
+   "end": 757.08
   }
  ],
- "duration": 756.81,
+ "duration": 757.08,
  "audio": "stories/p26.mp3"
 }
