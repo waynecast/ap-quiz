@@ -846,20 +846,20 @@
     {
      "text": "Lymph nodes are on MA1's endangerment list. Light pressure in the neck, armpit, and groin.",
      "start": 560.44,
-     "end": 566.61
+     "end": 566.58
     },
     {
      "text": "Lymphedema needs special training and a doctor's input. Don't improvise heavy work on a swollen limb. And the NYIM clinic doesn't treat clients with active cancer, especially lymph cancer.",
-     "start": 567.06,
-     "end": 579.86
+     "start": 567.03,
+     "end": 579.83
     },
     {
      "text": "Finally, the cardinal signs of inflammation are the heat, redness, and swelling in MA1's Big 3. Acute inflammation means work around it, not on it.",
-     "start": 580.31,
-     "end": 590.66
+     "start": 580.28,
+     "end": 590.6
     }
    ],
-   "end": 591.76
+   "end": 591.7
   },
   {
    "lec": "After class",
@@ -869,97 +869,97 @@
     "5 questions"
    ],
    "seg": "check",
-   "start": 591.76,
-   "tstart": 591.76,
-   "tend": 592.45,
+   "start": 591.7,
+   "tstart": 591.7,
+   "tend": 592.39,
    "lines": [
     {
      "text": "Quick check. Answer out loud or in your head before the answer plays.",
-     "start": 593.15,
-     "end": 596.99
+     "start": 593.09,
+     "end": 596.93
     },
     {
      "text": "What two things move lymph through the vessels?",
-     "start": 597.44,
-     "end": 599.64
+     "start": 597.38,
+     "end": 599.58
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 600.09,
-     "end": 604.09
+     "start": 600.03,
+     "end": 604.03
     },
     {
      "text": "**Skeletal muscle contraction and breathing.**",
-     "start": 604.09,
-     "end": 606.45
+     "start": 604.03,
+     "end": 606.4
     },
     {
      "text": "Which duct drains both legs and the abdomen?",
-     "start": 606.9,
-     "end": 609.32
+     "start": 606.85,
+     "end": 609.26
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 609.77,
-     "end": 613.77
+     "start": 609.71,
+     "end": 613.71
     },
     {
      "text": "**The thoracic duct.**",
-     "start": 613.77,
-     "end": 614.94
+     "start": 613.71,
+     "end": 614.88
     },
     {
      "text": "What does the spleen filter?",
-     "start": 615.39,
-     "end": 616.77
+     "start": 615.33,
+     "end": 616.71
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 617.22,
-     "end": 621.22
+     "start": 617.16,
+     "end": 621.16
     },
     {
      "text": "**Blood**, not lymph.",
-     "start": 621.22,
-     "end": 622.27
+     "start": 621.16,
+     "end": 622.22
     },
     {
      "text": "Name the cardinal signs of inflammation.",
-     "start": 622.72,
-     "end": 625.02
+     "start": 622.67,
+     "end": 624.96
     },
     {
      "text": "Pause and answer.",
      "pause": 5.0,
-     "start": 625.47,
-     "end": 630.47
+     "start": 625.41,
+     "end": 630.41
     },
     {
      "text": "**Redness, heat, swelling, pain**, and loss of function.",
-     "start": 630.47,
-     "end": 633.65
+     "start": 630.41,
+     "end": 633.59
     },
     {
      "text": "A vaccine gives which type of immunity?",
-     "start": 634.1,
-     "end": 636.21
+     "start": 634.04,
+     "end": 636.15
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 636.66,
-     "end": 640.66
+     "start": 636.6,
+     "end": 640.6
     },
     {
      "text": "**Artificial active immunity.**",
-     "start": 640.66,
-     "end": 642.31
+     "start": 640.6,
+     "end": 642.26
     }
    ],
-   "end": 643.41
+   "end": 643.36
   },
   {
    "lec": "After class",
@@ -971,34 +971,34 @@
     "Three lines"
    ],
    "seg": "recap",
-   "start": 643.41,
-   "tstart": 643.41,
-   "tend": 644.02,
+   "start": 643.36,
+   "tstart": 643.36,
+   "tend": 643.96,
    "lines": [
     {
      "text": "The lymphatic system drains extra tissue fluid back to the blood, through one-way vessels into two ducts.",
-     "start": 644.72,
-     "end": 651.13
+     "start": 644.66,
+     "end": 651.08
     },
     {
      "text": "Its organs make, mature, and house immune cells, and filter lymph and blood.",
-     "start": 651.58,
-     "end": 656.1
+     "start": 651.53,
+     "end": 656.04
     },
     {
      "text": "Immunity has three lines: barriers, nonspecific cells and inflammation, then specific T cells and B cells with memory.",
-     "start": 656.55,
-     "end": 664.7
+     "start": 656.49,
+     "end": 664.64
     },
     {
      "text": "Next lecture, on Tuesday: the digestive system. And Quiz 6 that same day, on Lectures 20 to 22.",
-     "start": 665.15,
-     "end": 672.39
+     "start": 665.09,
+     "end": 672.34
     }
    ],
-   "end": 673.49
+   "end": 673.44
   }
  ],
- "duration": 673.49,
+ "duration": 673.44,
  "audio": "stories/p22.mp3"
 }
