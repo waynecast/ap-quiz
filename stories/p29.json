@@ -1,0 +1,997 @@
+{
+ "id": "p29",
+ "group": "prebrief",
+ "num": 29,
+ "title": "L29 · Male Reproductive System",
+ "subtitle": "Testes, spermatogenesis, the duct pathway, accessory glands, semen",
+ "lectures": "Lecture 29 · Fri 1/8",
+ "lecture_date": "2027-01-08",
+ "release": "2027-01-07T06:00:00-05:00",
+ "deck": "AP - 29 Male Reproductive System.pptx",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "lec": "Before class",
+   "title": "A client on your table",
+   "img": null,
+   "terms": [
+    "Groin",
+    "Inguinal canal",
+    "Hernia"
+   ],
+   "seg": "case",
+   "start": 0.4,
+   "tstart": 0.4,
+   "tend": 1.62,
+   "lines": [
+    {
+     "text": "Welcome to the pre-brief for Lecture 29: the male reproductive system.",
+     "start": 2.32,
+     "end": 6.83
+    },
+    {
+     "text": "Picture a client who mentions an old **inguinal hernia** while you're working his upper thigh, near the **groin**.",
+     "start": 7.28,
+     "end": 13.3,
+     "pron": [
+      [
+       "inguinal",
+       "ING-gwih-nul"
+      ]
+     ]
+    },
+    {
+     "text": "Tomorrow you'll learn what the **inguinal canal** is, what passes through it, and why it's a weak spot.",
+     "start": 13.75,
+     "end": 19.23
+    },
+    {
+     "text": "This lecture is mostly anatomy and a pathway to memorize. This episode gives you that pathway ahead of time.",
+     "start": 19.68,
+     "end": 26.47
+    }
+   ],
+   "end": 27.57
+  },
+  {
+   "lec": "Today's map",
+   "title": "Today's map",
+   "img": null,
+   "terms": [
+    "Testes",
+    "Spermatogenesis",
+    "Secondary organs",
+    "Sperm pathway"
+   ],
+   "seg": "map",
+   "slide": "2",
+   "start": 27.57,
+   "tstart": 27.57,
+   "tend": 28.42,
+   "lines": [
+    {
+     "text": "Here's the order your professor will follow.",
+     "start": 29.12,
+     "end": 31.13
+    },
+    {
+     "text": "The **testes**, the primary reproductive organs, and their structure.",
+     "start": 31.58,
+     "end": 35.24
+    },
+    {
+     "text": "**Spermatogenesis** and spermiogenesis, how sperm are made and matured.",
+     "start": 35.69,
+     "end": 40.05,
+     "pron": [
+      [
+       "spermiogenesis",
+       "sper-mee-oh-JEN-uh-sis"
+      ]
+     ]
+    },
+    {
+     "text": "The **secondary organs**: scrotum, ducts, glands, and penis.",
+     "start": 40.5,
+     "end": 44.23
+    },
+    {
+     "text": "And the **pathway** sperm travel from start to finish.",
+     "start": 44.68,
+     "end": 47.27
+    }
+   ],
+   "end": 48.37
+  },
+  {
+   "lec": "Callbacks",
+   "title": "You already know this",
+   "img": null,
+   "terms": [
+    "L15 · FSH, LH, testosterone",
+    "L6 · Serous membranes",
+    "L14 · ANS",
+    "L27 · Male urethra"
+   ],
+   "seg": "callback",
+   "start": 48.37,
+   "tstart": 48.37,
+   "tend": 49.48,
+   "lines": [
+    {
+     "text": "Four ideas come back today.",
+     "start": 50.18,
+     "end": 51.8
+    },
+    {
+     "text": "**Lecture 15**: **FSH** and **LH**, the gonadotropins from the anterior pituitary, and **testosterone** from the testes.",
+     "start": 52.25,
+     "end": 60.83
+    },
+    {
+     "text": "**Lecture 6**: **serous membranes**, with parietal and visceral layers. The testis has its own.",
+     "start": 61.28,
+     "end": 67.06
+    },
+    {
+     "text": "**Lecture 14**: the autonomic nervous system. Parasympathetic and sympathetic each play a role in the sexual response.",
+     "start": 67.51,
+     "end": 75.01
+    },
+    {
+     "text": "**Lecture 27**: the male urethra, about 7 and a half inches long, in three segments.",
+     "start": 75.46,
+     "end": 81.34,
+     "pron": [
+      [
+       "urethra",
+       "yoo-REE-thruh"
+      ]
+     ]
+    }
+   ],
+   "end": 82.44
+  },
+  {
+   "lec": "L29 · Slide 3–4",
+   "title": "Function and parts",
+   "img": null,
+   "terms": [
+    "Primary: testes",
+    "Secondary organs"
+   ],
+   "seg": "core",
+   "slide": "3–4",
+   "start": 82.44,
+   "tstart": 82.44,
+   "tend": 83.69,
+   "lines": [
+    {
+     "text": "The system's job: produce functional sperm and deliver them to the female reproductive tract.",
+     "start": 84.39,
+     "end": 90.11
+    },
+    {
+     "text": "The **primary** organs make sex cells, called gametes, and secrete sex hormones. In males, that's the **testes**.",
+     "start": 90.56,
+     "end": 97.25
+    },
+    {
+     "text": "**Secondary** organs take part in reproduction but don't make gametes: the scrotum, epididymis, ductus deferens, ejaculatory duct, seminal vesicles, prostate, bulbourethral glands, and penis.",
+     "start": 97.7,
+     "end": 110.93,
+     "pron": [
+      [
+       "epididymis",
+       "ep-ih-DID-ih-mis"
+      ],
+      [
+       "ductus deferens",
+       "DUK-tus DEF-er-enz"
+      ],
+      [
+       "bulbourethral",
+       "bul-boh-yoo-REE-thrul"
+      ]
+     ]
+    }
+   ],
+   "end": 112.03
+  },
+  {
+   "lec": "L29 · Slide 6–10",
+   "title": "Coverings of the testis",
+   "img": "L29_10.jpg",
+   "terms": [
+    "Tunica vaginalis",
+    "Tunica albuginea",
+    "Septa & lobules"
+   ],
+   "seg": "core",
+   "slide": "6–10",
+   "start": 112.03,
+   "tstart": 112.03,
+   "tend": 113.41,
+   "lines": [
+    {
+     "text": "The testes are paired oval organs in the scrotum. They make sperm and androgens, mainly testosterone.",
+     "start": 114.11,
+     "end": 120.63
+    },
+    {
+     "text": "The **tunica vaginalis** is a serous membrane around each testis: a parietal layer against the scrotum, a visceral layer on the testis, and fluid between.",
+     "start": 121.08,
+     "end": 131.1,
+     "pron": [
+      [
+       "tunica vaginalis",
+       "TOO-nih-kuh vaj-ih-NAL-is"
+      ]
+     ]
+    },
+    {
+     "text": "Just deeper is the **tunica albuginea**, a thick whitish fibrous capsule.",
+     "start": 131.55,
+     "end": 136.11,
+     "pron": [
+      [
+       "tunica albuginea",
+       "TOO-nih-kuh al-byoo-JIN-ee-uh"
+      ]
+     ]
+    },
+    {
+     "text": "It sends connective tissue walls, or septa, inward, dividing the testis into lobules.",
+     "start": 136.56,
+     "end": 142.33
+    }
+   ],
+   "end": 143.43
+  },
+  {
+   "lec": "L29 · Slide 11–12",
+   "title": "Seminiferous tubules and Leydig cells",
+   "img": null,
+   "terms": [
+    "Seminiferous tubules",
+    "Sertoli cells",
+    "Spermatogonia",
+    "Leydig cells"
+   ],
+   "seg": "core",
+   "slide": "11–12",
+   "start": 143.43,
+   "tstart": 143.43,
+   "tend": 145.78,
+   "lines": [
+    {
+     "text": "Each lobule holds **seminiferous tubules**, the sperm-forming factories.",
+     "start": 146.48,
+     "end": 150.73,
+     "pron": [
+      [
+       "seminiferous",
+       "sem-ih-NIF-er-us"
+      ]
+     ]
+    },
+    {
+     "text": "Two cell types inside. **Sertoli cells** protect and nourish developing sperm, and release inhibin, which opposes FSH.",
+     "start": 151.18,
+     "end": 159.71,
+     "pron": [
+      [
+       "Sertoli",
+       "ser-TOH-lee"
+      ]
+     ]
+    },
+    {
+     "text": "**Spermatogonia** are the germ cells that become sperm.",
+     "start": 160.16,
+     "end": 163.33,
+     "pron": [
+      [
+       "spermatogonia",
+       "sper-mat-oh-GOH-nee-uh"
+      ]
+     ]
+    },
+    {
+     "text": "In the spaces between tubules are interstitial cells, also called **Leydig cells**. They make most of the testosterone, starting at puberty.",
+     "start": 163.78,
+     "end": 172.47,
+     "pron": [
+      [
+       "Leydig",
+       "LY-dig"
+      ]
+     ]
+    }
+   ],
+   "end": 173.57
+  },
+  {
+   "lec": "L29 · Slide 13–14",
+   "title": "Rete testis and efferent ductules",
+   "img": "L29_14.jpg",
+   "terms": [
+    "Rete testis",
+    "Efferent ductules"
+   ],
+   "seg": "core",
+   "slide": "13–14",
+   "start": 173.57,
+   "tstart": 173.57,
+   "tend": 175.74,
+   "lines": [
+    {
+     "text": "Each testis has its own ducts.",
+     "start": 176.44,
+     "end": 178.19
+    },
+    {
+     "text": "The **rete testis** is a mesh of channels that receives sperm from the seminiferous tubules.",
+     "start": 178.64,
+     "end": 183.91,
+     "pron": [
+      [
+       "rete testis",
+       "REE-tee TES-tis"
+      ]
+     ]
+    },
+    {
+     "text": "The **efferent ductules** carry sperm from the rete testis into the epididymis.",
+     "start": 184.36,
+     "end": 188.78
+    }
+   ],
+   "end": 189.88
+  },
+  {
+   "lec": "L29 · Slide 16–18",
+   "title": "Spermatogenesis: meiosis",
+   "img": "L29_17.jpg",
+   "terms": [
+    "Meiosis",
+    "46 → 23",
+    "Spermatogonium",
+    "Spermatid"
+   ],
+   "seg": "core",
+   "slide": "16–18",
+   "start": 189.88,
+   "tstart": 189.88,
+   "tend": 192.05,
+   "lines": [
+    {
+     "text": "**Spermatogenesis** is sperm development inside the seminiferous tubules. It starts at puberty, driven by high FSH and LH.",
+     "start": 192.75,
+     "end": 201.66
+    },
+    {
+     "text": "It's a form of **meiosis**, a reduction division: chromosomes drop from 46 to 23.",
+     "start": 202.11,
+     "end": 208.12
+    },
+    {
+     "text": "A **spermatogonium** is the mother cell. It's diploid: 23 pairs, 46 chromosomes.",
+     "start": 208.57,
+     "end": 214.54,
+     "pron": [
+      [
+       "diploid",
+       "DIP-loyd"
+      ]
+     ]
+    },
+    {
+     "text": "It divides into a primary spermatocyte, which goes through meiosis to make secondary spermatocytes, then **spermatids**, which are immature sperm.",
+     "start": 214.99,
+     "end": 224.17,
+     "pron": [
+      [
+       "spermatocyte",
+       "sper-MAT-oh-site"
+      ],
+      [
+       "spermatid",
+       "SPER-muh-tid"
+      ]
+     ]
+    }
+   ],
+   "end": 225.27
+  },
+  {
+   "lec": "L29 · Slide 19–21",
+   "title": "Spermiogenesis: head, midpiece, tail",
+   "img": "L29_21.jpg",
+   "terms": [
+    "Head · acrosome",
+    "Midpiece · mitochondria",
+    "Tail · flagellum"
+   ],
+   "seg": "core",
+   "slide": "19–21",
+   "start": 225.27,
+   "tstart": 225.27,
+   "tend": 227.74,
+   "lines": [
+    {
+     "text": "**Spermiogenesis** is when spermatids mature into **spermatozoa**, or sperm.",
+     "start": 228.44,
+     "end": 233.19,
+     "pron": [
+      [
+       "spermatozoa",
+       "sper-mat-oh-ZOH-uh"
+      ]
+     ]
+    },
+    {
+     "text": "The **head** holds the nucleus with 23 chromosomes, under an **acrosome** cap of digestive enzymes that help it penetrate the egg.",
+     "start": 233.64,
+     "end": 241.97,
+     "pron": [
+      [
+       "acrosome",
+       "AK-roh-sohm"
+      ]
+     ]
+    },
+    {
+     "text": "The **midpiece** is packed with mitochondria, which power the tail.",
+     "start": 242.42,
+     "end": 245.75
+    },
+    {
+     "text": "The **tail**, or flagellum, moves it.",
+     "start": 246.2,
+     "end": 248.15
+    }
+   ],
+   "end": 249.25
+  },
+  {
+   "lec": "L29 · Slide 23–25",
+   "title": "Scrotum and spermatic cord",
+   "img": "L29_25.jpg",
+   "terms": [
+    "2–5 °C cooler",
+    "Inguinal canal",
+    "Cremaster muscle"
+   ],
+   "seg": "core",
+   "slide": "23–25",
+   "start": 249.25,
+   "tstart": 249.25,
+   "tend": 250.86,
+   "lines": [
+    {
+     "text": "The **scrotum** keeps the testes about 2 to 5 degrees Celsius cooler than the body, which sperm need.",
+     "start": 251.56,
+     "end": 257.49
+    },
+    {
+     "text": "The testes start high in the abdomen, near T10, and descend through the **inguinal canal** into the scrotum.",
+     "start": 257.94,
+     "end": 264.21
+    },
+    {
+     "text": "The **spermatic cord** passes through the abdominal wall, carrying blood vessels, lymphatic vessels, nerves, and the ductus deferens.",
+     "start": 264.66,
+     "end": 272.72
+    },
+    {
+     "text": "Its **cremaster muscle** adjusts temperature. Cold, it contracts and pulls the testes up. Warm, it relaxes and they hang lower.",
+     "start": 273.17,
+     "end": 281.32,
+     "pron": [
+      [
+       "cremaster",
+       "krih-MAS-ter"
+      ]
+     ]
+    }
+   ],
+   "end": 282.42
+  },
+  {
+   "lec": "L29 · Slide 26–28",
+   "title": "Epididymis",
+   "img": "L29_27.jpg",
+   "terms": [
+    "Storage",
+    "Matures motility",
+    "Head · body · tail"
+   ],
+   "seg": "core",
+   "slide": "26–28",
+   "start": 282.42,
+   "tstart": 282.42,
+   "tend": 283.23,
+   "lines": [
+    {
+     "text": "The **epididymis** is comma-shaped and hugs the back of each testis, with a head, body, and tail.",
+     "start": 283.93,
+     "end": 289.4
+    },
+    {
+     "text": "It stores sperm until they're fully able to swim, and reabsorbs old sperm that weren't ejaculated.",
+     "start": 289.85,
+     "end": 295.65
+    }
+   ],
+   "end": 296.75
+  },
+  {
+   "lec": "L29 · Slide 29–31",
+   "title": "Ductus deferens and vasectomy",
+   "img": "L29_30.jpg",
+   "terms": [
+    "Vas deferens",
+    "Peristalsis",
+    "Vasectomy"
+   ],
+   "seg": "core",
+   "slide": "29–31",
+   "start": 296.75,
+   "tstart": 296.75,
+   "tend": 298.57,
+   "lines": [
+    {
+     "text": "The **ductus deferens**, or **vas deferens**, is a thick-walled tube that moves sperm by peristalsis during ejaculation.",
+     "start": 299.27,
+     "end": 307.09,
+     "pron": [
+      [
+       "vas deferens",
+       "vas DEF-er-enz"
+      ],
+      [
+       "peristalsis",
+       "pair-ih-STAL-sis"
+      ]
+     ]
+    },
+    {
+     "text": "Its route: up the spermatic cord, through the inguinal canal into the pelvis, around the back of the bladder, ending near the prostate.",
+     "start": 307.54,
+     "end": 315.29
+    },
+    {
+     "text": "Its widened end is the ampulla.",
+     "start": 315.74,
+     "end": 317.72
+    },
+    {
+     "text": "A **vasectomy** cuts it. Semen still contains fluid from the glands, but no sperm.",
+     "start": 318.17,
+     "end": 323.29
+    }
+   ],
+   "end": 324.39
+  },
+  {
+   "lec": "L29 · Slide 32–35",
+   "title": "Ejaculatory duct and seminal vesicles",
+   "img": "L29_33.jpg",
+   "terms": [
+    "Ejaculatory duct",
+    "Seminal vesicles · 60%",
+    "Fructose",
+    "Prostaglandins"
+   ],
+   "seg": "core",
+   "slide": "32–35",
+   "start": 324.39,
+   "tstart": 324.39,
+   "tend": 326.99,
+   "lines": [
+    {
+     "text": "The **ejaculatory duct** forms where the ampulla meets the seminal vesicle. It carries sperm and fluid into the prostatic urethra.",
+     "start": 327.69,
+     "end": 335.62
+    },
+    {
+     "text": "The **seminal vesicles** make about **60 percent** of seminal fluid: thick, whitish yellow, and alkaline.",
+     "start": 336.07,
+     "end": 342.33
+    },
+    {
+     "text": "It contains **fructose** to fuel sperm, and **prostaglandins**, which help sperm enter the uterus.",
+     "start": 342.78,
+     "end": 348.38
+    }
+   ],
+   "end": 349.48
+  },
+  {
+   "lec": "L29 · Slide 36–37",
+   "title": "The prostate",
+   "img": "L29_37.jpg",
+   "terms": [
+    "Below the bladder",
+    "30%",
+    "Citric acid",
+    "PSA"
+   ],
+   "seg": "core",
+   "slide": "36–37",
+   "start": 349.48,
+   "tstart": 349.48,
+   "tend": 350.36,
+   "lines": [
+    {
+     "text": "The **prostate** is a walnut-shaped gland just below the bladder. Only males have one.",
+     "start": 351.06,
+     "end": 356.08
+    },
+    {
+     "text": "It adds about **30 percent** of seminal fluid, slightly milky and weakly acidic.",
+     "start": 356.53,
+     "end": 361.5
+    },
+    {
+     "text": "That fluid contains citric acid as a nutrient, seminalplasmin, an antibiotic against urinary infections, and **PSA**, an enzyme that liquefies semen after ejaculation.",
+     "start": 361.95,
+     "end": 374.76
+    }
+   ],
+   "end": 375.86
+  },
+  {
+   "lec": "L29 · Slide 38–43",
+   "title": "Urethra and bulbourethral glands",
+   "img": "L29_40.jpg",
+   "terms": [
+    "Prostatic",
+    "Membranous",
+    "Spongy",
+    "Cowper's glands"
+   ],
+   "seg": "core",
+   "slide": "38–43",
+   "start": 375.86,
+   "tstart": 375.86,
+   "tend": 378.16,
+   "lines": [
+    {
+     "text": "The urethra carries semen outside, in three parts: **prostatic**, through the prostate; **membranous**, through the urogenital diaphragm; and **spongy**, through the penis.",
+     "start": 378.86,
+     "end": 389.12
+    },
+    {
+     "text": "The **bulbourethral glands**, also called Cowper's glands, are pea-sized glands beside the membranous urethra.",
+     "start": 389.57,
+     "end": 396.53
+    },
+    {
+     "text": "They secrete clear mucus that lubricates the urethra before ejaculation.",
+     "start": 396.98,
+     "end": 401.81
+    }
+   ],
+   "end": 402.91
+  },
+  {
+   "lec": "L29 · Slide 44–48",
+   "title": "Penis and sexual response",
+   "img": "L29_47.jpg",
+   "terms": [
+    "Corpus cavernosum",
+    "Corpus spongiosum",
+    "Parasympathetic",
+    "Sympathetic"
+   ],
+   "seg": "core",
+   "slide": "44–48",
+   "start": 402.91,
+   "tstart": 402.91,
+   "tend": 404.52,
+   "lines": [
+    {
+     "text": "The penis has a root that anchors it to the pelvis, a body or shaft, and a glans, covered by the prepuce, or foreskin, if uncircumcised.",
+     "start": 405.22,
+     "end": 414.09
+    },
+    {
+     "text": "Three columns of erectile tissue: two **corpora cavernosa**, and one midline **corpus spongiosum**, which holds the spongy urethra.",
+     "start": 414.54,
+     "end": 423.27,
+     "pron": [
+      [
+       "corpus spongiosum",
+       "KOR-pus spun-jee-OH-sum"
+      ]
+     ]
+    },
+    {
+     "text": "Erection happens when blood fills the erectile tissue. It's caused by **parasympathetic** nerves.",
+     "start": 423.72,
+     "end": 429.8
+    },
+    {
+     "text": "Ejaculation is driven by rhythmic smooth muscle contractions, caused by **sympathetic** nerves.",
+     "start": 430.25,
+     "end": 436.28
+    },
+    {
+     "text": "Memory trick: point and shoot. Parasympathetic, then sympathetic.",
+     "start": 436.73,
+     "end": 440.84
+    }
+   ],
+   "end": 441.94
+  },
+  {
+   "lec": "L29 · Slide 49–50",
+   "title": "Semen and pathologies",
+   "img": null,
+   "terms": [
+    "3–5 mL",
+    "95% fluid",
+    "Inguinal hernia",
+    "Cryptorchidism"
+   ],
+   "seg": "core",
+   "slide": "49–50",
+   "start": 441.94,
+   "tstart": 441.94,
+   "tend": 443.37,
+   "lines": [
+    {
+     "text": "Semen is about **3 to 5 milliliters**, with 200 to 500 million sperm per milliliter.",
+     "start": 444.07,
+     "end": 450.06
+    },
+    {
+     "text": "It's 95 percent seminal fluid, from the seminal vesicles, prostate, and bulbourethral glands, and 5 percent sperm.",
+     "start": 450.51,
+     "end": 458.62
+    },
+    {
+     "text": "Two pathologies. An **inguinal hernia** is part of the small intestine pushing through the remnants of the inguinal canal.",
+     "start": 459.07,
+     "end": 466.39
+    },
+    {
+     "text": "**Cryptorchidism** means hidden testes: they fail to descend. It's linked to a higher risk of testicular cancer.",
+     "start": 466.84,
+     "end": 473.77,
+     "pron": [
+      [
+       "cryptorchidism",
+       "krip-TOR-kih-diz-um"
+      ]
+     ]
+    }
+   ],
+   "end": 474.87
+  },
+  {
+   "lec": "L29 · Slide 2",
+   "title": "The sperm pathway",
+   "img": null,
+   "terms": [
+    "Seminiferous tubules",
+    "Epididymis",
+    "Ductus deferens",
+    "Ejaculatory duct",
+    "Urethra"
+   ],
+   "seg": "core",
+   "slide": "2",
+   "start": 474.87,
+   "tstart": 474.87,
+   "tend": 475.95,
+   "lines": [
+    {
+     "text": "One objective asks you to list the full pathway. Here it is in order.",
+     "start": 476.65,
+     "end": 480.52
+    },
+    {
+     "text": "Seminiferous tubules, rete testis, efferent ductules, epididymis.",
+     "start": 480.97,
+     "end": 485.27
+    },
+    {
+     "text": "Ductus deferens, ejaculatory duct.",
+     "start": 485.72,
+     "end": 488.35
+    },
+    {
+     "text": "Then the urethra: prostatic, membranous, spongy, and out.",
+     "start": 488.8,
+     "end": 492.19
+    },
+    {
+     "text": "Glands add fluid along the way: seminal vesicles at the ejaculatory duct, the prostate around the prostatic urethra, and the bulbourethral glands at the membranous urethra.",
+     "start": 492.64,
+     "end": 504.15
+    }
+   ],
+   "end": 505.25
+  },
+  {
+   "lec": "Beyond the slides",
+   "title": "On the table",
+   "img": null,
+   "terms": [
+    "Inguinal area",
+    "Draping",
+    "Boundaries"
+   ],
+   "seg": "table",
+   "start": 505.25,
+   "tstart": 505.25,
+   "tend": 506.0,
+   "lines": [
+    {
+     "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
+     "start": 506.7,
+     "end": 512.64
+    },
+    {
+     "text": "The inguinal area holds the femoral vessels, inguinal lymph nodes, and the inguinal canal, all MA1 endangerment territory. Use broad, gentle pressure on the upper inner thigh, and avoid working over a hernia.",
+     "start": 513.09,
+     "end": 527.25
+    },
+    {
+     "text": "Secure draping and clear communication matter most around the hips and groin. MA1's draping policy and boundaries classes cover this.",
+     "start": 527.7,
+     "end": 536.86
+    }
+   ],
+   "end": 537.96
+  },
+  {
+   "lec": "After class",
+   "title": "Quick check",
+   "img": null,
+   "terms": [
+    "5 questions"
+   ],
+   "seg": "check",
+   "start": 537.96,
+   "tstart": 537.96,
+   "tend": 538.66,
+   "lines": [
+    {
+     "text": "Quick check. Answer out loud or in your head before the answer plays.",
+     "start": 539.36,
+     "end": 543.2
+    },
+    {
+     "text": "Which cells make most of the testosterone?",
+     "start": 543.65,
+     "end": 545.88
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 546.33,
+     "end": 550.33
+    },
+    {
+     "text": "**Leydig cells**, the interstitial cells.",
+     "start": 550.33,
+     "end": 552.58
+    },
+    {
+     "text": "Spermatogenesis is a form of which kind of cell division?",
+     "start": 553.03,
+     "end": 556.32
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 556.77,
+     "end": 560.77
+    },
+    {
+     "text": "**Meiosis**, which halves the chromosomes from 46 to 23.",
+     "start": 560.77,
+     "end": 564.8
+    },
+    {
+     "text": "Which part of the sperm holds the mitochondria?",
+     "start": 565.25,
+     "end": 567.62
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 568.07,
+     "end": 572.07
+    },
+    {
+     "text": "**The midpiece.**",
+     "start": 572.07,
+     "end": 572.84
+    },
+    {
+     "text": "Which gland makes about 60 percent of seminal fluid?",
+     "start": 573.29,
+     "end": 576.16
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 576.61,
+     "end": 580.61
+    },
+    {
+     "text": "**The seminal vesicles.**",
+     "start": 580.61,
+     "end": 581.95
+    },
+    {
+     "text": "What does the cremaster muscle do in the cold?",
+     "start": 582.4,
+     "end": 584.62
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 585.07,
+     "end": 589.07
+    },
+    {
+     "text": "**Contracts**, pulling the testes toward the body to keep them warm.",
+     "start": 589.07,
+     "end": 592.63
+    }
+   ],
+   "end": 593.73
+  },
+  {
+   "lec": "After class",
+   "title": "Recap",
+   "img": null,
+   "terms": [
+    "Make",
+    "Mature",
+    "Move",
+    "Mix"
+   ],
+   "seg": "recap",
+   "start": 593.73,
+   "tstart": 593.73,
+   "tend": 594.33,
+   "lines": [
+    {
+     "text": "The testes make sperm in the seminiferous tubules, and Leydig cells make testosterone.",
+     "start": 595.03,
+     "end": 600.36
+    },
+    {
+     "text": "Spermatogenesis is meiosis. Spermiogenesis builds the head, midpiece, and tail.",
+     "start": 600.81,
+     "end": 606.56
+    },
+    {
+     "text": "Sperm move from the epididymis through the ductus deferens and ejaculatory duct into the urethra.",
+     "start": 607.01,
+     "end": 613.17
+    },
+    {
+     "text": "The seminal vesicles, prostate, and bulbourethral glands add the fluid.",
+     "start": 613.62,
+     "end": 617.98
+    },
+    {
+     "text": "Next lecture, on Tuesday: the female reproductive system, and Quiz 8 that same day.",
+     "start": 618.43,
+     "end": 623.83
+    }
+   ],
+   "end": 624.93
+  }
+ ],
+ "duration": 624.93,
+ "audio": "stories/p29.mp3"
+}

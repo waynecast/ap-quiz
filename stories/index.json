@@ -132,6 +132,17 @@
   "lecture_date": "2027-01-07"
  },
  {
+  "id": "p29",
+  "group": "prebrief",
+  "num": 29,
+  "title": "L29 · Male Reproductive System",
+  "subtitle": "Testes, spermatogenesis, the duct pathway, accessory glands, semen",
+  "lectures": "Lecture 29 · Fri 1/8",
+  "duration": 624.93,
+  "release": "2027-01-07T06:00:00-05:00",
+  "lecture_date": "2027-01-08"
+ },
+ {
   "id": "calcium",
   "group": "thread",
   "num": 1,
