@@ -11,6 +11,28 @@
   "lecture_date": "2026-12-01"
  },
  {
+  "id": "p18",
+  "group": "prebrief",
+  "num": 18,
+  "title": "L18 · The Heart",
+  "subtitle": "Pericardium, heart wall, chambers, valves, blood flow, coronary circulation",
+  "lectures": "Lecture 18 · Thu 12/3",
+  "duration": 657.54,
+  "release": "2026-12-02T06:00:00-05:00",
+  "lecture_date": "2026-12-03"
+ },
+ {
+  "id": "p19",
+  "group": "prebrief",
+  "num": 19,
+  "title": "L19 · Conduction & Cardiac Cycle",
+  "subtitle": "SA node to Purkinje fibers, arrhythmias, the five phases of a heartbeat",
+  "lectures": "Lecture 19 · Fri 12/4",
+  "duration": 604.15,
+  "release": "2026-12-03T06:00:00-05:00",
+  "lecture_date": "2026-12-04"
+ },
+ {
   "id": "calcium",
   "group": "thread",
   "num": 1,

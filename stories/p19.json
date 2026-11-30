@@ -1,0 +1,971 @@
+{
+ "id": "p19",
+ "group": "prebrief",
+ "num": 19,
+ "title": "L19 · Conduction & Cardiac Cycle",
+ "subtitle": "SA node to Purkinje fibers, arrhythmias, the five phases of a heartbeat",
+ "lectures": "Lecture 19 · Fri 12/4",
+ "lecture_date": "2026-12-04",
+ "release": "2026-12-03T06:00:00-05:00",
+ "deck": "AP - 19 The Cardiovascular System II.pptx",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "lec": "Before class",
+   "title": "A client on your table",
+   "img": null,
+   "terms": [
+    "Irregular pulse",
+    "A-fib",
+    "Blood thinner"
+   ],
+   "seg": "case",
+   "start": 0.4,
+   "tstart": 0.4,
+   "tend": 1.62,
+   "lines": [
+    {
+     "text": "Welcome to the pre-brief for Lecture 19: the heart's electrical system and the cardiac cycle.",
+     "start": 2.32,
+     "end": 8.0
+    },
+    {
+     "text": "Picture a client who mentions she has **A-fib** and takes a **blood thinner**. When you check her pulse, it feels **irregular**.",
+     "start": 8.45,
+     "end": 15.17
+    },
+    {
+     "text": "Tomorrow you'll learn what's quivering in A-fib, and why it's less dangerous than the ventricular version.",
+     "start": 15.62,
+     "end": 21.35
+    },
+    {
+     "text": "And the blood thinner connects straight back to Tuesday's clotting lecture.",
+     "start": 21.8,
+     "end": 25.18
+    }
+   ],
+   "end": 26.28
+  },
+  {
+   "lec": "Today's map",
+   "title": "Today's map",
+   "img": null,
+   "terms": [
+    "Conduction system",
+    "SA node",
+    "AV node",
+    "Purkinje fibers",
+    "Arrhythmias",
+    "Cardiac cycle"
+   ],
+   "seg": "map",
+   "slide": "2",
+   "start": 26.28,
+   "tstart": 26.28,
+   "tend": 27.13,
+   "lines": [
+    {
+     "text": "This is a shorter deck, with two big parts.",
+     "start": 27.83,
+     "end": 30.24
+    },
+    {
+     "text": "First, the **conduction system**: the **SA node**, the **AV node**, the bundle of His, and the **Purkinje fibers**.",
+     "start": 30.69,
+     "end": 37.09,
+     "pron": [
+      [
+       "Purkinje",
+       "pur-KIN-jee"
+      ]
+     ]
+    },
+    {
+     "text": "Then the conduction problems, called **arrhythmias**.",
+     "start": 37.54,
+     "end": 40.07,
+     "pron": [
+      [
+       "arrhythmia",
+       "uh-RITH-mee-uh"
+      ]
+     ]
+    },
+    {
+     "text": "Second, the **cardiac cycle**: what each chamber and valve is doing during one heartbeat.",
+     "start": 40.52,
+     "end": 45.56
+    }
+   ],
+   "end": 46.66
+  },
+  {
+   "lec": "Callbacks",
+   "title": "You already know this",
+   "img": null,
+   "terms": [
+    "L5 · Gap junctions",
+    "L14 · Action potential",
+    "L18 · Chambers & valves"
+   ],
+   "seg": "callback",
+   "start": 46.66,
+   "tstart": 46.66,
+   "tend": 47.76,
+   "lines": [
+    {
+     "text": "Three ideas come back today.",
+     "start": 48.46,
+     "end": 50.08
+    },
+    {
+     "text": "**Lecture 5**: cell junctions. **Gap junctions** are tunnels between cells that let signals pass straight through.",
+     "start": 50.53,
+     "end": 57.28
+    },
+    {
+     "text": "**Lecture 14**: the **action potential**, an electrical signal racing across a membrane. Today it races across the heart.",
+     "start": 57.73,
+     "end": 65.68
+    },
+    {
+     "text": "**Lecture 18**: the four **chambers**, the AV and semilunar **valves**, and lub-dub. Today you'll put them in motion.",
+     "start": 66.13,
+     "end": 72.84,
+     "pron": [
+      [
+       "semilunar",
+       "sem-ee-LOO-ner"
+      ]
+     ]
+    }
+   ],
+   "end": 73.94
+  },
+  {
+   "lec": "L19 · Slide 3",
+   "title": "Review: cardiac muscle",
+   "img": null,
+   "terms": [
+    "Branched",
+    "Striated",
+    "Involuntary",
+    "Intercalated discs"
+   ],
+   "seg": "core",
+   "slide": "3",
+   "start": 73.94,
+   "tstart": 73.94,
+   "tend": 75.49,
+   "lines": [
+    {
+     "text": "The deck opens with a review from Lecture 13.",
+     "start": 76.19,
+     "end": 79.03
+    },
+    {
+     "text": "Cardiac muscle is **branched**, **striated**, and **involuntary**.",
+     "start": 79.48,
+     "end": 82.95
+    },
+    {
+     "text": "It's amitotic, and its cells usually have one nucleus, sometimes two.",
+     "start": 83.4,
+     "end": 87.83
+    },
+    {
+     "text": "The cells connect through **intercalated discs**, which contain gap junctions and desmosomes.",
+     "start": 88.28,
+     "end": 93.68,
+     "pron": [
+      [
+       "intercalated",
+       "in-TER-kuh-lay-tid"
+      ]
+     ]
+    },
+    {
+     "text": "Those gap junctions are why one signal can spread through the whole heart.",
+     "start": 94.13,
+     "end": 98.16
+    }
+   ],
+   "end": 99.26
+  },
+  {
+   "lec": "L19 · Slide 5",
+   "title": "A built-in conduction system",
+   "img": null,
+   "terms": [
+    "Intrinsic",
+    "SA node",
+    "AV node",
+    "Bundle of His",
+    "Purkinje fibers"
+   ],
+   "seg": "core",
+   "slide": "5",
+   "start": 99.26,
+   "tstart": 99.26,
+   "tend": 100.88,
+   "lines": [
+    {
+     "text": "**Intrinsic** means built in.",
+     "start": 101.58,
+     "end": 103.16
+    },
+    {
+     "text": "The heart has specialized cardiac muscle cells that start and conduct electrical signals.",
+     "start": 103.61,
+     "end": 109.12
+    },
+    {
+     "text": "That's why the heart can contract without any input from nerves.",
+     "start": 109.57,
+     "end": 113.1
+    },
+    {
+     "text": "Four main parts, in order: the **SA node**, the **AV node**, the **bundle of His**, and the **Purkinje fibers**.",
+     "start": 113.55,
+     "end": 119.79
+    }
+   ],
+   "end": 120.89
+  },
+  {
+   "lec": "L19 · Slide 6–7",
+   "title": "The SA node: the pacemaker",
+   "img": "L19_07.jpg",
+   "terms": [
+    "Pacemaker",
+    "60–100 per minute",
+    "Autorhythmicity"
+   ],
+   "seg": "core",
+   "slide": "6–7",
+   "start": 120.89,
+   "tstart": 120.89,
+   "tend": 122.98,
+   "lines": [
+    {
+     "text": "The sinoatrial node, or **SA node**, sits in the back wall of the right atrium, next to where the superior vena cava enters.",
+     "start": 123.68,
+     "end": 132.01,
+     "pron": [
+      [
+       "sinoatrial",
+       "sy-noh-AY-tree-ul"
+      ],
+      [
+       "vena cava",
+       "VEE-nuh KAY-vuh"
+      ]
+     ]
+    },
+    {
+     "text": "It's the **pacemaker**. It sets the heartbeat, firing **60 to 100 times a minute**.",
+     "start": 132.46,
+     "end": 137.64
+    },
+    {
+     "text": "It shows **autorhythmicity**: it can start an action potential on its own, with no outside signal.",
+     "start": 138.09,
+     "end": 144.18,
+     "pron": [
+      [
+       "autorhythmicity",
+       "aw-toh-rith-MIS-ih-tee"
+      ]
+     ]
+    }
+   ],
+   "end": 145.28
+  },
+  {
+   "lec": "L19 · Slide 8–9",
+   "title": "Across the atria",
+   "img": "L19_09.jpg",
+   "terms": [
+    "Internodal pathway",
+    "Top down"
+   ],
+   "seg": "core",
+   "slide": "8–9",
+   "start": 145.28,
+   "tstart": 145.28,
+   "tend": 146.4,
+   "lines": [
+    {
+     "text": "From the SA node, the signal spreads through both atria by the **internodal pathway**, using gap junctions between cells.",
+     "start": 147.1,
+     "end": 154.7
+    },
+    {
+     "text": "It travels **top down**, and the atria contract.",
+     "start": 155.15,
+     "end": 157.87
+    },
+    {
+     "text": "Then the signal is relayed to the AV node.",
+     "start": 158.32,
+     "end": 160.93
+    }
+   ],
+   "end": 162.03
+  },
+  {
+   "lec": "L19 · Slide 10–11",
+   "title": "The AV node: the delay station",
+   "img": "L19_11.jpg",
+   "terms": [
+    "Delay station",
+    "Fewer gap junctions"
+   ],
+   "seg": "core",
+   "slide": "10–11",
+   "start": 162.03,
+   "tstart": 162.03,
+   "tend": 164.31,
+   "lines": [
+    {
+     "text": "The atrioventricular node, or **AV node**, sits in the floor of the right atrium, between the tricuspid valve and the coronary sinus.",
+     "start": 165.01,
+     "end": 173.73,
+     "pron": [
+      [
+       "atrioventricular",
+       "ay-tree-oh-ven-TRIK-yoo-ler"
+      ],
+      [
+       "tricuspid",
+       "try-KUS-pid"
+      ]
+     ]
+    },
+    {
+     "text": "It's the **delay station**. Its fibers are thinner, with **fewer gap junctions**, so the signal slows down.",
+     "start": 174.18,
+     "end": 180.39
+    },
+    {
+     "text": "That pause lets the atria finish contracting and fill the ventricles completely before the ventricles contract.",
+     "start": 180.84,
+     "end": 187.33
+    }
+   ],
+   "end": 188.43
+  },
+  {
+   "lec": "L19 · Slide 12–15",
+   "title": "Bundle of His and bundle branches",
+   "img": "L19_15.jpg",
+   "terms": [
+    "Bundle of His",
+    "Right bundle branch",
+    "Left bundle branch"
+   ],
+   "seg": "core",
+   "slide": "12–15",
+   "start": 188.43,
+   "tstart": 188.43,
+   "tend": 190.5,
+   "lines": [
+    {
+     "text": "The **bundle of His**, also called the AV bundle, runs from the AV node into the interventricular septum.",
+     "start": 191.2,
+     "end": 198.04
+    },
+    {
+     "text": "It's the only electrical connection between the atria and the ventricles.",
+     "start": 198.49,
+     "end": 202.83
+    },
+    {
+     "text": "It splits into the **right** and **left bundle branches**, which carry the signal down the septum toward the apex.",
+     "start": 203.28,
+     "end": 209.39
+    },
+    {
+     "text": "The left branch is bigger, because it supplies the thicker left ventricle.",
+     "start": 209.84,
+     "end": 213.76
+    }
+   ],
+   "end": 214.86
+  },
+  {
+   "lec": "L19 · Slide 16–17",
+   "title": "Purkinje fibers",
+   "img": "L19_17.jpg",
+   "terms": [
+    "Apex to base",
+    "Both ventricles",
+    "120 ms",
+    "Papillary muscles"
+   ],
+   "seg": "core",
+   "slide": "16–17",
+   "start": 214.86,
+   "tstart": 214.86,
+   "tend": 215.96,
+   "lines": [
+    {
+     "text": "**Purkinje fibers** spread through the apex and walls of the ventricles.",
+     "start": 216.66,
+     "end": 220.78
+    },
+    {
+     "text": "They make both ventricles contract at the same time, from the apex up toward the base, like squeezing toothpaste from the bottom of the tube.",
+     "start": 221.23,
+     "end": 229.42
+    },
+    {
+     "text": "That happens about 120 milliseconds after the SA node fires.",
+     "start": 229.87,
+     "end": 234.65
+    },
+    {
+     "text": "They also trigger the **papillary muscles**, which pull the chordae tendineae tight so the AV valves don't flip back into the atria.",
+     "start": 235.1,
+     "end": 242.88,
+     "pron": [
+      [
+       "chordae tendineae",
+       "KOR-dee ten-DIN-ee-ee"
+      ]
+     ]
+    }
+   ],
+   "end": 243.98
+  },
+  {
+   "lec": "L19 · Slide 20–21",
+   "title": "Arrhythmias: rate",
+   "img": null,
+   "terms": [
+    "Tachycardia > 100",
+    "Bradycardia < 60",
+    "Flutter"
+   ],
+   "seg": "core",
+   "slide": "20–21",
+   "start": 243.98,
+   "tstart": 243.98,
+   "tend": 245.22,
+   "lines": [
+    {
+     "text": "An **arrhythmia** is abnormal electrical activity: an irregular heartbeat.",
+     "start": 245.92,
+     "end": 250.35
+    },
+    {
+     "text": "**Tachycardia** is a rapid heart rate, over 100 beats a minute at rest.",
+     "start": 250.8,
+     "end": 255.39,
+     "pron": [
+      [
+       "tachycardia",
+       "tak-ih-KAR-dee-uh"
+      ]
+     ]
+    },
+    {
+     "text": "**Bradycardia** is a slow heart rate, under 60 at rest.",
+     "start": 255.84,
+     "end": 259.27,
+     "pron": [
+      [
+       "bradycardia",
+       "brad-ih-KAR-dee-uh"
+      ]
+     ]
+    },
+    {
+     "text": "**Flutter** is very, very rapid, more than 150 to 200 beats a minute.",
+     "start": 259.72,
+     "end": 264.99
+    },
+    {
+     "text": "Notice that normal, 60 to 100, matches the SA node's firing rate.",
+     "start": 265.44,
+     "end": 270.53
+    },
+    {
+     "text": "Two more types: a regular irregular arrhythmia still has a pattern. An irregular irregular arrhythmia has none.",
+     "start": 270.98,
+     "end": 278.26
+    }
+   ],
+   "end": 279.36
+  },
+  {
+   "lec": "L19 · Slide 22",
+   "title": "Fibrillation: V-fib and A-fib",
+   "img": null,
+   "terms": [
+    "Fibrillation",
+    "V-fib",
+    "A-fib"
+   ],
+   "seg": "core",
+   "slide": "22",
+   "start": 279.36,
+   "tstart": 279.36,
+   "tend": 281.72,
+   "lines": [
+    {
+     "text": "**Fibrillation** is rapid, uncoordinated quivering of a heart chamber.",
+     "start": 282.42,
+     "end": 286.78,
+     "pron": [
+      [
+       "fibrillation",
+       "fib-rih-LAY-shun"
+      ]
+     ]
+    },
+    {
+     "text": "Ventricular fibrillation, **V-fib**, is immediately deadly. The main pumps stop pumping.",
+     "start": 287.23,
+     "end": 292.73
+    },
+    {
+     "text": "Atrial fibrillation, **A-fib**, isn't necessarily life-threatening, because the atria aren't the major pumping chambers.",
+     "start": 293.18,
+     "end": 300.7
+    }
+   ],
+   "end": 301.8
+  },
+  {
+   "lec": "L19 · Slide 24–25",
+   "title": "Rules of the cardiac cycle",
+   "img": null,
+   "terms": [
+    "Systole",
+    "Diastole",
+    "High → low pressure"
+   ],
+   "seg": "core",
+   "slide": "24–25",
+   "start": 301.8,
+   "tstart": 301.8,
+   "tend": 303.55,
+   "lines": [
+    {
+     "text": "The **cardiac cycle** is everything that happens from the start of one heartbeat to the start of the next.",
+     "start": 304.25,
+     "end": 309.97
+    },
+    {
+     "text": "**Systole** is contraction. **Diastole** is relaxation. If nobody says which chamber, they mean the ventricles.",
+     "start": 310.42,
+     "end": 317.51,
+     "pron": [
+      [
+       "systole",
+       "SIS-tuh-lee"
+      ],
+      [
+       "diastole",
+       "dy-AS-tuh-lee"
+      ]
+     ]
+    },
+    {
+     "text": "Rule one: blood flows from **higher to lower pressure**.",
+     "start": 317.96,
+     "end": 321.03
+    },
+    {
+     "text": "The AV valves open when pressure in the atria is higher than in the ventricles, and close when it's lower.",
+     "start": 321.48,
+     "end": 327.62
+    },
+    {
+     "text": "The semilunar valves open when pressure in the ventricles is higher than in the arteries.",
+     "start": 328.07,
+     "end": 333.04
+    },
+    {
+     "text": "And the right and left sides work together: both atria at once, both ventricles at once.",
+     "start": 333.49,
+     "end": 338.92
+    }
+   ],
+   "end": 340.02
+  },
+  {
+   "lec": "L19 · Slide 26–28",
+   "title": "Phase 1: atrial contraction",
+   "img": "L19_28.jpg",
+   "terms": [
+    "Atria contract",
+    "AV open",
+    "SL closed"
+   ],
+   "seg": "core",
+   "slide": "26–28",
+   "start": 340.02,
+   "tstart": 340.02,
+   "tend": 342.13,
+   "lines": [
+    {
+     "text": "There are five phases. Here's a trick: track two things in each one, the chambers and the valves.",
+     "start": 342.83,
+     "end": 348.34
+    },
+    {
+     "text": "Phase one, **atrial contraction**. The atria contract, and the ventricles are relaxed.",
+     "start": 348.79,
+     "end": 354.24
+    },
+    {
+     "text": "The AV valves are open. The semilunar valves are closed.",
+     "start": 354.69,
+     "end": 358.3
+    },
+    {
+     "text": "The atria top off the ventricles with the last of the blood.",
+     "start": 358.75,
+     "end": 362.08
+    }
+   ],
+   "end": 363.18
+  },
+  {
+   "lec": "L19 · Slide 29–30",
+   "title": "Phase 2: isovolumetric contraction",
+   "img": "L19_30.jpg",
+   "terms": [
+    "Ventricles contract",
+    "All valves closed",
+    "LUB"
+   ],
+   "seg": "core",
+   "slide": "29–30",
+   "start": 363.18,
+   "tstart": 363.18,
+   "tend": 365.76,
+   "lines": [
+    {
+     "text": "Phase two, **isovolumetric contraction**. Iso, same. Volumetric, volume.",
+     "start": 366.46,
+     "end": 372.08,
+     "pron": [
+      [
+       "isovolumetric",
+       "eye-soh-vol-yoo-MET-rik"
+      ]
+     ]
+    },
+    {
+     "text": "The ventricles start contracting, and the atria relax.",
+     "start": 372.53,
+     "end": 375.78
+    },
+    {
+     "text": "The AV valves snap shut, and the semilunar valves are still closed. Every valve is closed, so the blood volume doesn't change, but the pressure climbs.",
+     "start": 376.23,
+     "end": 385.68
+    },
+    {
+     "text": "The AV valves closing is the first heart sound: **lub**.",
+     "start": 386.13,
+     "end": 389.63
+    }
+   ],
+   "end": 390.73
+  },
+  {
+   "lec": "L19 · Slide 31–32",
+   "title": "Phase 3: ventricular ejection",
+   "img": "L19_32.jpg",
+   "terms": [
+    "SL open",
+    "Blood → arteries"
+   ],
+   "seg": "core",
+   "slide": "31–32",
+   "start": 390.73,
+   "tstart": 390.73,
+   "tend": 392.92,
+   "lines": [
+    {
+     "text": "Phase three, **ventricular ejection**.",
+     "start": 393.62,
+     "end": 395.78
+    },
+    {
+     "text": "Ventricular pressure beats arterial pressure, so the semilunar valves open. The AV valves stay closed.",
+     "start": 396.23,
+     "end": 403.1
+    },
+    {
+     "text": "Blood leaves the ventricles for the pulmonary trunk and the aorta.",
+     "start": 403.55,
+     "end": 407.17
+    }
+   ],
+   "end": 408.27
+  },
+  {
+   "lec": "L19 · Slide 33–34",
+   "title": "Phase 4: isovolumetric relaxation",
+   "img": "L19_34.jpg",
+   "terms": [
+    "All relax",
+    "All valves closed",
+    "DUB"
+   ],
+   "seg": "core",
+   "slide": "33–34",
+   "start": 408.27,
+   "tstart": 408.27,
+   "tend": 411.02,
+   "lines": [
+    {
+     "text": "Phase four, **isovolumetric relaxation**.",
+     "start": 411.72,
+     "end": 414.51
+    },
+    {
+     "text": "Now every chamber is relaxing.",
+     "start": 414.96,
+     "end": 416.89
+    },
+    {
+     "text": "The semilunar valves close, and the AV valves are still closed. All sealed again, same volume, falling pressure.",
+     "start": 417.34,
+     "end": 424.32
+    },
+    {
+     "text": "The semilunar valves closing is the second heart sound: **dub**.",
+     "start": 424.77,
+     "end": 428.49
+    }
+   ],
+   "end": 429.59
+  },
+  {
+   "lec": "L19 · Slide 35–38",
+   "title": "Phase 5: ventricular filling",
+   "img": "L19_37.jpg",
+   "terms": [
+    "AV open",
+    "Passive filling",
+    "Never together"
+   ],
+   "seg": "core",
+   "slide": "35–38",
+   "start": 429.59,
+   "tstart": 429.59,
+   "tend": 431.62,
+   "lines": [
+    {
+     "text": "Phase five, **atrial relaxation and ventricular filling**.",
+     "start": 432.32,
+     "end": 435.76
+    },
+    {
+     "text": "Everything is relaxed. The AV valves open, the semilunar valves stay closed, and blood flows passively from the atria into the ventricles, with help from gravity.",
+     "start": 436.21,
+     "end": 446.85
+    },
+    {
+     "text": "Then the SA node fires, and the cycle starts over.",
+     "start": 447.3,
+     "end": 450.64
+    },
+    {
+     "text": "Two rules to finish: the atria never contract at the same time as the ventricles.",
+     "start": 451.09,
+     "end": 456.15
+    },
+    {
+     "text": "And the AV valves are never open, or closed, at the same time as the semilunar valves, except in the two isovolumetric phases, when everything is shut.",
+     "start": 456.6,
+     "end": 467.01
+    }
+   ],
+   "end": 468.11
+  },
+  {
+   "lec": "Beyond the slides",
+   "title": "On the table",
+   "img": null,
+   "terms": [
+    "Pulse",
+    "A-fib",
+    "Blood thinners"
+   ],
+   "seg": "table",
+   "start": 468.11,
+   "tstart": 468.11,
+   "tend": 468.86,
+   "lines": [
+    {
+     "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
+     "start": 469.56,
+     "end": 475.5
+    },
+    {
+     "text": "Taking a pulse is part of your intake skills. Now you know what normal means: 60 to 100 beats a minute at rest, set by the SA node.",
+     "start": 475.95,
+     "end": 485.22
+    },
+    {
+     "text": "Many clients with A-fib take blood thinners, because quivering atria let blood pool and clot. That puts them on the bleeding caution from Lecture 17: lighter pressure, no deep, specific work.",
+     "start": 485.67,
+     "end": 498.11
+    },
+    {
+     "text": "If a client reports a racing or pounding heart, chest pain, or dizziness on the table, stop and get help. That's outside our scope.",
+     "start": 498.56,
+     "end": 507.05
+    }
+   ],
+   "end": 508.15
+  },
+  {
+   "lec": "After class",
+   "title": "Quick check",
+   "img": null,
+   "terms": [
+    "5 questions"
+   ],
+   "seg": "check",
+   "start": 508.15,
+   "tstart": 508.15,
+   "tend": 508.85,
+   "lines": [
+    {
+     "text": "Quick check. Answer out loud or in your head before the answer plays.",
+     "start": 509.55,
+     "end": 513.39
+    },
+    {
+     "text": "What's the pacemaker of the heart, and how fast does it fire?",
+     "start": 513.84,
+     "end": 517.02
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 5.0,
+     "start": 517.47,
+     "end": 522.47
+    },
+    {
+     "text": "**The SA node**, 60 to 100 times a minute.",
+     "start": 522.47,
+     "end": 525.53
+    },
+    {
+     "text": "Why does the AV node delay the signal?",
+     "start": 525.98,
+     "end": 528.26
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 5.0,
+     "start": 528.71,
+     "end": 533.71
+    },
+    {
+     "text": "**So the atria finish filling the ventricles** before the ventricles contract.",
+     "start": 533.71,
+     "end": 537.71
+    },
+    {
+     "text": "Which is immediately deadly: A-fib or V-fib?",
+     "start": 538.16,
+     "end": 541.11
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 541.56,
+     "end": 545.56
+    },
+    {
+     "text": "**V-fib.** The ventricles are the main pumps.",
+     "start": 545.56,
+     "end": 547.96
+    },
+    {
+     "text": "During isovolumetric contraction, which valves are open?",
+     "start": 548.41,
+     "end": 551.95
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 552.4,
+     "end": 556.4
+    },
+    {
+     "text": "**None.** Every valve is closed.",
+     "start": 556.4,
+     "end": 558.18
+    },
+    {
+     "text": "What makes the dub sound?",
+     "start": 558.63,
+     "end": 559.9
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 560.35,
+     "end": 564.35
+    },
+    {
+     "text": "**The semilunar valves closing**, at the start of isovolumetric relaxation.",
+     "start": 564.35,
+     "end": 569.11
+    }
+   ],
+   "end": 570.21
+  },
+  {
+   "lec": "After class",
+   "title": "Recap",
+   "img": null,
+   "terms": [
+    "SA → AV → His → Purkinje",
+    "Systole · diastole",
+    "5 phases"
+   ],
+   "seg": "recap",
+   "start": 570.21,
+   "tstart": 570.21,
+   "tend": 570.81,
+   "lines": [
+    {
+     "text": "The signal path: SA node, across the atria, AV node delay, bundle of His, bundle branches, Purkinje fibers.",
+     "start": 571.51,
+     "end": 579.13
+    },
+    {
+     "text": "Arrhythmias change the rate or rhythm. V-fib is deadly. A-fib often isn't.",
+     "start": 579.58,
+     "end": 584.56
+    },
+    {
+     "text": "The cardiac cycle runs in five phases. Track the chambers and the valves in each one, and remember: lub is AV valves closing, dub is semilunar valves closing.",
+     "start": 585.01,
+     "end": 596.29
+    },
+    {
+     "text": "After the weekend, Lecture 20: how much the heart pumps, and blood pressure. And Quiz 5 that same day.",
+     "start": 596.74,
+     "end": 603.05
+    }
+   ],
+   "end": 604.15
+  }
+ ],
+ "duration": 604.15,
+ "audio": "stories/p19.mp3"
+}
