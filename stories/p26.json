@@ -1034,20 +1034,20 @@
     {
      "text": "Clients with breathing conditions may be more comfortable partly reclined or side-lying than flat. MA1's positioning class covers this.",
      "start": 644.9,
-     "end": 654.2
+     "end": 654.28
     },
     {
      "text": "Face-down time can congest the sinuses. A short stint prone, or a well-adjusted face cradle, helps.",
-     "start": 654.65,
-     "end": 661.23
+     "start": 654.73,
+     "end": 661.31
     },
     {
      "text": "And slow, easy breathing on the table is a simple way to help a client relax.",
-     "start": 661.68,
-     "end": 666.57
+     "start": 661.76,
+     "end": 666.64
     }
    ],
-   "end": 667.67
+   "end": 667.74
   },
   {
    "lec": "After class",
@@ -1057,97 +1057,97 @@
     "5 questions"
    ],
    "seg": "check",
-   "start": 667.67,
-   "tstart": 667.67,
-   "tend": 668.36,
+   "start": 667.74,
+   "tstart": 667.74,
+   "tend": 668.44,
    "lines": [
     {
      "text": "Quick check. Answer out loud or in your head before the answer plays.",
-     "start": 669.06,
-     "end": 672.9
+     "start": 669.14,
+     "end": 672.98
     },
     {
      "text": "Name the four pairs of paranasal sinuses.",
-     "start": 673.35,
-     "end": 675.97
+     "start": 673.43,
+     "end": 676.04
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 676.42,
-     "end": 680.42
+     "start": 676.49,
+     "end": 680.49
     },
     {
      "text": "**Frontal, ethmoid, maxillary, sphenoid.** FEMS.",
-     "start": 680.42,
-     "end": 684.1
+     "start": 680.49,
+     "end": 684.18
     },
     {
      "text": "Which lung has three lobes?",
-     "start": 684.55,
-     "end": 686.0
+     "start": 684.63,
+     "end": 686.08
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 686.45,
-     "end": 690.45
+     "start": 686.53,
+     "end": 690.53
     },
     {
      "text": "**The right lung.**",
-     "start": 690.45,
-     "end": 691.3
+     "start": 690.53,
+     "end": 691.38
     },
     {
      "text": "What do type two pneumocytes secrete?",
-     "start": 691.75,
-     "end": 693.63
+     "start": 691.83,
+     "end": 693.7
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 694.08,
-     "end": 698.08
+     "start": 694.15,
+     "end": 698.15
     },
     {
      "text": "**Surfactant**, which keeps alveoli from collapsing.",
-     "start": 698.08,
-     "end": 700.86
+     "start": 698.15,
+     "end": 700.93
     },
     {
      "text": "Is normal expiration active or passive?",
-     "start": 701.31,
-     "end": 703.83
+     "start": 701.38,
+     "end": 703.9
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 704.28,
-     "end": 708.28
+     "start": 704.35,
+     "end": 708.35
     },
     {
      "text": "**Passive.** Inspiration is active.",
-     "start": 708.28,
-     "end": 710.39
+     "start": 708.35,
+     "end": 710.47
     },
     {
      "text": "How is most carbon dioxide carried in the blood?",
-     "start": 710.84,
-     "end": 713.54
+     "start": 710.92,
+     "end": 713.62
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 713.99,
-     "end": 717.99
+     "start": 714.07,
+     "end": 718.07
     },
     {
      "text": "**As bicarbonate in plasma**, about 70 percent.",
-     "start": 717.99,
-     "end": 721.14
+     "start": 718.07,
+     "end": 721.21
     }
    ],
-   "end": 722.24
+   "end": 722.31
   },
   {
    "lec": "After class",
@@ -1160,34 +1160,34 @@
     "Transport"
    ],
    "seg": "recap",
-   "start": 722.24,
-   "tstart": 722.24,
-   "tend": 722.84,
+   "start": 722.31,
+   "tstart": 722.31,
+   "tend": 722.92,
    "lines": [
     {
      "text": "Air is conducted from the nose to the terminal bronchioles, and exchanged in the respiratory bronchioles, alveolar ducts, and alveoli.",
-     "start": 723.54,
-     "end": 731.71
+     "start": 723.62,
+     "end": 731.79
     },
     {
      "text": "Inspiration is active, driven by the diaphragm and external intercostals. Expiration is passive.",
-     "start": 732.16,
-     "end": 738.9
+     "start": 732.24,
+     "end": 738.98
     },
     {
      "text": "Oxygen and carbon dioxide move down their partial pressure gradients, in the lungs and again in the tissues, with hemoglobin carrying most of the oxygen.",
-     "start": 739.35,
-     "end": 749.33
+     "start": 739.43,
+     "end": 749.41
     },
     {
      "text": "Next up is winter break. A&P picks up on Tuesday, January 5th, with the urinary system.",
-     "start": 749.78,
-     "end": 755.98
+     "start": 749.86,
+     "end": 756.06
     }
    ],
-   "end": 757.08
+   "end": 757.16
   }
  ],
- "duration": 757.08,
+ "duration": 757.16,
  "audio": "stories/p26.mp3"
 }
