@@ -843,10 +843,10 @@
     {
      "text": "Secure draping and clear communication matter most around the hips and groin. MA1's draping policy and boundaries classes cover this.",
      "start": 527.7,
-     "end": 536.86
+     "end": 536.81
     }
    ],
-   "end": 537.96
+   "end": 537.91
   },
   {
    "lec": "After class",
@@ -856,97 +856,97 @@
     "5 questions"
    ],
    "seg": "check",
-   "start": 537.96,
-   "tstart": 537.96,
-   "tend": 538.66,
+   "start": 537.91,
+   "tstart": 537.91,
+   "tend": 538.61,
    "lines": [
     {
      "text": "Quick check. Answer out loud or in your head before the answer plays.",
-     "start": 539.36,
-     "end": 543.2
+     "start": 539.31,
+     "end": 543.14
     },
     {
      "text": "Which cells make most of the testosterone?",
-     "start": 543.65,
-     "end": 545.88
+     "start": 543.59,
+     "end": 545.83
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 546.33,
-     "end": 550.33
+     "start": 546.28,
+     "end": 550.28
     },
     {
      "text": "**Leydig cells**, the interstitial cells.",
-     "start": 550.33,
-     "end": 552.58
+     "start": 550.28,
+     "end": 552.53
     },
     {
      "text": "Spermatogenesis is a form of which kind of cell division?",
-     "start": 553.03,
-     "end": 556.32
+     "start": 552.98,
+     "end": 556.27
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 556.77,
-     "end": 560.77
+     "start": 556.72,
+     "end": 560.72
     },
     {
      "text": "**Meiosis**, which halves the chromosomes from 46 to 23.",
-     "start": 560.77,
-     "end": 564.8
+     "start": 560.72,
+     "end": 564.75
     },
     {
      "text": "Which part of the sperm holds the mitochondria?",
-     "start": 565.25,
-     "end": 567.62
+     "start": 565.2,
+     "end": 567.57
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 568.07,
-     "end": 572.07
+     "start": 568.02,
+     "end": 572.02
     },
     {
      "text": "**The midpiece.**",
-     "start": 572.07,
-     "end": 572.84
+     "start": 572.02,
+     "end": 572.79
     },
     {
      "text": "Which gland makes about 60 percent of seminal fluid?",
-     "start": 573.29,
-     "end": 576.16
+     "start": 573.24,
+     "end": 576.11
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 576.61,
-     "end": 580.61
+     "start": 576.56,
+     "end": 580.56
     },
     {
      "text": "**The seminal vesicles.**",
-     "start": 580.61,
-     "end": 581.95
+     "start": 580.56,
+     "end": 581.9
     },
     {
      "text": "What does the cremaster muscle do in the cold?",
-     "start": 582.4,
-     "end": 584.62
+     "start": 582.35,
+     "end": 584.56
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 585.07,
-     "end": 589.07
+     "start": 585.01,
+     "end": 589.01
     },
     {
      "text": "**Contracts**, pulling the testes toward the body to keep them warm.",
-     "start": 589.07,
-     "end": 592.63
+     "start": 589.01,
+     "end": 592.58
     }
    ],
-   "end": 593.73
+   "end": 593.68
   },
   {
    "lec": "After class",
@@ -959,39 +959,39 @@
     "Mix"
    ],
    "seg": "recap",
-   "start": 593.73,
-   "tstart": 593.73,
-   "tend": 594.33,
+   "start": 593.68,
+   "tstart": 593.68,
+   "tend": 594.28,
    "lines": [
     {
      "text": "The testes make sperm in the seminiferous tubules, and Leydig cells make testosterone.",
-     "start": 595.03,
-     "end": 600.36
+     "start": 594.98,
+     "end": 600.31
     },
     {
      "text": "Spermatogenesis is meiosis. Spermiogenesis builds the head, midpiece, and tail.",
-     "start": 600.81,
-     "end": 606.56
+     "start": 600.76,
+     "end": 606.51
     },
     {
      "text": "Sperm move from the epididymis through the ductus deferens and ejaculatory duct into the urethra.",
-     "start": 607.01,
-     "end": 613.17
+     "start": 606.96,
+     "end": 613.12
     },
     {
      "text": "The seminal vesicles, prostate, and bulbourethral glands add the fluid.",
-     "start": 613.62,
-     "end": 617.98
+     "start": 613.57,
+     "end": 617.93
     },
     {
      "text": "Next lecture, on Tuesday: the female reproductive system, and Quiz 8 that same day.",
-     "start": 618.43,
-     "end": 623.83
+     "start": 618.38,
+     "end": 623.78
     }
    ],
-   "end": 624.93
+   "end": 624.88
   }
  ],
- "duration": 624.93,
+ "duration": 624.88,
  "audio": "stories/p29.mp3"
 }
