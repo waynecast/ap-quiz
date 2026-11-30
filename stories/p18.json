@@ -73,7 +73,13 @@
     {
      "text": "Where the heart sits, and the **pericardium** that wraps it.",
      "start": 30.46,
-     "end": 33.32
+     "end": 33.32,
+     "pron": [
+      [
+       "pericardium",
+       "pair-ih-KAR-dee-um"
+      ]
+     ]
     },
     {
      "text": "The three layers of the **heart wall**.",
@@ -247,7 +253,13 @@
     {
      "text": "Then the **visceral** layer of the serous pericardium, attached to the heart itself. It's also called the epicardium.",
      "start": 155.5,
-     "end": 162.18
+     "end": 162.18,
+     "pron": [
+      [
+       "epicardium",
+       "ep-ih-KAR-dee-um"
+      ]
+     ]
     },
     {
      "text": "Between the two serous layers is the **pericardial cavity**, filled with serous fluid that cuts friction with every heartbeat.",
@@ -285,12 +297,24 @@
     {
      "text": "**Myocardium**: the middle layer, the thickest, made of cardiac muscle.",
      "start": 181.72,
-     "end": 185.82
+     "end": 185.82,
+     "pron": [
+      [
+       "myocardium",
+       "my-oh-KAR-dee-um"
+      ]
+     ]
     },
     {
      "text": "**Endocardium**: endo means within. It lines the chambers and continues into the endothelium of the blood vessels.",
      "start": 186.27,
-     "end": 193.63
+     "end": 193.63,
+     "pron": [
+      [
+       "endocardium",
+       "en-doh-KAR-dee-um"
+      ]
+     ]
     }
    ],
    "end": 194.73
@@ -312,7 +336,13 @@
     {
      "text": "**Pericarditis** is inflammation of the pericardium.",
      "start": 197.28,
-     "end": 200.56
+     "end": 200.56,
+     "pron": [
+      [
+       "pericarditis",
+       "pair-ih-kar-DY-tis"
+      ]
+     ]
     },
     {
      "text": "The serous fluid decreases, so the layers stick together or rub against each other as the heart beats.",
@@ -322,7 +352,13 @@
     {
      "text": "**Cardiac tamponade** is the opposite problem: too much fluid, often blood, in the pericardial cavity squeezes the heart.",
      "start": 207.32,
-     "end": 214.86
+     "end": 214.86,
+     "pron": [
+      [
+       "tamponade",
+       "tam-puh-NAYD"
+      ]
+     ]
     }
    ],
    "end": 215.96
@@ -409,15 +445,21 @@
     {
      "text": "Inside are muscular ridges called **trabeculae carneae**,",
      "start": 268.67,
-     "end": 271.94
+     "end": 271.99,
+     "pron": [
+      [
+       "trabeculae carneae",
+       "truh-BEK-yoo-lee KAR-nee-ee"
+      ]
+     ]
     },
     {
      "text": "and cone-shaped **papillary muscles**, which anchor the cords attached to the valves.",
-     "start": 272.39,
-     "end": 276.88
+     "start": 272.44,
+     "end": 276.93
     }
    ],
-   "end": 277.98
+   "end": 278.03
   },
   {
    "lec": "L18 · Slide 20–23",
@@ -431,43 +473,69 @@
    ],
    "seg": "core",
    "slide": "20–23",
-   "start": 277.98,
-   "tstart": 277.98,
-   "tend": 280.29,
+   "start": 278.03,
+   "tstart": 278.03,
+   "tend": 279.84,
    "lines": [
     {
      "text": "Valves are flaps of fibrous connective tissue lined with endothelium. Their job is to prevent backflow, which would make the heart work harder.",
-     "start": 280.99,
-     "end": 289.85
+     "start": 280.54,
+     "end": 289.39
     },
     {
      "text": "The **atrioventricular**, or AV, valves sit between each atrium and ventricle.",
-     "start": 290.3,
-     "end": 295.42
+     "start": 289.84,
+     "end": 294.97,
+     "pron": [
+      [
+       "atrioventricular",
+       "ay-tree-oh-ven-TRIK-yoo-ler"
+      ]
+     ]
     },
     {
      "text": "On the right, the **tricuspid** valve. On the left, the **bicuspid**, also called the **mitral** valve.",
-     "start": 295.87,
-     "end": 301.44
+     "start": 295.42,
+     "end": 301.11,
+     "pron": [
+      [
+       "tricuspid",
+       "try-KUS-pid"
+      ],
+      [
+       "bicuspid",
+       "by-KUS-pid"
+      ],
+      [
+       "mitral",
+       "MY-trul"
+      ]
+     ]
     },
     {
      "text": "The memory trick: **LAB RAT**. Left Atrium, Bicuspid. Right Atrium, Tricuspid.",
-     "start": 301.89,
-     "end": 307.29,
+     "start": 301.56,
+     "end": 307.01,
      "say": "The memory trick: lab rat. Left atrium, bicuspid. Right atrium, tricuspid."
     },
     {
      "text": "When the ventricles squeeze, the AV valves are under huge pressure to stay shut.",
-     "start": 307.74,
-     "end": 312.23
+     "start": 307.46,
+     "end": 311.95
     },
     {
      "text": "**Chordae tendineae**, thin collagen strings, keep the valves from flipping back into the atria.",
-     "start": 312.68,
-     "end": 318.1
+     "start": 312.4,
+     "end": 318.0,
+     "pron": [
+      [
+       "chordae tendineae",
+       "KOR-dee ten-DIN-ee-ee"
+      ]
+     ]
     }
    ],
-   "end": 319.2
+   "end": 319.1
   },
   {
    "lec": "L18 · Slide 24–25",
@@ -479,32 +547,38 @@
    ],
    "seg": "core",
    "slide": "24–25",
-   "start": 319.2,
-   "tstart": 319.2,
-   "tend": 320.38,
+   "start": 319.1,
+   "tstart": 319.1,
+   "tend": 320.27,
    "lines": [
     {
      "text": "The **semilunar** valves sit between the ventricles and the great arteries.",
-     "start": 321.08,
-     "end": 325.23
+     "start": 320.97,
+     "end": 325.12,
+     "pron": [
+      [
+       "semilunar",
+       "sem-ee-LOO-ner"
+      ]
+     ]
     },
     {
      "text": "The **pulmonary semilunar** valve sits between the right ventricle and the pulmonary trunk.",
-     "start": 325.68,
-     "end": 330.82
+     "start": 325.57,
+     "end": 330.72
     },
     {
      "text": "The **aortic semilunar** valve sits between the left ventricle and the aorta.",
-     "start": 331.27,
-     "end": 335.75
+     "start": 331.17,
+     "end": 335.65
     },
     {
      "text": "These are under huge pressure to open, since the ventricle has to push blood out through them.",
-     "start": 336.2,
-     "end": 341.13
+     "start": 336.1,
+     "end": 341.02
     }
    ],
-   "end": 342.23
+   "end": 342.12
   },
   {
    "lec": "L18 · Slide 26",
@@ -517,27 +591,27 @@
    ],
    "seg": "core",
    "slide": "26",
-   "start": 342.23,
-   "tstart": 342.23,
-   "tend": 342.92,
+   "start": 342.12,
+   "tstart": 342.12,
+   "tend": 342.82,
    "lines": [
     {
      "text": "Heart sounds are valves closing.",
-     "start": 343.62,
-     "end": 345.29
+     "start": 343.52,
+     "end": 345.18
     },
     {
      "text": "**Lub** is the AV valves closing. **Dub** is the semilunar valves closing.",
-     "start": 345.74,
-     "end": 350.61
+     "start": 345.63,
+     "end": 350.5
     },
     {
      "text": "A **murmur** is the sound of a valve that doesn't close properly.",
-     "start": 351.06,
-     "end": 354.44
+     "start": 350.95,
+     "end": 354.34
     }
    ],
-   "end": 355.54
+   "end": 355.44
   },
   {
    "lec": "L18 · Slide 28–29",
@@ -550,32 +624,38 @@
    ],
    "seg": "core",
    "slide": "28–29",
-   "start": 355.54,
-   "tstart": 355.54,
-   "tend": 357.43,
+   "start": 355.44,
+   "tstart": 355.44,
+   "tend": 357.33,
    "lines": [
     {
      "text": "Oxygen-poor blood comes home through three openings, all into the right atrium.",
-     "start": 358.13,
-     "end": 362.79
+     "start": 358.03,
+     "end": 362.68
     },
     {
      "text": "The **superior vena cava** drains the head, neck, upper limbs, and trunk.",
-     "start": 363.24,
-     "end": 367.51
+     "start": 363.13,
+     "end": 367.46,
+     "pron": [
+      [
+       "vena cava",
+       "VEE-nuh KAY-vuh"
+      ]
+     ]
     },
     {
      "text": "The **inferior vena cava** drains the lower limbs and trunk. It's the largest vein in the body.",
-     "start": 367.96,
-     "end": 373.58
+     "start": 367.91,
+     "end": 373.54
     },
     {
      "text": "The **coronary sinus** drains the heart muscle itself.",
-     "start": 374.03,
-     "end": 377.07
+     "start": 373.99,
+     "end": 377.02
     }
    ],
-   "end": 378.17
+   "end": 378.12
   },
   {
    "lec": "L18 · Slide 30–36",
@@ -589,32 +669,32 @@
    ],
    "seg": "core",
    "slide": "30–36",
-   "start": 378.17,
-   "tstart": 378.17,
-   "tend": 379.85,
+   "start": 378.12,
+   "tstart": 378.12,
+   "tend": 379.81,
    "lines": [
     {
      "text": "Now follow the blood. Right atrium, down through the tricuspid valve, into the right ventricle.",
-     "start": 380.55,
-     "end": 386.17
+     "start": 380.51,
+     "end": 386.12
     },
     {
      "text": "Up through the pulmonary semilunar valve into the pulmonary trunk.",
-     "start": 386.62,
-     "end": 390.52
+     "start": 386.57,
+     "end": 390.48
     },
     {
      "text": "Then the right and left **pulmonary arteries** carry it to the lungs.",
-     "start": 390.97,
-     "end": 394.51
+     "start": 390.93,
+     "end": 394.46
     },
     {
      "text": "These are the only arteries in the body that carry oxygen-poor blood.",
-     "start": 394.96,
-     "end": 399.08
+     "start": 394.91,
+     "end": 399.04
     }
    ],
-   "end": 400.18
+   "end": 400.14
   },
   {
    "lec": "L18 · Slide 37–42",
@@ -629,37 +709,37 @@
    ],
    "seg": "core",
    "slide": "37–42",
-   "start": 400.18,
-   "tstart": 400.18,
-   "tend": 401.93,
+   "start": 400.14,
+   "tstart": 400.14,
+   "tend": 401.88,
    "lines": [
     {
      "text": "Back from the lungs, oxygen-rich blood travels in four **pulmonary veins**, two from each lung.",
-     "start": 402.63,
-     "end": 408.42
+     "start": 402.58,
+     "end": 408.38
     },
     {
      "text": "They're the only veins that carry oxygen-rich blood.",
-     "start": 408.87,
-     "end": 411.92
+     "start": 408.83,
+     "end": 411.87
     },
     {
      "text": "Into the left atrium, down through the bicuspid valve, into the left ventricle.",
-     "start": 412.37,
-     "end": 416.88
+     "start": 412.32,
+     "end": 416.84
     },
     {
      "text": "Up through the aortic semilunar valve into the **aorta**, and out to the body.",
-     "start": 417.33,
-     "end": 421.89
+     "start": 417.29,
+     "end": 421.84
     },
     {
      "text": "Two rules: blood never crosses directly between the right and left sides, and it should never flow backward.",
-     "start": 422.34,
-     "end": 428.61
+     "start": 422.29,
+     "end": 428.57
     }
    ],
-   "end": 429.71
+   "end": 429.67
   },
   {
    "lec": "L18 · Slide 44–46",
@@ -673,37 +753,37 @@
    ],
    "seg": "core",
    "slide": "44–46",
-   "start": 429.71,
-   "tstart": 429.71,
-   "tend": 431.57,
+   "start": 429.67,
+   "tstart": 429.67,
+   "tend": 431.53,
    "lines": [
     {
      "text": "The right side runs the **pulmonary circuit**: body to heart to lungs.",
-     "start": 432.27,
-     "end": 436.35
+     "start": 432.23,
+     "end": 436.3
     },
     {
      "text": "The left side runs the **systemic circuit**: lungs to heart to body.",
-     "start": 436.8,
-     "end": 440.82
+     "start": 436.75,
+     "end": 440.77
     },
     {
      "text": "In right-sided heart failure, blood backs up into the body. The sign is **pedal edema**: swollen ankles on both sides, with pitting edema in the legs.",
-     "start": 441.27,
-     "end": 451.03
+     "start": 441.22,
+     "end": 450.98
     },
     {
      "text": "In left-sided heart failure, blood backs up into the lungs. The sign is **pulmonary congestion**.",
-     "start": 451.48,
-     "end": 457.57
+     "start": 451.43,
+     "end": 457.53
     },
     {
      "text": "Back up from whichever side is weak, and you'll always land on the right sign.",
-     "start": 458.02,
-     "end": 462.15
+     "start": 457.98,
+     "end": 462.1
     }
    ],
-   "end": 463.25
+   "end": 463.2
   },
   {
    "lec": "L18 · Slide 48–52",
@@ -717,38 +797,38 @@
    ],
    "seg": "core",
    "slide": "48–52",
-   "start": 463.25,
-   "tstart": 463.25,
-   "tend": 465.42,
+   "start": 463.2,
+   "tstart": 463.2,
+   "tend": 465.38,
    "lines": [
     {
      "text": "The heart can't feed itself from the blood rushing through its chambers. It needs its own vessels: **coronary circulation**.",
-     "start": 466.12,
-     "end": 473.31
+     "start": 466.08,
+     "end": 473.26
     },
     {
      "text": "The coronary arteries are the first and only branches of the ascending aorta.",
-     "start": 473.76,
-     "end": 478.64
+     "start": 473.71,
+     "end": 478.59
     },
     {
      "text": "The **right coronary** artery is long. It branches into the right marginal artery and the posterior descending artery.",
-     "start": 479.09,
-     "end": 486.32
+     "start": 479.04,
+     "end": 486.28
     },
     {
      "text": "The **left coronary** artery is short. It branches into the **circumflex** artery and the left anterior descending artery.",
-     "start": 486.77,
-     "end": 494.26
+     "start": 486.73,
+     "end": 494.21
     },
     {
      "text": "That left anterior descending artery, the **LAD**, is nicknamed the **widow maker**.",
-     "start": 494.71,
-     "end": 499.65,
+     "start": 494.66,
+     "end": 499.61,
      "say": "That left anterior descending artery, the L A D, is nicknamed the widow maker."
     }
    ],
-   "end": 500.75
+   "end": 500.71
   },
   {
    "lec": "L18 · Slide 53–55",
@@ -762,33 +842,33 @@
    ],
    "seg": "core",
    "slide": "53–55",
-   "start": 500.75,
-   "tstart": 500.75,
-   "tend": 503.35,
+   "start": 500.71,
+   "tstart": 500.71,
+   "tend": 503.3,
    "lines": [
     {
      "text": "Coronary veins remove carbon dioxide and waste from the heart muscle.",
-     "start": 504.05,
-     "end": 508.82
+     "start": 504.0,
+     "end": 508.78
     },
     {
      "text": "There are three: the **great**, **middle**, and **small** cardiac veins.",
-     "start": 509.27,
-     "end": 512.59
+     "start": 509.23,
+     "end": 512.55
     },
     {
      "text": "Each pairs with an artery. He's a great LAD. Don't get in the middle of PDA. Small margin of error.",
-     "start": 513.04,
-     "end": 519.7,
+     "start": 513.0,
+     "end": 519.65,
      "say": "Each pairs with an artery. He's a great L A D. Don't get in the middle of P D A. Small margin of error."
     },
     {
      "text": "All three empty into the **coronary sinus**, which returns the blood to the right atrium.",
-     "start": 520.15,
-     "end": 525.36
+     "start": 520.1,
+     "end": 525.31
     }
    ],
-   "end": 526.46
+   "end": 526.41
   },
   {
    "lec": "Beyond the slides",
@@ -800,37 +880,37 @@
     "Blood pressure"
    ],
    "seg": "table",
-   "start": 526.46,
-   "tstart": 526.46,
-   "tend": 527.2,
+   "start": 526.41,
+   "tstart": 526.41,
+   "tend": 527.16,
    "lines": [
     {
      "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
-     "start": 527.9,
-     "end": 533.85
+     "start": 527.86,
+     "end": 533.8
     },
     {
      "text": "New York's guidelines list edema from organ failure, like congestive heart failure, as a caution. The sign is pitting.",
-     "start": 534.3,
-     "end": 541.82
+     "start": 534.25,
+     "end": 541.77
     },
     {
      "text": "Don't try to massage that fluid away. A heart that can't keep up shouldn't be handed more fluid to move. Ask about the client's diagnosis and confer with their doctor.",
-     "start": 542.27,
-     "end": 552.29
+     "start": 542.22,
+     "end": 552.24
     },
     {
      "text": "Clients with heart or lung trouble often breathe more easily partly reclined than lying flat. Watch their comfort when they lie down.",
-     "start": 552.74,
-     "end": 561.4
+     "start": 552.69,
+     "end": 561.35
     },
     {
      "text": "And your MA1 blood pressure skills matter here. The clinic's limit is 170 over 100.",
-     "start": 561.85,
-     "end": 568.71
+     "start": 561.8,
+     "end": 568.67
     }
    ],
-   "end": 569.81
+   "end": 569.77
   },
   {
    "lec": "After class",
@@ -840,97 +920,97 @@
     "5 questions"
    ],
    "seg": "check",
-   "start": 569.81,
-   "tstart": 569.81,
-   "tend": 570.51,
+   "start": 569.77,
+   "tstart": 569.77,
+   "tend": 570.46,
    "lines": [
     {
      "text": "Quick check. Answer out loud or in your head before the answer plays.",
-     "start": 571.21,
-     "end": 575.05
+     "start": 571.16,
+     "end": 575.0
     },
     {
      "text": "Which valve sits between the left atrium and the left ventricle?",
-     "start": 575.5,
-     "end": 578.99
+     "start": 575.45,
+     "end": 578.94
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 579.44,
-     "end": 583.44
+     "start": 579.39,
+     "end": 583.39
     },
     {
      "text": "**The bicuspid, or mitral, valve.** LAB RAT.",
-     "start": 583.44,
-     "end": 586.93
+     "start": 583.39,
+     "end": 587.03
     },
     {
      "text": "Which vessels are the only arteries that carry oxygen-poor blood?",
-     "start": 587.38,
-     "end": 591.22
+     "start": 587.48,
+     "end": 591.32
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 591.67,
-     "end": 595.67
+     "start": 591.77,
+     "end": 595.77
     },
     {
      "text": "**The pulmonary arteries.**",
-     "start": 595.67,
-     "end": 597.08
+     "start": 595.77,
+     "end": 597.18
     },
     {
      "text": "What makes the lub sound?",
-     "start": 597.53,
-     "end": 598.76
+     "start": 597.63,
+     "end": 598.87
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 599.21,
-     "end": 603.21
+     "start": 599.32,
+     "end": 603.32
     },
     {
      "text": "**The AV valves closing.** Dub is the semilunar valves.",
-     "start": 603.21,
-     "end": 606.75
+     "start": 603.32,
+     "end": 606.86
     },
     {
      "text": "Swollen ankles on both sides point to failure on which side of the heart?",
-     "start": 607.2,
-     "end": 611.34
+     "start": 607.31,
+     "end": 611.44
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 611.79,
-     "end": 615.79
+     "start": 611.89,
+     "end": 615.89
     },
     {
      "text": "**The right side.** Blood backs up into the body.",
-     "start": 615.79,
-     "end": 618.43
+     "start": 615.89,
+     "end": 618.53
     },
     {
      "text": "Where do all the coronary veins drain?",
-     "start": 618.88,
-     "end": 620.72
+     "start": 618.98,
+     "end": 620.83
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 621.17,
-     "end": 625.17
+     "start": 621.28,
+     "end": 625.28
     },
     {
      "text": "**The coronary sinus**, which empties into the right atrium.",
-     "start": 625.17,
-     "end": 628.52
+     "start": 625.28,
+     "end": 628.63
     }
    ],
-   "end": 629.62
+   "end": 629.73
   },
   {
    "lec": "After class",
@@ -944,39 +1024,39 @@
     "Path"
    ],
    "seg": "recap",
-   "start": 629.62,
-   "tstart": 629.62,
-   "tend": 630.23,
+   "start": 629.73,
+   "tstart": 629.73,
+   "tend": 630.33,
    "lines": [
     {
      "text": "The heart sits in the mediastinum, wrapped in a three-layer pericardium.",
-     "start": 630.93,
-     "end": 635.04
+     "start": 631.03,
+     "end": 635.14
     },
     {
      "text": "Its wall is epicardium, myocardium, endocardium.",
-     "start": 635.49,
-     "end": 639.0
+     "start": 635.59,
+     "end": 639.1
     },
     {
      "text": "Atria receive. Ventricles pump. AV valves and semilunar valves keep blood moving one way.",
-     "start": 639.45,
-     "end": 645.73
+     "start": 639.55,
+     "end": 645.83
     },
     {
      "text": "Right side to the lungs, left side to the body, and coronary arteries feed the heart itself.",
-     "start": 646.18,
-     "end": 651.47
+     "start": 646.28,
+     "end": 651.57
     },
     {
      "text": "Next lecture, on Friday: the electrical system that makes the heart beat.",
-     "start": 651.92,
-     "end": 656.44
+     "start": 652.02,
+     "end": 656.54
     }
    ],
-   "end": 657.54
+   "end": 657.64
   }
  ],
- "duration": 657.54,
+ "duration": 657.64,
  "audio": "stories/p18.mp3"
 }
