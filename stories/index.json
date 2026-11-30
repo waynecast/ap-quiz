@@ -165,6 +165,17 @@
   "lecture_date": "2027-01-14"
  },
  {
+  "id": "p32",
+  "group": "prebrief",
+  "num": 32,
+  "title": "L32 · Genetics",
+  "subtitle": "Diploid vs haploid, karyotypes, alleles, genotype vs phenotype, chromosomal conditions",
+  "lectures": "Lecture 32 · Fri 1/15",
+  "duration": 518.14,
+  "release": "2027-01-14T06:00:00-05:00",
+  "lecture_date": "2027-01-15"
+ },
+ {
   "id": "calcium",
   "group": "thread",
   "num": 1,

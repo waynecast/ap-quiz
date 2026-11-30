@@ -1,0 +1,821 @@
+{
+ "id": "p32",
+ "group": "prebrief",
+ "num": 32,
+ "title": "L32 · Genetics",
+ "subtitle": "Diploid vs haploid, karyotypes, alleles, genotype vs phenotype, chromosomal conditions",
+ "lectures": "Lecture 32 · Fri 1/15",
+ "lecture_date": "2027-01-15",
+ "release": "2027-01-14T06:00:00-05:00",
+ "deck": "AP - 32 Genetics.pptx",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "lec": "Before class",
+   "title": "A client on your table",
+   "img": null,
+   "terms": [
+    "Rh negative",
+    "Attached earlobes",
+    "Inherited traits"
+   ],
+   "seg": "case",
+   "start": 0.4,
+   "tstart": 0.4,
+   "tend": 1.62,
+   "lines": [
+    {
+     "text": "Welcome to the pre-brief for Lecture 32, the last new lecture of the term: genetics.",
+     "start": 2.32,
+     "end": 7.52
+    },
+    {
+     "text": "Here's a puzzle to carry into class. Two Rh-positive parents have an Rh-negative child. How is that possible?",
+     "start": 7.97,
+     "end": 15.51
+    },
+    {
+     "text": "Tomorrow's lecture gives you the tools to solve it: dominant and recessive alleles, and the Punnett square.",
+     "start": 15.96,
+     "end": 21.95,
+     "pron": [
+      [
+       "allele",
+       "uh-LEEL"
+      ]
+     ]
+    },
+    {
+     "text": "It's a short deck, 25 slides, with a lot of vocabulary. This episode gets the words in your ear first.",
+     "start": 22.4,
+     "end": 29.32
+    }
+   ],
+   "end": 30.42
+  },
+  {
+   "lec": "Today's map",
+   "title": "Today's map",
+   "img": null,
+   "terms": [
+    "Diploid vs haploid",
+    "Karyotype",
+    "Alleles",
+    "Genotype vs phenotype",
+    "Three conditions"
+   ],
+   "seg": "map",
+   "slide": "2",
+   "start": 30.42,
+   "tstart": 30.42,
+   "tend": 31.27,
+   "lines": [
+    {
+     "text": "Here's the order your professor will follow.",
+     "start": 31.97,
+     "end": 33.98
+    },
+    {
+     "text": "Heredity and genetics, then **diploid versus haploid** cells.",
+     "start": 34.43,
+     "end": 38.08,
+     "pron": [
+      [
+       "diploid",
+       "DIP-loyd"
+      ],
+      [
+       "haploid",
+       "HAP-loyd"
+      ]
+     ]
+    },
+    {
+     "text": "The **karyotype**, homologous chromosomes, autosomes, and sex chromosomes.",
+     "start": 38.53,
+     "end": 43.31,
+     "pron": [
+      [
+       "karyotype",
+       "KAIR-ee-oh-type"
+      ]
+     ]
+    },
+    {
+     "text": "Genes and **alleles**: dominant, recessive, homozygous, heterozygous, and the Punnett square.",
+     "start": 43.76,
+     "end": 49.58,
+     "pron": [
+      [
+       "homozygous",
+       "hoh-moh-ZY-gus"
+      ],
+      [
+       "heterozygous",
+       "het-er-oh-ZY-gus"
+      ]
+     ]
+    },
+    {
+     "text": "**Genotype versus phenotype**.",
+     "start": 50.03,
+     "end": 51.69
+    },
+    {
+     "text": "And **three chromosomal conditions**: trisomy 21, Turner syndrome, and Klinefelter syndrome.",
+     "start": 52.14,
+     "end": 58.11,
+     "pron": [
+      [
+       "trisomy",
+       "TRY-soh-mee"
+      ],
+      [
+       "Klinefelter",
+       "KLINE-fel-ter"
+      ]
+     ]
+    }
+   ],
+   "end": 59.21
+  },
+  {
+   "lec": "Callbacks",
+   "title": "You already know this",
+   "img": null,
+   "terms": [
+    "L4 · DNA & genes",
+    "L29–30 · Meiosis",
+    "L17 · Rh factor",
+    "L22 · Lymphedema"
+   ],
+   "seg": "callback",
+   "start": 59.21,
+   "tstart": 59.21,
+   "tend": 60.32,
+   "lines": [
+    {
+     "text": "Four ideas come back today.",
+     "start": 61.02,
+     "end": 62.64
+    },
+    {
+     "text": "**Lecture 4**: **DNA**, and how a gene's code becomes a protein through transcription and translation.",
+     "start": 63.09,
+     "end": 69.52
+    },
+    {
+     "text": "**Lectures 29 and 30**: **meiosis**, which halves the chromosomes from 46 to 23 to make sperm and eggs.",
+     "start": 69.97,
+     "end": 77.8
+    },
+    {
+     "text": "**Lecture 17**: the **Rh factor**. Today you'll learn that Rh positive is a dominant trait.",
+     "start": 78.25,
+     "end": 84.67
+    },
+    {
+     "text": "**Lecture 22**: **lymphedema**, swelling from poor lymph drainage. It shows up in one of today's conditions.",
+     "start": 85.12,
+     "end": 91.78,
+     "pron": [
+      [
+       "lymphedema",
+       "lim-fuh-DEE-muh"
+      ]
+     ]
+    }
+   ],
+   "end": 92.88
+  },
+  {
+   "lec": "L32 · Slide 3",
+   "title": "Heredity and genetics",
+   "img": null,
+   "terms": [
+    "Heredity",
+    "Genetics"
+   ],
+   "seg": "core",
+   "slide": "3",
+   "start": 92.88,
+   "tstart": 92.88,
+   "tend": 94.25,
+   "lines": [
+    {
+     "text": "**Heredity** is passing genetic traits from parent to child.",
+     "start": 94.95,
+     "end": 98.35
+    },
+    {
+     "text": "**Genetics** is the study of heredity: how traits are handed down through genes, generation to generation.",
+     "start": 98.8,
+     "end": 105.53
+    }
+   ],
+   "end": 106.63
+  },
+  {
+   "lec": "L32 · Slide 4",
+   "title": "Diploid versus haploid",
+   "img": null,
+   "terms": [
+    "Diploid · 46",
+    "Haploid · 23",
+    "Somatic cells",
+    "Gametes"
+   ],
+   "seg": "core",
+   "slide": "4",
+   "start": 106.63,
+   "tstart": 106.63,
+   "tend": 108.06,
+   "lines": [
+    {
+     "text": "A **diploid** cell has **23 pairs** of chromosomes, 46 in all. That's every body cell, or somatic cell, like skin, bone, and muscle.",
+     "start": 108.76,
+     "end": 117.74
+    },
+    {
+     "text": "A **haploid** cell has **23 total**. That's the gametes, eggs and sperm.",
+     "start": 118.19,
+     "end": 122.72
+    },
+    {
+     "text": "Di means two, a full double set. Haploid means half.",
+     "start": 123.17,
+     "end": 126.77
+    },
+    {
+     "text": "Haploid plus haploid at fertilization gives a diploid zygote: 23 plus 23 is 46.",
+     "start": 127.22,
+     "end": 134.36,
+     "pron": [
+      [
+       "zygote",
+       "ZY-goht"
+      ]
+     ]
+    }
+   ],
+   "end": 135.46
+  },
+  {
+   "lec": "L32 · Slide 5–8",
+   "title": "Karyotypes and homologous chromosomes",
+   "img": "L32_08.jpg",
+   "terms": [
+    "Karyotype",
+    "Homologous",
+    "Autosomes · 22 pairs",
+    "Sex chromosomes · 1 pair"
+   ],
+   "seg": "core",
+   "slide": "5–8",
+   "start": 135.46,
+   "tstart": 135.46,
+   "tend": 137.77,
+   "lines": [
+    {
+     "text": "A **karyotype** is a picture of someone's chromosome pairs, lined up by size, centromere location, and banding pattern.",
+     "start": 138.47,
+     "end": 146.23
+    },
+    {
+     "text": "**Homologous chromosomes** are matching pairs, carrying genes for the same traits, like hair color or eye color. One of each pair comes from each parent.",
+     "start": 146.68,
+     "end": 156.21
+    },
+    {
+     "text": "**Autosomes** are pairs 1 through 22. They don't determine sex.",
+     "start": 156.66,
+     "end": 160.56
+    },
+    {
+     "text": "The **sex chromosomes** are pair 23: XX or XY.",
+     "start": 161.01,
+     "end": 165.0
+    }
+   ],
+   "end": 166.1
+  },
+  {
+   "lec": "L32 · Slide 9",
+   "title": "Genes, loci, and alleles",
+   "img": null,
+   "terms": [
+    "Gene",
+    "Locus",
+    "Allele"
+   ],
+   "seg": "core",
+   "slide": "9",
+   "start": 166.1,
+   "tstart": 166.1,
+   "tend": 167.87,
+   "lines": [
+    {
+     "text": "A **gene** is a segment of DNA with instructions for building a protein.",
+     "start": 168.57,
+     "end": 173.24
+    },
+    {
+     "text": "Its **locus** is its exact address on the chromosome.",
+     "start": 173.69,
+     "end": 176.83
+    },
+    {
+     "text": "**Alleles** are different versions of the same gene, at the same locus on homologous chromosomes. You inherit one allele from each parent.",
+     "start": 177.28,
+     "end": 185.7
+    }
+   ],
+   "end": 186.8
+  },
+  {
+   "lec": "L32 · Slide 10–13",
+   "title": "Dominant and recessive",
+   "img": "L32_12.jpg",
+   "terms": [
+    "Dominant · capital B",
+    "Recessive · lowercase b",
+    "Rh+ dominant"
+   ],
+   "seg": "core",
+   "slide": "10–13",
+   "start": 186.8,
+   "tstart": 186.8,
+   "tend": 188.18,
+   "lines": [
+    {
+     "text": "A **dominant** allele always shows if even one copy is present. It's written with a capital letter: capital B for brown eyes.",
+     "start": 188.88,
+     "end": 196.67
+    },
+    {
+     "text": "A **recessive** allele is masked. It shows only when both chromosomes carry it. It's written lowercase: lowercase b for blue eyes.",
+     "start": 197.12,
+     "end": 205.41
+    },
+    {
+     "text": "The deck's examples of dominant traits: dimples, a cleft chin, a widow's peak, normal pigment, Rh-positive blood, and free earlobes.",
+     "start": 205.86,
+     "end": 214.87
+    },
+    {
+     "text": "Their recessive partners: no dimples, no cleft, a straight hairline, albinism, Rh-negative blood, and attached earlobes.",
+     "start": 215.32,
+     "end": 223.41
+    }
+   ],
+   "end": 224.51
+  },
+  {
+   "lec": "L32 · Slide 14–15",
+   "title": "Homozygous and heterozygous",
+   "img": null,
+   "terms": [
+    "Homozygous · BB or bb",
+    "Heterozygous · Bb"
+   ],
+   "seg": "core",
+   "slide": "14–15",
+   "start": 224.51,
+   "tstart": 224.51,
+   "tend": 226.38,
+   "lines": [
+    {
+     "text": "Since you get one allele from each parent, a pair can match or not.",
+     "start": 227.08,
+     "end": 230.78
+    },
+    {
+     "text": "**Homozygous** means identical alleles: either homozygous dominant, **BB**, or homozygous recessive, **bb**.",
+     "start": 231.23,
+     "end": 240.42,
+     "say": "Homozygous means identical alleles: either homozygous dominant, big B big B, or homozygous recessive, little b little b."
+    },
+    {
+     "text": "**Heterozygous** means one of each: **Bb**.",
+     "start": 240.87,
+     "end": 243.97,
+     "say": "Heterozygous means one of each: big B, little b."
+    },
+    {
+     "text": "Homo, same. Hetero, different.",
+     "start": 244.42,
+     "end": 246.51
+    }
+   ],
+   "end": 247.61
+  },
+  {
+   "lec": "L32 · Slide 16",
+   "title": "The Punnett square",
+   "img": "L32_16.jpg",
+   "terms": [
+    "Punnett square",
+    "Possible genotypes"
+   ],
+   "seg": "core",
+   "slide": "16",
+   "start": 247.61,
+   "tstart": 247.61,
+   "tend": 248.52,
+   "lines": [
+    {
+     "text": "A **Punnett square** is a grid for working out which allele combinations children could inherit.",
+     "start": 249.22,
+     "end": 254.55
+    },
+    {
+     "text": "One parent's two alleles go across the top, the other's down the side, and each box combines them.",
+     "start": 255.0,
+     "end": 260.86
+    },
+    {
+     "text": "Back to our puzzle: two Rh-positive parents who are both heterozygous each carry a hidden Rh-negative allele.",
+     "start": 261.31,
+     "end": 269.29
+    },
+    {
+     "text": "One box in four gets two recessive alleles. That child is Rh negative.",
+     "start": 269.74,
+     "end": 274.76
+    }
+   ],
+   "end": 275.86
+  },
+  {
+   "lec": "L32 · Slide 17",
+   "title": "Genotype versus phenotype",
+   "img": null,
+   "terms": [
+    "Genotype",
+    "Phenotype"
+   ],
+   "seg": "core",
+   "slide": "17",
+   "start": 275.86,
+   "tstart": 275.86,
+   "tend": 277.48,
+   "lines": [
+    {
+     "text": "The **genotype** is the genetic makeup: BB, Bb, or bb.",
+     "start": 278.18,
+     "end": 284.07,
+     "say": "The genotype is the genetic makeup: big B big B, big B little b, or little b little b."
+    },
+    {
+     "text": "The **phenotype** is the physical result you can see.",
+     "start": 284.52,
+     "end": 287.29
+    },
+    {
+     "text": "Someone with either big B big B or big B little b has the same phenotype: brown eyes. Only little b little b shows blue.",
+     "start": 287.74,
+     "end": 295.66
+    },
+    {
+     "text": "Memory trick: phenotype, physical.",
+     "start": 296.11,
+     "end": 298.27
+    }
+   ],
+   "end": 299.37
+  },
+  {
+   "lec": "L32 · Slide 19",
+   "title": "Structural and numerical abnormalities",
+   "img": null,
+   "terms": [
+    "Structural",
+    "Numerical"
+   ],
+   "seg": "core",
+   "slide": "19",
+   "start": 299.37,
+   "tstart": 299.37,
+   "tend": 301.79,
+   "lines": [
+    {
+     "text": "Chromosomal abnormalities come in two kinds.",
+     "start": 302.49,
+     "end": 305.05
+    },
+    {
+     "text": "**Structural**: pieces swap between chromosomes, called translocations; flip within one, called inversions; or large sections are deleted or duplicated.",
+     "start": 305.5,
+     "end": 315.7
+    },
+    {
+     "text": "**Numerical**: an extra or missing chromosome in a pair. All three of today's conditions are numerical.",
+     "start": 316.15,
+     "end": 322.4
+    }
+   ],
+   "end": 323.5
+  },
+  {
+   "lec": "L32 · Slide 20–21",
+   "title": "Trisomy 21",
+   "img": "L32_21.jpg",
+   "terms": [
+    "Down syndrome",
+    "Third copy of 21",
+    "Single palmar crease",
+    "Epicanthic fold"
+   ],
+   "seg": "core",
+   "slide": "20–21",
+   "start": 323.5,
+   "tstart": 323.5,
+   "tend": 324.81,
+   "lines": [
+    {
+     "text": "**Trisomy 21**, also called Down syndrome, is all or part of a third copy of chromosome 21. It's identified at birth or before.",
+     "start": 325.51,
+     "end": 335.23
+    },
+    {
+     "text": "It's associated with some cognitive impairment, short stature, and distinctive features.",
+     "start": 335.68,
+     "end": 341.05
+    },
+    {
+     "text": "The deck lists a single transverse palmar crease across the palm, an epicanthic fold that gives an almond-shaped eye, a flattened nasal bridge, and in some cases a protruding tongue.",
+     "start": 341.5,
+     "end": 353.17,
+     "pron": [
+      [
+       "epicanthic",
+       "ep-ih-KAN-thik"
+      ]
+     ]
+    }
+   ],
+   "end": 354.27
+  },
+  {
+   "lec": "L32 · Slide 22–23",
+   "title": "Turner syndrome",
+   "img": "L32_23.jpg",
+   "terms": [
+    "One X only",
+    "Females",
+    "Lymphedema",
+    "Amenorrhea"
+   ],
+   "seg": "core",
+   "slide": "22–23",
+   "start": 354.27,
+   "tstart": 354.27,
+   "tend": 355.2,
+   "lines": [
+    {
+     "text": "**Turner syndrome** means having only **one X** chromosome. It affects only females.",
+     "start": 355.9,
+     "end": 360.93
+    },
+    {
+     "text": "The slide calls it the most common chromosomal abnormality.",
+     "start": 361.38,
+     "end": 364.72
+    },
+    {
+     "text": "Signs: short stature, **lymphedema** of the hands and feet, a broad, shield-like chest, widely spaced nipples, and a low hairline.",
+     "start": 365.17,
+     "end": 373.21
+    },
+    {
+     "text": "Also sterility, and amenorrhea, the absence of menstrual cycles.",
+     "start": 373.66,
+     "end": 377.93,
+     "pron": [
+      [
+       "amenorrhea",
+       "ay-men-uh-REE-uh"
+      ]
+     ]
+    }
+   ],
+   "end": 379.03
+  },
+  {
+   "lec": "L32 · Slide 24–25",
+   "title": "Klinefelter syndrome",
+   "img": "L32_25.jpg",
+   "terms": [
+    "XXY",
+    "Males",
+    "Reduced fertility",
+    "Often undetected"
+   ],
+   "seg": "core",
+   "slide": "24–25",
+   "start": 379.03,
+   "tstart": 379.03,
+   "tend": 380.26,
+   "lines": [
+    {
+     "text": "**Klinefelter syndrome** is an **extra X** chromosome: XXY. It affects only males.",
+     "start": 380.96,
+     "end": 386.71
+    },
+    {
+     "text": "It causes abnormal testicular development and reduced fertility, with physical and behavioral differences that vary in severity.",
+     "start": 387.16,
+     "end": 395.29
+    },
+    {
+     "text": "Many people live their whole lives without it ever being detected.",
+     "start": 395.74,
+     "end": 399.48
+    }
+   ],
+   "end": 400.58
+  },
+  {
+   "lec": "Beyond the slides",
+   "title": "On the table",
+   "img": null,
+   "terms": [
+    "Ask, don't assume",
+    "Positioning",
+    "Lymphedema"
+   ],
+   "seg": "table",
+   "start": 400.58,
+   "tstart": 400.58,
+   "tend": 401.33,
+   "lines": [
+    {
+     "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
+     "start": 402.03,
+     "end": 407.98
+    },
+    {
+     "text": "Every client with a genetic condition is an individual. Ask about comfort, pressure, and positioning rather than assuming.",
+     "start": 408.43,
+     "end": 415.95
+    },
+    {
+     "text": "Some people with trisomy 21 have looser joints and lower muscle tone, so go easy with range of motion and stretches.",
+     "start": 416.4,
+     "end": 424.64
+    },
+    {
+     "text": "And lymphedema, like the swelling seen in Turner syndrome, calls for the same care from Lecture 22.",
+     "start": 425.09,
+     "end": 431.21
+    }
+   ],
+   "end": 432.31
+  },
+  {
+   "lec": "After class",
+   "title": "Quick check",
+   "img": null,
+   "terms": [
+    "5 questions"
+   ],
+   "seg": "check",
+   "start": 432.31,
+   "tstart": 432.31,
+   "tend": 433.0,
+   "lines": [
+    {
+     "text": "Quick check. Answer out loud or in your head before the answer plays.",
+     "start": 433.7,
+     "end": 437.54
+    },
+    {
+     "text": "How many chromosomes does a haploid human cell have?",
+     "start": 437.99,
+     "end": 440.94
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 441.39,
+     "end": 445.39
+    },
+    {
+     "text": "**23.** Eggs and sperm are haploid.",
+     "start": 445.39,
+     "end": 447.88
+    },
+    {
+     "text": "How many pairs of autosomes are there?",
+     "start": 448.33,
+     "end": 450.19
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 450.64,
+     "end": 454.64
+    },
+    {
+     "text": "**22.** Pair 23 is the sex chromosomes.",
+     "start": 454.64,
+     "end": 457.84
+    },
+    {
+     "text": "Is big B, little b homozygous or heterozygous?",
+     "start": 458.29,
+     "end": 461.55
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 462.0,
+     "end": 466.0
+    },
+    {
+     "text": "**Heterozygous.**",
+     "start": 466.0,
+     "end": 467.07
+    },
+    {
+     "text": "Is genotype or phenotype the trait you can see?",
+     "start": 467.52,
+     "end": 470.28
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 470.73,
+     "end": 474.73
+    },
+    {
+     "text": "**Phenotype.**",
+     "start": 474.73,
+     "end": 475.48
+    },
+    {
+     "text": "Which condition has the chromosomes X, X, Y?",
+     "start": 475.93,
+     "end": 478.87
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 479.32,
+     "end": 483.32
+    },
+    {
+     "text": "**Klinefelter syndrome.**",
+     "start": 483.32,
+     "end": 484.58
+    }
+   ],
+   "end": 485.68
+  },
+  {
+   "lec": "After class",
+   "title": "Recap",
+   "img": null,
+   "terms": [
+    "46 vs 23",
+    "Alleles",
+    "Geno vs pheno",
+    "21 · X · XXY"
+   ],
+   "seg": "recap",
+   "start": 485.68,
+   "tstart": 485.68,
+   "tend": 486.28,
+   "lines": [
+    {
+     "text": "Body cells are diploid, 46 chromosomes. Gametes are haploid, 23.",
+     "start": 486.98,
+     "end": 492.16
+    },
+    {
+     "text": "Alleles are versions of a gene. Dominant shows with one copy, recessive only with two.",
+     "start": 492.61,
+     "end": 498.32
+    },
+    {
+     "text": "Genotype is the code. Phenotype is what shows.",
+     "start": 498.77,
+     "end": 501.91
+    },
+    {
+     "text": "Trisomy 21 is an extra chromosome 21. Turner is a single X. Klinefelter is X, X, Y.",
+     "start": 502.36,
+     "end": 510.2
+    },
+    {
+     "text": "That's the last new lecture. Monday is final review, and Tuesday is the cumulative final. Good luck.",
+     "start": 510.65,
+     "end": 517.04
+    }
+   ],
+   "end": 518.14
+  }
+ ],
+ "duration": 518.14,
+ "audio": "stories/p32.mp3"
+}
