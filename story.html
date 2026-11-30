@@ -51,6 +51,8 @@ a{color:var(--accent)}
 .segs button.done{background:var(--accent)}
 .segs button i{position:absolute;inset:0;width:0;background:var(--accent)}
 
+.tag.extra{color:#92400e;background:#fdf0d5}
+@media (prefers-color-scheme: dark){.tag.extra{color:#fcd34d;background:#3a2a0a}}
 .tag{display:inline-block;font-size:.8rem;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:3px 10px;border-radius:99px}
 .title{font-size:1.35rem;font-weight:750;letter-spacing:-.01em;margin:8px 0 10px;line-height:1.2;border-radius:10px;padding:2px 8px;margin-left:-8px;margin-right:-8px;transition:background .25s}
 .title.now{background:var(--accent-soft)}
@@ -87,12 +89,33 @@ a{color:var(--accent)}
 .zoom img{display:block;width:100%;min-height:100%;object-fit:contain;background:#fff}
 .zoom button{position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;background:rgba(0,0,0,.6);color:#fff;border:0;border-radius:99px;padding:8px 14px;font-weight:700}
 footer{margin-top:28px;font-size:.8rem;color:var(--muted)}
+.lines li.pause{font-style:italic;font-size:.95rem}
+.lines li.pause.now{background:none;font-weight:600;color:var(--accent)}
+.lines li .pr{display:block;font-size:.8rem;font-weight:500;color:var(--muted);margin-top:2px;letter-spacing:.01em}
+.lines li .pr span{font-weight:700;color:var(--ink)}
+.btn.locked{opacity:.65;cursor:default;border-style:dashed}
+.btn .when{display:inline-block;font-size:.75rem;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:1px 8px;border-radius:99px;margin-left:6px;vertical-align:1px}
+details.arch{margin-top:26px;border-top:1px solid var(--line);padding-top:6px}
+details.arch summary{cursor:pointer;font-weight:700;font-size:1.1rem;padding:10px 0;list-style:none}
+details.arch summary::-webkit-details-marker{display:none}
+details.arch summary::before{content:"▸ ";color:var(--accent)}
+details.arch[open] summary::before{content:"▾ "}
+.sheet{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;z-index:8}
+.sheet.show{display:block}
+.sheet .pane{position:absolute;left:0;right:0;bottom:0;max-height:78vh;overflow:auto;background:var(--card);border-radius:18px 18px 0 0;padding:16px 16px calc(20px + env(safe-area-inset-bottom))}
+.sheet .pane .in{max-width:640px;margin:0 auto}
+.sheet h3{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:16px 0 4px}
+.sheet button.ch{display:flex;justify-content:space-between;gap:12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:11px 2px}
+.sheet button.ch.cur{color:var(--accent);font-weight:700}
+.sheet button.ch small{color:var(--muted);font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
 <main id="app"></main>
+<div class="sheet" id="sheet"><div class="pane"><div class="in" id="sheetin"></div></div></div>
 <div class="zoom" id="zoom"><button id="zclose">Close ✕</button><img alt=""></div>
 <audio id="aud" preload="auto"></audio>
+<script src="tabs.js"></script>
 <script>
 const $ = id => document.getElementById(id);
 const app = $("app"), aud = $("aud");
@@ -114,34 +137,79 @@ const SPEEDS = [0.85, 1, 1.15, 1.3, 1.5];
 
 let S = null, LIST = null, sceneIdx = -1, lineIdx = -1;
 
+const todayISO = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0"); };
+const dayLabel = iso => {
+  const t = todayISO(), d = new Date(iso + "T12:00:00");
+  const tm = new Date(); tm.setDate(tm.getDate() + 1);
+  if (iso === t) return "Today";
+  if (d.toDateString() === tm.toDateString()) return "Tomorrow";
+  return d.toLocaleDateString("en-US", {weekday:"short", month:"numeric", day:"numeric"});
+};
+
 async function home(){
   aud.pause();
-  history.replaceState(null, "", location.pathname);
+  S = null;
+  history.replaceState(null, "", location.pathname + location.search);
   const list = LIST = await fetch("stories/index.json").then(r => r.json());
   const row = (s, primary) => {
     const pos = store.get(s.id);
     const resume = pos && pos.t > 5 ? ` · resume at ${fmt(pos.t)}` : "";
-    return `<button class="btn ${primary?"primary":""}" data-s="${esc(s.id)}">${esc(s.title)}<span class="sub">${esc(s.subtitle)} · ${fmt(s.duration)}${resume}</span></button>`;
+    const when = s.lecture_date ? `<span class="when">${esc(dayLabel(s.lecture_date))}</span>` : "";
+    return `<button class="btn ${primary?"primary":""}" data-s="${esc(s.id)}">${esc(s.title)}${when}<span class="sub">${esc(s.subtitle)} · ${fmt(s.duration)}${resume}</span></button>`;
   };
-  const threads = list.filter(s => s.group === "thread"), lectures = list.filter(s => s.group !== "thread");
-  const total = list.reduce((n, s) => n + s.duration, 0);
+  const pre = list.filter(s => s.group === "prebrief");
+  const out = pre.filter(s => APTabs.released(s)).sort((a,b) => b.num - a.num);
+  const locked = pre.filter(s => !APTabs.released(s)).sort((a,b) => Date.parse(a.release) - Date.parse(b.release))[0];
+  const t = todayISO();
+  const upcoming = out.filter(s => s.lecture_date >= t);
+  const past = out.filter(s => s.lecture_date < t);
+  const reviews = list.filter(s => s.group === "review" && APTabs.released(s));
+  const threads = list.filter(s => s.group === "thread"), lectures = list.filter(s => s.group === "lecture");
+  const firstHalf = threads.length + lectures.length, fhMin = Math.round([...threads, ...lectures].reduce((n, s) => n + s.duration, 0) / 60);
   app.innerHTML = `
-    <div class="topbar"><a class="linkbtn" href="./">‹ Quizzes</a></div>
-    <h1>Story Mode</h1>
-    <p class="muted">Listen and follow along. Narrated stories with the picture and key words on screen. ${list.length} stories, about ${Math.round(total/60)} minutes in all.</p>
-    ${threads.length ? `<h2>Connections</h2><p class="small muted">Follow one idea across many lectures.</p>${threads.map((s,i) => row(s, i===0)).join("")}` : ""}
-    ${lectures.length ? `<h2>Lecture by lecture</h2><p class="small muted">One story per lecture. Each plays straight into the next, so you can listen to all of them in a row.</p>${lectures.map(s => row(s, false)).join("")}` : ""}
+    <h1>Listen</h1>
+    <p class="muted">A short pre-brief for every A&amp;P lecture, based on the slides. Listen before class so the lecture feels like a review, then replay the quick check after.</p>
+    ${upcoming.length || locked ? `<h2>Before class</h2>` : ""}
+    ${upcoming.map((s, i) => row(s, i === upcoming.length - 1)).join("")}
+    ${locked ? `<div class="btn locked">${esc(locked.title)}<span class="when">${esc(dayLabel(locked.lecture_date))}</span><span class="sub">Unlocks ${esc(APTabs.unlockLabel(locked.release))}</span></div>` : ""}
+    ${reviews.length ? `<h2>Quiz reviews</h2>${reviews.map(s => row(s, false)).join("")}` : ""}
+    ${past.length ? `<h2>Earlier pre-briefs</h2><p class="small muted">Newest first. Each ends with a quick check for review.</p>${past.map(s => row(s, false)).join("")}` : ""}
+    ${firstHalf ? `<details class="arch"><summary>Midterm stories · Lectures 1–15</summary>
+      <p class="small muted">${firstHalf} narrated review stories, about ${fhMin} minutes. Useful again for the cumulative final.</p>
+      ${threads.length ? `<h2>Connections</h2><p class="small muted">Follow one idea across many lectures.</p>${threads.map(s => row(s, false)).join("")}` : ""}
+      ${lectures.length ? `<h2>Lecture by lecture</h2><p class="small muted">Each plays straight into the next.</p>${lectures.map(s => row(s, false)).join("")}` : ""}
+    </details>` : ""}
     <footer>Unofficial study aid based on NYIM A&amp;P lectures. Tip: it keeps playing with your screen locked.</footer>`;
   app.querySelectorAll("[data-s]").forEach(b => b.onclick = () => open(b.dataset.s));
+  APTabs.mount("listen");
 }
 
-async function open(id, autoplay){
-  if (!LIST) { try { LIST = await fetch("stories/index.json").then(r => r.json()); } catch(e) { LIST = []; } }
-  S = await fetch(`stories/${id}.json`).then(r => r.json());
-  history.replaceState(null, "", "#" + id);
-  sceneIdx = -1; lineIdx = -1;
+function lockedScreen(item){
+  APTabs.unmount();
   app.innerHTML = `
-    <div class="topbar"><button class="linkbtn" id="back">‹ Stories</button><span class="small muted" id="count"></span></div>
+    <div class="topbar"><button class="linkbtn" id="back">‹ Listen</button></div>
+    <h1>${esc(item.title)}</h1>
+    <p class="muted">This pre-brief unlocks ${esc(APTabs.unlockLabel(item.release))}, the morning before the lecture.</p>`;
+  $("back").onclick = home;
+}
+
+// sections for the contents sheet, in episode order
+const SECTION = {case:"Before class", map:"Before class", callback:"Before class", core:"Walkthrough",
+                 table:"Beyond the slides", ask:"Ask in class", check:"After class", recap:"After class"};
+
+async function open(id, autoplay){
+  const [sid, part] = id.split("/");
+  if (!LIST) { try { LIST = await fetch("stories/index.json").then(r => r.json()); } catch(e) { LIST = []; } }
+  const item = LIST.find(s => s.id === sid);
+  if (item && !APTabs.released(item)) return lockedScreen(item);
+  S = await fetch(`stories/${sid}.json`).then(r => r.json());
+  APTabs.unmount();
+  APTabs.markSeen(sid);
+  history.replaceState(null, "", location.pathname + location.search + "#" + sid);
+  sceneIdx = -1; lineIdx = -1;
+  const hasSegs = S.scenes.some(sc => sc.seg);
+  app.innerHTML = `
+    <div class="topbar"><button class="linkbtn" id="back">‹ Listen</button>${hasSegs ? `<button class="linkbtn" id="toc">Contents</button>` : ""}<span class="small muted" id="count"></span></div>
     <div class="segs" id="segs">${S.scenes.map((_,i) => `<button aria-label="Scene ${i+1}" data-i="${i}"><i></i></button>`).join("")}</div>
     <div id="scene"></div>
     <div class="bar"><div class="in">
@@ -169,9 +237,11 @@ async function open(id, autoplay){
   const seek = $("seek");
   seek.oninput = () => { $("cur").textContent = fmt(+seek.value); sync(+seek.value); };
   seek.onchange = () => jump(+seek.value);
+  if ($("toc")) $("toc").onclick = showContents;
   aud.src = S.audio;
-  const pos = store.get(id);
-  const startAt = pos && pos.t < S.duration - 3 ? pos.t : 0;
+  const pos = store.get(sid);
+  let startAt = pos && pos.t < S.duration - 3 ? pos.t : 0;
+  if (part) { const sc = S.scenes.find(x => x.seg === part); if (sc) startAt = sc.start; }
   pendingT = startAt;
   aud.addEventListener("loadedmetadata", () => { if (pendingT != null) { aud.currentTime = pendingT; pendingT = null; } }, {once:true});
   sync(startAt);
@@ -206,19 +276,22 @@ function drawScene(i){
   const visual = sc.img
     ? `<div class="visual"><img src="img/story/${esc(sc.img)}" alt="${esc(sc.title)}" id="pic"></div>`
     : `<div class="visual words">${sc.terms.map(t => `<span>${esc(t)}</span>`).join("")}</div>`;
+  const lineHTML = (l, k) => l.pause
+    ? `<li data-k="${k}" class="pause">⏸ ${esc(l.text)}</li>`
+    : `<li data-k="${k}">${md(l.text)}${(l.pron||[]).map(([w, r]) => `<span class="pr">${esc(w)} · <span>${esc(r)}</span></span>`).join("")}</li>`;
   $("scene").innerHTML = `
-    <span class="tag">${esc(sc.lec)}</span>
+    <span class="tag${sc.seg === "table" ? " extra" : ""}">${esc(sc.lec)}</span>
     <div class="title">${esc(sc.title)}</div>
     ${visual}
     ${sc.img ? `<div class="terms">${sc.terms.map(t => `<span>${esc(t)}</span>`).join("")}</div>` : ""}
-    <ul class="lines">${sc.lines.map((l,k) => `<li data-k="${k}">${md(l.text)}</li>`).join("")}</ul>`;
+    <ul class="lines">${sc.lines.map(lineHTML).join("")}</ul>`;
   $("scene").querySelectorAll("li").forEach(li => li.onclick = () => jump(sc.lines[+li.dataset.k].start));
   const pic = $("pic");
   if (pic) pic.onclick = () => { $("zoom").querySelector("img").src = pic.src; $("zoom").classList.add("show"); };
   $("count").textContent = `Scene ${i+1} of ${S.scenes.length}`;
   if ("mediaSession" in navigator) {
     navigator.mediaSession.metadata = new MediaMetadata({
-      title: sc.title, artist: S.title, album: "A&P Story Mode",
+      title: sc.title, artist: S.title, album: S.group === "prebrief" ? "A&P Pre-briefs" : "A&P Story Mode",
       artwork: [{src:"icon-512.png", sizes:"512x512", type:"image/png"}]
     });
   }
@@ -276,7 +349,7 @@ aud.addEventListener("ended", () => {
   if (!S) return;
   store.set(S.id, {t: 0});
   // continue into the next story in the same group
-  const same = (LIST || []).filter(s => s.group === S.group);
+  const same = (LIST || []).filter(s => s.group === S.group && APTabs.released(s));
   const k = same.findIndex(s => s.id === S.id);
   if (k >= 0 && k < same.length - 1) { store.set(same[k+1].id, {t: 0}); open(same[k+1].id, true); }
 });
@@ -295,6 +368,21 @@ function setupMediaSession(){
 }
 
 $("zclose").onclick = () => $("zoom").classList.remove("show");
+
+function showContents(){
+  let html = "", lastSec = null;
+  S.scenes.forEach((sc, i) => {
+    const sec = SECTION[sc.seg] || "";
+    if (sec !== lastSec) { html += `<h3>${esc(sec)}</h3>`; lastSec = sec; }
+    const slide = sc.slide ? ` · slide ${esc(sc.slide)}` : "";
+    html += `<button class="ch${i === sceneIdx ? " cur" : ""}" data-i="${i}"><span>${esc(sc.title)}</span><small>${fmt(sc.start)}${slide}</small></button>`;
+  });
+  $("sheetin").innerHTML = `<div class="topbar"><b>${esc(S.title)}</b><button class="linkbtn" id="sclose">Close</button></div>${html}`;
+  $("sheet").classList.add("show");
+  $("sclose").onclick = () => $("sheet").classList.remove("show");
+  $("sheetin").querySelectorAll(".ch").forEach(b => b.onclick = () => { jump(S.scenes[+b.dataset.i].start); $("sheet").classList.remove("show"); });
+}
+$("sheet").onclick = e => { if (e.target === $("sheet")) $("sheet").classList.remove("show"); };
 document.addEventListener("keydown", e => {
   if (!S || !$("pp")) return;
   if (e.code === "Space") { e.preventDefault(); $("pp").click(); }

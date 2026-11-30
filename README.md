@@ -19,7 +19,8 @@ Direct links: [Midterm](https://waynecast.github.io/ap-quiz/#mid) · [Quiz #4](h
 - **Flashcards:** every quiz has a deck (all cards, by lecture, or by topic). Tap to flip, then Got it or Again; "Again" cards come back at the end. Shuffle, reverse, and "only cards I haven't gotten yet" options. The skull and spine cards show the handout diagram.
 - **Review missed:** retry the questions you got wrong in each quiz. Progress is stored only in your own browser.
 - Each answer shows a short explanation and the lecture/slide it comes from.
-- **Story mode** (`story.html`): narrated review stories. The picture, key terms and words appear on screen while it reads, and it keeps playing with the screen locked. 20 stories (about 80 minutes): 5 cross-lecture *Connections* (Calcium's Journey, Connective Tissue Everywhere, Feedback Loops, Atom to Organism, Fueling the Body: ATP) and one story per lecture for Lectures 1–15. Lecture stories play straight into the next one.
+- **Home tabs**: *Today* (what's relevant right now: the next lecture's pre-brief, the after-class quick check, the next quiz, built from `schedule.json`), *Practice* (quizzes; first-half quizzes are folded away), *Listen* (`story.html`), *Lab* (`diagrams.html`). The tab bar and episode unlock logic live in `tabs.js`.
+- **Listen** (`story.html`): a narrated **pre-brief** for each A&P lecture from Lecture 17 on, based on the slides, unlocking at 6 AM the day before class. Each one opens with a client case, maps the lecture, calls back to earlier lectures, walks the deck in slide order (slide numbers on screen), adds a clearly marked *beyond the slides* massage segment, suggests questions for the professor, and ends with a spoken quick check and recap. Pronunciation guides appear under a term the first time it's said. The 20 midterm stories (5 *Connections* + Lectures 1–15) are kept under "Midterm stories". Deep links: `story.html#p17`, or `story.html#p17/check` to jump to the quick check. Add `?preview=1` to see episodes before they unlock (`?preview=0` to turn it off).
 - **Diagram Lab** (`diagrams.html`): the four midterm diagrams (pelvis, scapula, tibia/fibula, humerus). Study (tap dots), Find it (tap where a term is), Name it (pick the term for a lit-up spot), and Match the list (exam style: handout numbers plus the terminology list). Hotspot coordinates live in `tools/diagrams/diagram_coords.py`; `build_clean.py` paints the printed labels out of the handout images for Find it / Name it.
 - Add it to your phone's home screen to open it like an app. It also works offline after the first visit.
 
@@ -44,6 +45,9 @@ Generated questions (in `index.html`): Quiz #1 topics 4 (atomic mass/number) and
 
 Unofficial study aid made by a student. Not affiliated with or reviewed by NYIM.
 
-## Story mode
+## Listen / Story mode
+
+Pre-brief scripts are `stories/src/pNN.py` (group `prebrief`, with `release` and `lecture_date`). Scenes carry `seg` (case, map, callback, core, table, ask, check, recap) and `slide`; a line can be `{"pause": 4}` for the quick-check silence. `pron.py` holds IPA fixes for the narrator (`IPA`) and the on-screen guides (`RESPELL`). After narrating, run `python3 stories/src/check_pron.py stories/pNN.json`: Whisper transcribes the episode without any hints and flags medical terms it didn't hear as written.
+
 
 Each story is a Python script in `stories/src/` (`calcium.py`, `t_*.py` threads, `l01.py`–`l15.py` lectures) (scenes with a lecture tag, title, image, key terms and short lines). `stories/src/build_story.py` narrates every line with the Kokoro neural voice (`kokoro-onnx`), joins them into one MP3 and writes the JSON cue sheet the player uses to sync the captions. Images live in `img/story/`. Run `stories/src/publish.sh` to narrate new or edited scripts and rebuild `stories/index.json` (needs `kokoro-onnx` and the model in `~/.cache/kokoro`).

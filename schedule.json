@@ -1,0 +1,34 @@
+{
+ "note": "From the NYIM Term 209 program calendar. Quiz coverage follows the first-half pattern (each quiz covers the 3 lectures before it); confirm against each study guide.",
+ "lectures": [
+  {"n": 17, "date": "2026-12-01", "title": "Blood"},
+  {"n": 18, "date": "2026-12-03", "title": "The Heart"},
+  {"n": 19, "date": "2026-12-04", "title": "Conduction System & Cardiac Cycle"},
+  {"n": 20, "date": "2026-12-08", "title": "Heart Function"},
+  {"n": 21, "date": "2026-12-10", "title": "Blood Vessels & Circulation"},
+  {"n": 22, "date": "2026-12-11", "title": "Lymphatic & Immune Systems"},
+  {"n": 23, "date": "2026-12-15", "title": "Digestive System I"},
+  {"n": 24, "date": "2026-12-17", "title": "Digestive System II"},
+  {"n": 25, "date": "2026-12-18", "title": "Nutrition, Metabolism & Body Temperature"},
+  {"n": 26, "date": "2026-12-22", "title": "Respiratory System"},
+  {"n": 27, "date": "2027-01-05", "title": "Urinary System"},
+  {"n": 28, "date": "2027-01-07", "title": "Urine Formation & Acid–Base Balance"},
+  {"n": 29, "date": "2027-01-08", "title": "Male Reproductive System"},
+  {"n": 30, "date": "2027-01-12", "title": "Female Reproductive System"},
+  {"n": 31, "date": "2027-01-14", "title": "Pregnancy"},
+  {"n": 32, "date": "2027-01-15", "title": "Genetics"},
+  {"n": 33, "date": "2027-01-18", "title": "Final Exam Review"}
+ ],
+ "quizzes": [
+  {"n": 5, "id": "q5", "date": "2026-12-08", "lectures": "Lectures 17–19"},
+  {"n": 6, "id": "q6", "date": "2026-12-15", "lectures": "Lectures 20–22"},
+  {"n": 7, "id": "q7", "date": "2026-12-22", "lectures": "Lectures 23–25"},
+  {"n": 8, "id": "q8", "date": "2027-01-12", "lectures": "Lectures 26–29"},
+  {"n": 9, "id": "q9", "date": "2027-01-15", "lectures": "Lectures 30–31"},
+  {"n": 10, "id": "q10", "date": "2027-01-18", "lectures": "Lecture 32"}
+ ],
+ "breaks": [
+  {"from": "2026-12-24", "to": "2027-01-04", "label": "Winter break", "detail": "NYIM is closed Dec 24 – Jan 1. A&P picks up again Tue 1/5 with the urinary system."}
+ ],
+ "final": {"date": "2027-01-19", "lectures": "Lectures 1–32"}
+}

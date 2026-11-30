@@ -92,6 +92,7 @@ footer{margin-top:28px;font-size:.8rem;color:var(--muted)}
 </head>
 <body>
 <main id="app"></main>
+<script src="tabs.js"></script>
 <script>
 const $ = id => document.getElementById(id);
 const app = $("app");
@@ -102,7 +103,7 @@ const store = {
   set(k, v){ try { localStorage.setItem("apq-dg:" + k, JSON.stringify(v)); } catch(e){} }
 };
 let DG = [], byId = {};
-const render = html => { app.innerHTML = html; window.scrollTo(0, 0); };
+const render = html => { APTabs.unmount(); app.innerHTML = html; window.scrollTo(0, 0); };
 const setHash = h => history.replaceState(null, "", h ? "#" + h : location.pathname);
 const best = key => { const b = store.get("best:" + key); return b ? `Best: <b>${b}</b>` : "Not tried yet"; };
 const saveBest = (key, pct) => { const b = store.get("best:" + key); if (b == null || pct > parseInt(b)) store.set("best:" + key, pct + "%"); };
@@ -152,9 +153,8 @@ function pinHTML(d, it, i, cls = "", label = ""){
 function home(){
   setHash("");
   render(`
-    <div class="topbar"><a class="linkbtn" href="./">‹ Quizzes</a></div>
     <h1>Diagram Lab</h1>
-    <p class="muted">The four diagrams that can appear on the midterm. Learn where each structure is, then test yourself with the terminology list.</p>
+    <p class="muted">The four midterm diagrams, useful again for the final. Learn where each structure is, then test yourself with the terminology list.</p>
     <div class="grid">${DG.map(d => `<button class="dcard" data-d="${d.id}"><img src="${d.img}" alt=""><div>${esc(d.title)}<span>${d.items.length} terms</span></div></button>`).join("")}</div>
     <h2>All four together</h2>
     <button class="btn primary" id="mixfind">Find it: mixed<span class="sub">${DG.reduce((n, d) => n + d.items.length, 0)} terms from all four diagrams, shuffled · ${best("mix:find")}</span></button>
@@ -163,6 +163,7 @@ function home(){
   app.querySelectorAll("[data-d]").forEach(b => b.onclick = () => diagramHome(b.dataset.d));
   $("mixfind").onclick = () => findIt(null);
   $("mixname").onclick = () => nameIt(null);
+  APTabs.mount("lab");
 }
 
 function diagramHome(id){

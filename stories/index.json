@@ -1,5 +1,16 @@
 [
  {
+  "id": "p17",
+  "group": "prebrief",
+  "num": 17,
+  "title": "L17 · Blood",
+  "subtitle": "Plasma, red and white cells, platelets, blood types, clotting",
+  "lectures": "Lecture 17 · Tue 12/1",
+  "duration": 996.04,
+  "release": "2026-11-30T06:00:00-05:00",
+  "lecture_date": "2026-12-01"
+ },
+ {
   "id": "calcium",
   "group": "thread",
   "num": 1,
