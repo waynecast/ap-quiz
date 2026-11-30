@@ -1,0 +1,1004 @@
+{
+ "id": "p22",
+ "group": "prebrief",
+ "num": 22,
+ "title": "L22 · Lymphatic & Immune",
+ "subtitle": "Lymph vessels and organs, three lines of defense, T cells and B cells",
+ "lectures": "Lecture 22 · Fri 12/11",
+ "lecture_date": "2026-12-11",
+ "release": "2026-12-10T06:00:00-05:00",
+ "deck": "AP - 22 Lymphatic & Immune Systems.pptx",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "lec": "Before class",
+   "title": "A client on your table",
+   "img": null,
+   "terms": [
+    "Swollen arm",
+    "Lymph nodes removed",
+    "Lymphedema"
+   ],
+   "seg": "case",
+   "start": 0.4,
+   "tstart": 0.4,
+   "tend": 1.62,
+   "lines": [
+    {
+     "text": "Welcome to the pre-brief for Lecture 22: the lymphatic and immune systems.",
+     "start": 2.32,
+     "end": 6.95
+    },
+    {
+     "text": "Picture a client whose left arm is noticeably **swollen**. Years ago, she had **lymph nodes removed** from her armpit.",
+     "start": 7.4,
+     "end": 14.6
+    },
+    {
+     "text": "Tomorrow you'll learn the name for that swelling, **lymphedema**, and why removing nodes can cause it.",
+     "start": 15.05,
+     "end": 20.57,
+     "pron": [
+      [
+       "lymphedema",
+       "lim-fuh-DEE-muh"
+      ]
+     ]
+    },
+    {
+     "text": "You'll also see why massage strokes and breathing can help move lymph at all.",
+     "start": 21.02,
+     "end": 25.24
+    }
+   ],
+   "end": 26.34
+  },
+  {
+   "lec": "Today's map",
+   "title": "Today's map",
+   "img": null,
+   "terms": [
+    "Lymph",
+    "Vessels",
+    "Organs",
+    "Innate vs adaptive",
+    "Lines of defense"
+   ],
+   "seg": "map",
+   "slide": "2",
+   "start": 26.34,
+   "tstart": 26.34,
+   "tend": 27.18,
+   "lines": [
+    {
+     "text": "Two systems today. First, lymphatic.",
+     "start": 27.88,
+     "end": 30.35
+    },
+    {
+     "text": "What **lymph** is, the lymphatic **vessels**, and the lymphatic **organs**.",
+     "start": 30.8,
+     "end": 34.4
+    },
+    {
+     "text": "Then immune: **innate versus adaptive** immunity, and the three **lines of defense**.",
+     "start": 34.85,
+     "end": 39.76
+    },
+    {
+     "text": "It ends with T cells, B cells, and the four kinds of humoral immunity, like vaccines and breastfeeding.",
+     "start": 40.21,
+     "end": 46.78,
+     "pron": [
+      [
+       "humoral",
+       "HYOO-mer-ul"
+      ]
+     ]
+    }
+   ],
+   "end": 47.88
+  },
+  {
+   "lec": "Callbacks",
+   "title": "You already know this",
+   "img": null,
+   "terms": [
+    "L17 · White cells",
+    "L15 · Thymosin",
+    "L21 · Veins & capillaries",
+    "L6 · Skin"
+   ],
+   "seg": "callback",
+   "start": 47.88,
+   "tstart": 47.88,
+   "tend": 48.99,
+   "lines": [
+    {
+     "text": "Lots comes back today.",
+     "start": 49.69,
+     "end": 51.11
+    },
+    {
+     "text": "**Lecture 17**: the **white blood cells**. Neutrophils, eosinophils, basophils, lymphocytes, monocytes. Plus histamine, diapedesis, and chemotaxis. They're the immune system's cast.",
+     "start": 51.56,
+     "end": 64.22,
+     "pron": [
+      [
+       "neutrophil",
+       "NOO-truh-fil"
+      ],
+      [
+       "eosinophil",
+       "ee-uh-SIN-uh-fil"
+      ],
+      [
+       "basophil",
+       "BAY-suh-fil"
+      ],
+      [
+       "lymphocyte",
+       "LIM-fuh-site"
+      ],
+      [
+       "monocyte",
+       "MON-uh-site"
+      ],
+      [
+       "histamine",
+       "HIS-tuh-meen"
+      ],
+      [
+       "diapedesis",
+       "dy-uh-puh-DEE-sis"
+      ],
+      [
+       "chemotaxis",
+       "kee-moh-TAK-sis"
+      ]
+     ]
+    },
+    {
+     "text": "**Lecture 15**: the thymus and its hormone **thymosin**, which matures T cells.",
+     "start": 64.67,
+     "end": 69.65
+    },
+    {
+     "text": "**Lecture 21**: **capillaries** leak fluid into tissues, and **veins** use valves to move low-pressure blood. Lymph vessels work the same way.",
+     "start": 70.1,
+     "end": 78.87
+    },
+    {
+     "text": "**Lecture 6**: the **skin** as a barrier. It's the first line of defense.",
+     "start": 79.32,
+     "end": 83.37
+    }
+   ],
+   "end": 84.47
+  },
+  {
+   "lec": "L22 · Slide 4–7",
+   "title": "Lymph and why it exists",
+   "img": "L22_07.jpg",
+   "terms": [
+    "Lymph",
+    "~3 liters",
+    "Drainage",
+    "Defense"
+   ],
+   "seg": "core",
+   "slide": "4–7",
+   "start": 84.47,
+   "tstart": 84.47,
+   "tend": 85.96,
+   "lines": [
+    {
+     "text": "As blood passes through capillaries, fluid leaks out into the tissues. Some of it stays behind.",
+     "start": 86.66,
+     "end": 92.29
+    },
+    {
+     "text": "That extra interstitial fluid, about **3 liters** a day, gets picked up by lymphatic capillaries. Now it's called **lymph**.",
+     "start": 92.74,
+     "end": 100.21
+    },
+    {
+     "text": "Lymph is mostly water, with debris, pathogens, ions, and a little protein. It's similar to plasma.",
+     "start": 100.66,
+     "end": 107.18
+    },
+    {
+     "text": "The system has two jobs. **Drainage**: return lymph to the bloodstream to keep blood volume up.",
+     "start": 107.63,
+     "end": 113.44
+    },
+    {
+     "text": "And **defense**: lymphatic organs check and clean the lymph on the way.",
+     "start": 113.89,
+     "end": 117.75
+    }
+   ],
+   "end": 118.85
+  },
+  {
+   "lec": "L22 · Slide 8–10",
+   "title": "Lymphatic capillaries",
+   "img": "L22_10.jpg",
+   "terms": [
+    "One-way system",
+    "Blind-ended",
+    "Mini-valves",
+    "Muscles & breathing"
+   ],
+   "seg": "core",
+   "slide": "8–10",
+   "start": 118.85,
+   "tstart": 118.85,
+   "tend": 120.23,
+   "lines": [
+    {
+     "text": "Lymph vessels carry lymph toward the heart. They're thin walled, low pressure, and have valves. It's a **one-way system**.",
+     "start": 120.93,
+     "end": 127.92
+    },
+    {
+     "text": "There's no pump. Lymph is driven by **skeletal muscle contraction** and by pressure changes from **breathing**.",
+     "start": 128.37,
+     "end": 134.66
+    },
+    {
+     "text": "Lymphatic capillaries are the smallest. They sit between tissue cells and blood capillaries, and they're **blind-ended**, closed at one end.",
+     "start": 135.11,
+     "end": 143.09
+    },
+    {
+     "text": "Their endothelial cells overlap into **mini-valves**, flaps that let fluid in but not out. They're extremely permeable.",
+     "start": 143.54,
+     "end": 150.66
+    }
+   ],
+   "end": 151.76
+  },
+  {
+   "lec": "L22 · Slide 11–16",
+   "title": "Vessels, trunks, and ducts",
+   "img": "L22_16.jpg",
+   "terms": [
+    "Trunks",
+    "Right lymphatic duct",
+    "Thoracic duct",
+    "Cisterna chyli"
+   ],
+   "seg": "core",
+   "slide": "11–16",
+   "start": 151.76,
+   "tstart": 151.76,
+   "tend": 153.41,
+   "lines": [
+    {
+     "text": "Lymphatic vessels are larger and look like small veins, with all three tunics and valves. They often pass through lymph nodes.",
+     "start": 154.11,
+     "end": 161.89
+    },
+    {
+     "text": "**Trunks** drain specific regions: jugular, subclavian, bronchomediastinal, intestinal, and lumbar.",
+     "start": 162.34,
+     "end": 168.87,
+     "pron": [
+      [
+       "jugular",
+       "JUG-yoo-ler"
+      ],
+      [
+       "subclavian",
+       "sub-KLAY-vee-un"
+      ]
+     ]
+    },
+    {
+     "text": "**Ducts** are the largest. They empty into the junction of the internal jugular and subclavian veins.",
+     "start": 169.32,
+     "end": 175.27
+    },
+    {
+     "text": "Memory trick: they drain IN to the INternal jugular and subclavIaN veIN.",
+     "start": 175.72,
+     "end": 182.85,
+     "say": "Memory trick: they drain in, to the internal jugular and subclavian vein. Look for the letters I N on the slide."
+    },
+    {
+     "text": "The **right lymphatic duct** drains the right upper quadrant: right side of the head, neck, right arm, and right chest.",
+     "start": 183.3,
+     "end": 190.06
+    },
+    {
+     "text": "The **thoracic duct**, also called the left lymphatic duct, is the largest. It drains everything else: the left upper quadrant, the abdomen, and both legs.",
+     "start": 190.51,
+     "end": 200.28
+    },
+    {
+     "text": "Its base is the **cisterna chyli**, which collects lymph from the small intestine and both legs.",
+     "start": 200.73,
+     "end": 206.33,
+     "pron": [
+      [
+       "cisterna chyli",
+       "sis-TER-nuh KY-lee"
+      ]
+     ]
+    }
+   ],
+   "end": 207.43
+  },
+  {
+   "lec": "L22 · Slide 17",
+   "title": "Lymphedema",
+   "img": null,
+   "terms": [
+    "Lymphedema",
+    "Blockage"
+   ],
+   "seg": "core",
+   "slide": "17",
+   "start": 207.43,
+   "tstart": 207.43,
+   "tend": 208.26,
+   "lines": [
+    {
+     "text": "**Lymphedema** is fluid building up in tissue because lymph drainage is blocked.",
+     "start": 208.96,
+     "end": 213.82
+    },
+    {
+     "text": "The area swells and becomes painful.",
+     "start": 214.27,
+     "end": 216.28
+    },
+    {
+     "text": "That's our client from the opening: her drainage route through the armpit nodes was removed.",
+     "start": 216.73,
+     "end": 221.62
+    }
+   ],
+   "end": 222.72
+  },
+  {
+   "lec": "L22 · Slide 18–19",
+   "title": "Primary organs: marrow and thymus",
+   "img": null,
+   "terms": [
+    "Primary",
+    "Red bone marrow",
+    "Thymus"
+   ],
+   "seg": "core",
+   "slide": "18–19",
+   "start": 222.72,
+   "tstart": 222.72,
+   "tend": 225.08,
+   "lines": [
+    {
+     "text": "**Primary** lymphatic organs form and mature lymphocytes.",
+     "start": 225.78,
+     "end": 229.24
+    },
+    {
+     "text": "**Red bone marrow**, in spongy bone, makes all the formed elements, including white cells.",
+     "start": 229.69,
+     "end": 234.91
+    },
+    {
+     "text": "The **thymus** sits behind the sternum and turns to fat over time. It matures T cells and makes thymosin. Immature T cells in the cortex, mature ones in the medulla.",
+     "start": 235.36,
+     "end": 246.03
+    }
+   ],
+   "end": 247.13
+  },
+  {
+   "lec": "L22 · Slide 20–23",
+   "title": "Lymph nodes",
+   "img": "L22_23.jpg",
+   "terms": [
+    "Cervical",
+    "Axillary",
+    "Inguinal",
+    "Afferent in, efferent out"
+   ],
+   "seg": "core",
+   "slide": "20–23",
+   "start": 247.13,
+   "tstart": 247.13,
+   "tend": 248.02,
+   "lines": [
+    {
+     "text": "**Secondary** organs house immune cells and start immune responses.",
+     "start": 248.72,
+     "end": 252.56
+    },
+    {
+     "text": "**Lymph nodes** are small, bean-shaped, and wrapped in dense irregular connective tissue. They filter lymph.",
+     "start": 253.01,
+     "end": 259.38
+    },
+    {
+     "text": "They cluster at body creases: **cervical** in the neck, **axillary** in the armpit, **inguinal** in the groin.",
+     "start": 259.83,
+     "end": 265.72,
+     "pron": [
+      [
+       "axillary",
+       "AK-sih-lair-ee"
+      ],
+      [
+       "inguinal",
+       "ING-gwih-nul"
+      ]
+     ]
+    },
+    {
+     "text": "Inside, the cortex holds B cells, macrophages, and T cells. The medulla supports white cells.",
+     "start": 266.17,
+     "end": 272.72,
+     "pron": [
+      [
+       "macrophage",
+       "MAK-ruh-fayj"
+      ]
+     ]
+    },
+    {
+     "text": "Many **afferent** vessels bring lymph in. Usually one **efferent** vessel carries it out. Macrophage-lined sinuses clean it in between.",
+     "start": 273.17,
+     "end": 281.38
+    }
+   ],
+   "end": 282.48
+  },
+  {
+   "lec": "L22 · Slide 24–25",
+   "title": "The spleen",
+   "img": "L22_25.jpg",
+   "terms": [
+    "Filters blood",
+    "White pulp",
+    "Red pulp"
+   ],
+   "seg": "core",
+   "slide": "24–25",
+   "start": 282.48,
+   "tstart": 282.48,
+   "tend": 283.26,
+   "lines": [
+    {
+     "text": "The **spleen** is the largest lymphatic organ, in the upper left abdomen.",
+     "start": 283.96,
+     "end": 288.17
+    },
+    {
+     "text": "It **filters blood, not lymph**, and serves as a blood reservoir.",
+     "start": 288.62,
+     "end": 292.31
+    },
+    {
+     "text": "**White pulp** is T cells, B cells, and macrophages around a central artery.",
+     "start": 292.76,
+     "end": 297.73
+    },
+    {
+     "text": "**Red pulp** holds red cells, platelets, macrophages, and B cells in reticular connective tissue.",
+     "start": 298.18,
+     "end": 304.5
+    }
+   ],
+   "end": 305.6
+  },
+  {
+   "lec": "L22 · Slide 26–29",
+   "title": "Tonsils and MALT",
+   "img": "L22_27.jpg",
+   "terms": [
+    "Pharyngeal",
+    "Palatine",
+    "Lingual",
+    "Peyer's patches"
+   ],
+   "seg": "core",
+   "slide": "26–29",
+   "start": 305.6,
+   "tstart": 305.6,
+   "tend": 306.67,
+   "lines": [
+    {
+     "text": "**Tonsils** form a ring around the throat and mouth, catching what you inhale or swallow.",
+     "start": 307.37,
+     "end": 312.25
+    },
+    {
+     "text": "Three pairs: **pharyngeal**, also called adenoids, at the back of the nasal cavity; **palatine**, at the back corners of the mouth; and **lingual**, at the back of the tongue.",
+     "start": 312.7,
+     "end": 322.82,
+     "pron": [
+      [
+       "pharyngeal",
+       "fuh-RIN-jee-ul"
+      ],
+      [
+       "palatine",
+       "PAL-uh-tyne"
+      ]
+     ]
+    },
+    {
+     "text": "MALT stands for mucosa-associated lymphatic tissue. It guards the mucous membranes.",
+     "start": 323.27,
+     "end": 328.76,
+     "pron": [
+      [
+       "mucosa",
+       "myoo-KOH-suh"
+      ]
+     ]
+    },
+    {
+     "text": "Examples: **Peyer's patches** in the ileum, which destroy bacteria drifting back from the large intestine, and the appendix.",
+     "start": 329.21,
+     "end": 337.02,
+     "pron": [
+      [
+       "Peyer's",
+       "PY-erz"
+      ],
+      [
+       "ileum",
+       "IL-ee-um"
+      ]
+     ]
+    }
+   ],
+   "end": 338.12
+  },
+  {
+   "lec": "L22 · Slide 31–34",
+   "title": "Innate versus adaptive",
+   "img": "L22_33.jpg",
+   "terms": [
+    "Innate",
+    "Adaptive",
+    "Systemic vs local"
+   ],
+   "seg": "core",
+   "slide": "31–34",
+   "start": 338.12,
+   "tstart": 338.12,
+   "tend": 339.65,
+   "lines": [
+    {
+     "text": "The immune system has no organs of its own. It's cells, the white blood cells, housed in lymphatic structures.",
+     "start": 340.35,
+     "end": 347.26
+    },
+    {
+     "text": "**Innate** immunity is nonspecific, and you're born with it: skin, mucous membranes, cells like macrophages, and inflammation. That's the first and second lines of defense.",
+     "start": 347.71,
+     "end": 359.17
+    },
+    {
+     "text": "**Adaptive** immunity is specific and develops over time, using B cells and T cells. That's the third line.",
+     "start": 359.62,
+     "end": 366.29
+    },
+    {
+     "text": "A defense is **systemic** if it involves the whole body, and **local** if it's limited to one area.",
+     "start": 366.74,
+     "end": 372.51
+    }
+   ],
+   "end": 373.61
+  },
+  {
+   "lec": "L22 · Slide 35",
+   "title": "First line: barriers",
+   "img": null,
+   "terms": [
+    "Skin",
+    "Mucous membranes",
+    "Lysozyme"
+   ],
+   "seg": "core",
+   "slide": "35",
+   "start": 373.61,
+   "tstart": 373.61,
+   "tend": 375.2,
+   "lines": [
+    {
+     "text": "The first line is body membranes and their secretions.",
+     "start": 375.9,
+     "end": 379.15
+    },
+    {
+     "text": "**Skin** blocks most microbes. Sweat contains antimicrobial **lysozyme**, and skin oil keeps the skin's pH low.",
+     "start": 379.6,
+     "end": 387.2,
+     "pron": [
+      [
+       "lysozyme",
+       "LY-suh-zyme"
+      ]
+     ]
+    },
+    {
+     "text": "**Mucous membranes** guard the body's openings with sticky, antimicrobial mucus, in the respiratory, digestive, and urogenital tracts.",
+     "start": 387.65,
+     "end": 396.61
+    }
+   ],
+   "end": 397.71
+  },
+  {
+   "lec": "L22 · Slide 36",
+   "title": "Second line: nonspecific cells",
+   "img": null,
+   "terms": [
+    "Neutrophils",
+    "Macrophages",
+    "Eosinophils",
+    "NK cells"
+   ],
+   "seg": "core",
+   "slide": "36",
+   "start": 397.71,
+   "tstart": 397.71,
+   "tend": 399.78,
+   "lines": [
+    {
+     "text": "The second line kicks in when a barrier is broken.",
+     "start": 400.48,
+     "end": 403.19
+    },
+    {
+     "text": "Phagocytes engulf and digest invaders. **Neutrophils** target bacteria and fungi. **Eosinophils** target parasitic worms.",
+     "start": 403.64,
+     "end": 411.89
+    },
+    {
+     "text": "**Macrophages** are the bridge to adaptive immunity: they present antigens to lymphocytes.",
+     "start": 412.34,
+     "end": 417.72
+    },
+    {
+     "text": "**Natural killer cells** patrol for virus-infected cells and tumor cells, and trigger them to self-destruct.",
+     "start": 418.17,
+     "end": 424.54
+    },
+    {
+     "text": "Memory trick: neutrophils kill any bacteria. Macrophages kill many invaders.",
+     "start": 424.99,
+     "end": 430.29
+    }
+   ],
+   "end": 431.39
+  },
+  {
+   "lec": "L22 · Slide 37–38",
+   "title": "Second line: inflammation",
+   "img": null,
+   "terms": [
+    "Redness",
+    "Heat",
+    "Swelling",
+    "Pain",
+    "Loss of function"
+   ],
+   "seg": "core",
+   "slide": "37–38",
+   "start": 431.39,
+   "tstart": 431.39,
+   "tend": 433.21,
+   "lines": [
+    {
+     "text": "**Inflammation** is an immediate, local, nonspecific response to any trauma. It lasts no longer than 8 to 10 days.",
+     "start": 433.91,
+     "end": 441.7
+    },
+    {
+     "text": "It clears infection and debris and sets the stage for repair.",
+     "start": 442.15,
+     "end": 445.81
+    },
+    {
+     "text": "The cardinal signs: **redness**, **heat**, **swelling**, and **pain**, plus **loss of function**.",
+     "start": 446.26,
+     "end": 450.97
+    },
+    {
+     "text": "Histamine causes the first three. Kinins cause the pain. Swelling and pain together cause the loss of function.",
+     "start": 451.42,
+     "end": 458.26
+    },
+    {
+     "text": "The steps: chemicals are released, vessels dilate and get leaky, white cells stick and squeeze out by diapedesis, and plasma proteins pour in.",
+     "start": 458.71,
+     "end": 468.45
+    }
+   ],
+   "end": 469.55
+  },
+  {
+   "lec": "L22 · Slide 39–41",
+   "title": "Third line: T cells",
+   "img": "L22_40.jpg",
+   "terms": [
+    "Memory",
+    "Cell-mediated",
+    "Helper",
+    "Cytotoxic",
+    "Regulatory"
+   ],
+   "seg": "core",
+   "slide": "39–41",
+   "start": 469.55,
+   "tstart": 469.55,
+   "tend": 471.06,
+   "lines": [
+    {
+     "text": "The third line uses only T cells and B cells, it targets specific invaders, and it has **memory**.",
+     "start": 471.76,
+     "end": 478.17
+    },
+    {
+     "text": "**Cell-mediated** immunity uses T cells, usually against infected cells.",
+     "start": 478.62,
+     "end": 483.38
+    },
+    {
+     "text": "**Helper** T cells coordinate everything, starting both cell-mediated and humoral responses.",
+     "start": 483.83,
+     "end": 489.5
+    },
+    {
+     "text": "**Cytotoxic** T cells release chemicals that destroy cells.",
+     "start": 489.95,
+     "end": 493.68,
+     "pron": [
+      [
+       "cytotoxic",
+       "sy-toh-TOK-sik"
+      ]
+     ]
+    },
+    {
+     "text": "**Memory** T cells respond faster the next time. **Regulatory** T cells shut the response down when it's no longer needed.",
+     "start": 494.13,
+     "end": 502.07
+    }
+   ],
+   "end": 503.17
+  },
+  {
+   "lec": "L22 · Slide 42–44",
+   "title": "Third line: B cells and humoral immunity",
+   "img": null,
+   "terms": [
+    "Plasma cells",
+    "Active",
+    "Passive",
+    "Natural vs artificial"
+   ],
+   "seg": "core",
+   "slide": "42–44",
+   "start": 503.17,
+   "tstart": 503.17,
+   "tend": 505.87,
+   "lines": [
+    {
+     "text": "**Humoral** immunity, also called antibody-mediated, uses B cells, usually against antigens outside cells.",
+     "start": 506.57,
+     "end": 514.01
+    },
+    {
+     "text": "B cells become **plasma cells**, which make antibodies, and memory B cells, which live a long time.",
+     "start": 514.46,
+     "end": 520.51
+    },
+    {
+     "text": "**Active** immunity: your own body makes the antibodies. Natural active means you got sick. Artificial active means a vaccine.",
+     "start": 520.96,
+     "end": 529.12
+    },
+    {
+     "text": "**Passive** immunity: you receive someone else's antibodies, and no memory cells form.",
+     "start": 529.57,
+     "end": 534.64
+    },
+    {
+     "text": "Natural passive is mother to baby, across the placenta or through breast milk. Artificial passive is antivenom or antiserum.",
+     "start": 535.09,
+     "end": 543.5
+    }
+   ],
+   "end": 544.6
+  },
+  {
+   "lec": "Beyond the slides",
+   "title": "On the table",
+   "img": null,
+   "terms": [
+    "Toward the nodes",
+    "Lymphedema",
+    "Inflammation"
+   ],
+   "seg": "table",
+   "start": 544.6,
+   "tstart": 544.6,
+   "tend": 545.35,
+   "lines": [
+    {
+     "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
+     "start": 546.05,
+     "end": 551.99
+    },
+    {
+     "text": "Lymph has no pump. Muscles and breathing move it, which is one reason massage and deep breathing can help circulation.",
+     "start": 552.44,
+     "end": 559.99
+    },
+    {
+     "text": "Lymph nodes are on MA1's endangerment list. Light pressure in the neck, armpit, and groin.",
+     "start": 560.44,
+     "end": 566.61
+    },
+    {
+     "text": "Lymphedema needs special training and a doctor's input. Don't improvise heavy work on a swollen limb. And the NYIM clinic doesn't treat clients with active cancer, especially lymph cancer.",
+     "start": 567.06,
+     "end": 579.86
+    },
+    {
+     "text": "Finally, the cardinal signs of inflammation are the heat, redness, and swelling in MA1's Big 3. Acute inflammation means work around it, not on it.",
+     "start": 580.31,
+     "end": 590.66
+    }
+   ],
+   "end": 591.76
+  },
+  {
+   "lec": "After class",
+   "title": "Quick check",
+   "img": null,
+   "terms": [
+    "5 questions"
+   ],
+   "seg": "check",
+   "start": 591.76,
+   "tstart": 591.76,
+   "tend": 592.45,
+   "lines": [
+    {
+     "text": "Quick check. Answer out loud or in your head before the answer plays.",
+     "start": 593.15,
+     "end": 596.99
+    },
+    {
+     "text": "What two things move lymph through the vessels?",
+     "start": 597.44,
+     "end": 599.64
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 600.09,
+     "end": 604.09
+    },
+    {
+     "text": "**Skeletal muscle contraction and breathing.**",
+     "start": 604.09,
+     "end": 606.45
+    },
+    {
+     "text": "Which duct drains both legs and the abdomen?",
+     "start": 606.9,
+     "end": 609.32
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 609.77,
+     "end": 613.77
+    },
+    {
+     "text": "**The thoracic duct.**",
+     "start": 613.77,
+     "end": 614.94
+    },
+    {
+     "text": "What does the spleen filter?",
+     "start": 615.39,
+     "end": 616.77
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 617.22,
+     "end": 621.22
+    },
+    {
+     "text": "**Blood**, not lymph.",
+     "start": 621.22,
+     "end": 622.27
+    },
+    {
+     "text": "Name the cardinal signs of inflammation.",
+     "start": 622.72,
+     "end": 625.02
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 5.0,
+     "start": 625.47,
+     "end": 630.47
+    },
+    {
+     "text": "**Redness, heat, swelling, pain**, and loss of function.",
+     "start": 630.47,
+     "end": 633.65
+    },
+    {
+     "text": "A vaccine gives which type of immunity?",
+     "start": 634.1,
+     "end": 636.21
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 636.66,
+     "end": 640.66
+    },
+    {
+     "text": "**Artificial active immunity.**",
+     "start": 640.66,
+     "end": 642.31
+    }
+   ],
+   "end": 643.41
+  },
+  {
+   "lec": "After class",
+   "title": "Recap",
+   "img": null,
+   "terms": [
+    "Drain",
+    "Filter",
+    "Three lines"
+   ],
+   "seg": "recap",
+   "start": 643.41,
+   "tstart": 643.41,
+   "tend": 644.02,
+   "lines": [
+    {
+     "text": "The lymphatic system drains extra tissue fluid back to the blood, through one-way vessels into two ducts.",
+     "start": 644.72,
+     "end": 651.13
+    },
+    {
+     "text": "Its organs make, mature, and house immune cells, and filter lymph and blood.",
+     "start": 651.58,
+     "end": 656.1
+    },
+    {
+     "text": "Immunity has three lines: barriers, nonspecific cells and inflammation, then specific T cells and B cells with memory.",
+     "start": 656.55,
+     "end": 664.7
+    },
+    {
+     "text": "Next lecture, on Tuesday: the digestive system. And Quiz 6 that same day, on Lectures 20 to 22.",
+     "start": 665.15,
+     "end": 672.39
+    }
+   ],
+   "end": 673.49
+  }
+ ],
+ "duration": 673.49,
+ "audio": "stories/p22.mp3"
+}
