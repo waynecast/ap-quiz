@@ -1,0 +1,894 @@
+{
+ "id": "p20",
+ "group": "prebrief",
+ "num": 20,
+ "title": "L20 · Heart Function",
+ "subtitle": "Cardiac output, pulse, blood pressure and how it's regulated, shock",
+ "lectures": "Lecture 20 · Tue 12/8",
+ "lecture_date": "2026-12-08",
+ "release": "2026-12-07T06:00:00-05:00",
+ "deck": "AP - 20 Heart Function.pptx",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "lec": "Before class",
+   "title": "A client on your table",
+   "img": null,
+   "terms": [
+    "Sits up fast",
+    "Dizzy",
+    "Blood pressure"
+   ],
+   "seg": "case",
+   "start": 0.4,
+   "tstart": 0.4,
+   "tend": 1.62,
+   "lines": [
+    {
+     "text": "Welcome to the pre-brief for Lecture 20: heart function.",
+     "start": 2.32,
+     "end": 5.64
+    },
+    {
+     "text": "Picture the end of a relaxing hour. Your client **sits up fast**, then grabs the table edge. She feels **dizzy** and light-headed.",
+     "start": 6.09,
+     "end": 13.76
+    },
+    {
+     "text": "Tomorrow you'll learn the name for that, and the reflex that's supposed to prevent it.",
+     "start": 14.21,
+     "end": 18.55
+    },
+    {
+     "text": "It's all about **blood pressure**, which you already measure at every intake.",
+     "start": 19.0,
+     "end": 22.67
+    }
+   ],
+   "end": 23.77
+  },
+  {
+   "lec": "Today's map",
+   "title": "Today's map",
+   "img": null,
+   "terms": [
+    "Cardiac output",
+    "Pulse",
+    "Blood pressure",
+    "Regulation",
+    "Shock"
+   ],
+   "seg": "map",
+   "slide": "2",
+   "start": 23.77,
+   "tstart": 23.77,
+   "tend": 24.62,
+   "lines": [
+    {
+     "text": "Here's the order your professor will follow.",
+     "start": 25.32,
+     "end": 27.34
+    },
+    {
+     "text": "**Cardiac output**, and the two things that set it: heart rate and stroke volume.",
+     "start": 27.79,
+     "end": 32.38
+    },
+    {
+     "text": "**Pulse** and **blood pressure**, including normal numbers.",
+     "start": 32.83,
+     "end": 35.75
+    },
+    {
+     "text": "The three things that set blood pressure, and how nerves and hormones **regulate** it.",
+     "start": 36.2,
+     "end": 40.64
+    },
+    {
+     "text": "And the four types of **shock**.",
+     "start": 41.09,
+     "end": 42.5
+    },
+    {
+     "text": "This lecture has lots of up-and-down arrows. The good news: almost all of them are direct relationships. More of one thing means more of the next.",
+     "start": 42.95,
+     "end": 52.28
+    }
+   ],
+   "end": 53.38
+  },
+  {
+   "lec": "Callbacks",
+   "title": "You already know this",
+   "img": null,
+   "terms": [
+    "L14 · Sympathetic",
+    "L15 · EPI, ADH, aldosterone",
+    "L17 · Viscosity",
+    "L19 · Heart rate"
+   ],
+   "seg": "callback",
+   "start": 53.38,
+   "tstart": 53.38,
+   "tend": 54.49,
+   "lines": [
+    {
+     "text": "Four ideas come back today.",
+     "start": 55.19,
+     "end": 56.8
+    },
+    {
+     "text": "**Lecture 14**: the autonomic nervous system. **Sympathetic** is fight or flight. Parasympathetic is rest and digest.",
+     "start": 57.25,
+     "end": 65.16
+    },
+    {
+     "text": "**Lecture 15**: hormones. Epinephrine from the adrenal medulla, ADH from the posterior pituitary, aldosterone from the adrenal cortex. All three come back to raise blood pressure.",
+     "start": 65.61,
+     "end": 78.34,
+     "pron": [
+      [
+       "aldosterone",
+       "al-DOS-ter-ohn"
+      ]
+     ]
+    },
+    {
+     "text": "**Lecture 17**: blood is about five times more **viscous** than water. Thickness matters for pressure.",
+     "start": 78.79,
+     "end": 85.08
+    },
+    {
+     "text": "**Lecture 19**: normal **heart rate**, set by the SA node.",
+     "start": 85.53,
+     "end": 89.23
+    }
+   ],
+   "end": 90.33
+  },
+  {
+   "lec": "L20 · Slide 4–6",
+   "title": "Cardiac output",
+   "img": null,
+   "terms": [
+    "CO = HR × SV",
+    "75 beats/min",
+    "70 mL/beat"
+   ],
+   "seg": "core",
+   "slide": "4–6",
+   "start": 90.33,
+   "tstart": 90.33,
+   "tend": 91.47,
+   "lines": [
+    {
+     "text": "**Cardiac output** is the amount of blood the heart pumps in one minute. It measures how well the system moves blood.",
+     "start": 92.17,
+     "end": 99.0
+    },
+    {
+     "text": "The formula: **CO = HR × SV**. Cardiac output equals heart rate times stroke volume.",
+     "start": 99.45,
+     "end": 103.82,
+     "say": "The formula: cardiac output equals heart rate times stroke volume."
+    },
+    {
+     "text": "Heart rate is beats per minute. The average resting rate is **75 beats a minute**.",
+     "start": 104.27,
+     "end": 109.25
+    },
+    {
+     "text": "Stroke volume is the blood one ventricle ejects per beat. The average is **70 milliliters per beat**.",
+     "start": 109.7,
+     "end": 115.98
+    },
+    {
+     "text": "So the body changes cardiac output by changing either one.",
+     "start": 116.43,
+     "end": 120.12
+    }
+   ],
+   "end": 121.22
+  },
+  {
+   "lec": "L20 · Slide 7",
+   "title": "What changes heart rate",
+   "img": null,
+   "terms": [
+    "Autonomic NS",
+    "Hormones",
+    "Physical factors"
+   ],
+   "seg": "core",
+   "slide": "7",
+   "start": 121.22,
+   "tstart": 121.22,
+   "tend": 122.58,
+   "lines": [
+    {
+     "text": "Heart rate is influenced by the **autonomic nervous system**: sympathetic speeds it up, parasympathetic slows it down.",
+     "start": 123.28,
+     "end": 130.33
+    },
+    {
+     "text": "By **hormones**: epinephrine, norepinephrine, and thyroid hormone.",
+     "start": 130.78,
+     "end": 134.95
+    },
+    {
+     "text": "And by **physical factors**: age, gender, and exercise.",
+     "start": 135.4,
+     "end": 138.94
+    }
+   ],
+   "end": 140.04
+  },
+  {
+   "lec": "L20 · Slide 8–10",
+   "title": "Stroke volume and venous return",
+   "img": null,
+   "terms": [
+    "Venous return",
+    "Starling's law",
+    "Time to fill"
+   ],
+   "seg": "core",
+   "slide": "8–10",
+   "start": 140.04,
+   "tstart": 140.04,
+   "tend": 141.87,
+   "lines": [
+    {
+     "text": "Stroke volume depends on how much blood fills the chamber. Three factors: venous return, inotropic agents, and afterload.",
+     "start": 142.57,
+     "end": 150.77,
+     "pron": [
+      [
+       "inotropic",
+       "in-uh-TROH-pik"
+      ]
+     ]
+    },
+    {
+     "text": "**Venous return** is the blood coming back to the heart through the great veins. More venous return, more stroke volume.",
+     "start": 151.22,
+     "end": 158.1
+    },
+    {
+     "text": "That's **Starling's law**: the more a muscle fiber is stretched, the more tension it develops. A fuller ventricle squeezes harder.",
+     "start": 158.55,
+     "end": 165.75
+    },
+    {
+     "text": "Exercise increases venous return, because skeletal muscles squeeze the veins.",
+     "start": 166.2,
+     "end": 171.12
+    },
+    {
+     "text": "A slow heart rate also increases it, because there's more **time to fill**.",
+     "start": 171.57,
+     "end": 175.74
+    },
+    {
+     "text": "Severe blood loss decreases venous return. So does a very fast heart rate, because there's less time to fill.",
+     "start": 176.19,
+     "end": 182.95
+    }
+   ],
+   "end": 184.05
+  },
+  {
+   "lec": "L20 · Slide 11–13",
+   "title": "Inotropic agents and afterload",
+   "img": "L20_13.jpg",
+   "terms": [
+    "Inotropic agents",
+    "Calcium",
+    "Afterload"
+   ],
+   "seg": "core",
+   "slide": "11–13",
+   "start": 184.05,
+   "tstart": 184.05,
+   "tend": 185.95,
+   "lines": [
+    {
+     "text": "**Inotropic agents** change how strongly muscle fibers contract, usually by changing **calcium** levels. Epinephrine, thyroid hormone, and some drugs.",
+     "start": 186.65,
+     "end": 196.58
+    },
+    {
+     "text": "**Afterload** is the resistance in the arteries that the ventricle has to push against.",
+     "start": 197.03,
+     "end": 201.8
+    },
+    {
+     "text": "This is the one inverse relationship: more afterload, less stroke volume.",
+     "start": 202.25,
+     "end": 206.81
+    }
+   ],
+   "end": 207.91
+  },
+  {
+   "lec": "L20 · Slide 15–17",
+   "title": "Pulse",
+   "img": "L20_17.jpg",
+   "terms": [
+    "Pressure wave",
+    "Pulse = heart rate",
+    "Pulse points"
+   ],
+   "seg": "core",
+   "slide": "15–17",
+   "start": 207.91,
+   "tstart": 207.91,
+   "tend": 208.47,
+   "lines": [
+    {
+     "text": "Pulse and blood pressure are vital signs of how well the system works.",
+     "start": 209.17,
+     "end": 213.32
+    },
+    {
+     "text": "A **pulse** is a **pressure wave** from an artery expanding and recoiling, traveling down the arterial system.",
+     "start": 213.77,
+     "end": 219.92
+    },
+    {
+     "text": "**Pulse rate equals heart rate**, on average 70 to 75 beats a minute. Activity, posture, and emotions change it.",
+     "start": 220.37,
+     "end": 228.37
+    },
+    {
+     "text": "**Pulse points** are places where you can press an artery against firm tissue to count it.",
+     "start": 228.82,
+     "end": 233.51
+    }
+   ],
+   "end": 234.61
+  },
+  {
+   "lec": "L20 · Slide 18–19",
+   "title": "Blood pressure: Saints Over Devils",
+   "img": null,
+   "terms": [
+    "120/80",
+    "Systolic",
+    "Diastolic"
+   ],
+   "seg": "core",
+   "slide": "18–19",
+   "start": 234.61,
+   "tstart": 234.61,
+   "tend": 236.62,
+   "lines": [
+    {
+     "text": "**Blood pressure** is the force blood exerts on the inner walls of the vessels. Pressure is high in arteries and low in veins, and that gradient drives blood forward.",
+     "start": 237.32,
+     "end": 247.46
+    },
+    {
+     "text": "Normal average is **120 over 80**, measured in millimeters of mercury. Always read it in even numbers.",
+     "start": 247.91,
+     "end": 255.42
+    },
+    {
+     "text": "Memory trick: **Saints Over Devils**. Systolic over diastolic.",
+     "start": 255.87,
+     "end": 260.07
+    },
+    {
+     "text": "**Systolic**, the top number, is arterial pressure at peak ventricular contraction. Normal range 110 to 140.",
+     "start": 260.52,
+     "end": 269.16
+    },
+    {
+     "text": "**Diastolic**, the bottom number, is pressure when the ventricles relax and fill. Normal range 70 to 80.",
+     "start": 269.61,
+     "end": 276.59
+    }
+   ],
+   "end": 277.69
+  },
+  {
+   "lec": "L20 · Slide 20–21",
+   "title": "High, low, and postural drops",
+   "img": null,
+   "terms": [
+    "Hypertension",
+    "Hypotension",
+    "Orthostatic hypotension"
+   ],
+   "seg": "core",
+   "slide": "20–21",
+   "start": 277.69,
+   "tstart": 277.69,
+   "tend": 279.65,
+   "lines": [
+    {
+     "text": "**Hypertension** is chronic high blood pressure: systolic over 140, diastolic over 90.",
+     "start": 280.35,
+     "end": 287.03
+    },
+    {
+     "text": "**Hypotension** is chronic low blood pressure: systolic under 90, diastolic under 60.",
+     "start": 287.48,
+     "end": 293.6
+    },
+    {
+     "text": "**Orthostatic hypotension**, also called postural hypotension, is a drop in pressure when someone suddenly changes position.",
+     "start": 294.05,
+     "end": 302.49,
+     "pron": [
+      [
+       "orthostatic",
+       "or-thoh-STAT-ik"
+      ]
+     ]
+    },
+    {
+     "text": "The signs: dizziness, light-headedness, fainting. That's our client from the opening.",
+     "start": 302.94,
+     "end": 307.82
+    }
+   ],
+   "end": 308.92
+  },
+  {
+   "lec": "L20 · Slide 22–24",
+   "title": "Three things set blood pressure",
+   "img": null,
+   "terms": [
+    "BP = CO × PR",
+    "Blood volume",
+    "Cardiac output"
+   ],
+   "seg": "core",
+   "slide": "22–24",
+   "start": 308.92,
+   "tstart": 308.92,
+   "tend": 310.5,
+   "lines": [
+    {
+     "text": "The second formula: **BP = CO × PR**. Blood pressure equals cardiac output times peripheral resistance. Blood volume matters too.",
+     "start": 311.2,
+     "end": 318.51,
+     "say": "The second formula: blood pressure equals cardiac output times peripheral resistance. Blood volume matters too."
+    },
+    {
+     "text": "**Blood volume**: more volume, higher pressure. Water intake adds volume. Sweat, urine, and bleeding remove it.",
+     "start": 318.96,
+     "end": 326.03
+    },
+    {
+     "text": "**Cardiac output**: a faster heart rate or bigger stroke volume raises output, which raises pressure.",
+     "start": 326.48,
+     "end": 332.94
+    }
+   ],
+   "end": 334.04
+  },
+  {
+   "lec": "L20 · Slide 25–28",
+   "title": "Peripheral resistance: the DEViL",
+   "img": null,
+   "terms": [
+    "Diameter",
+    "Elasticity",
+    "Viscosity",
+    "Length"
+   ],
+   "seg": "core",
+   "slide": "25–28",
+   "start": 334.04,
+   "tstart": 334.04,
+   "tend": 336.66,
+   "lines": [
+    {
+     "text": "**Peripheral resistance** is the friction blood meets as it flows through the vessels. More resistance, higher pressure.",
+     "start": 337.36,
+     "end": 344.09
+    },
+    {
+     "text": "Four factors. Memory trick: **the DEViL**. **Diameter**, **Elasticity**, **Viscosity**, **Length**.",
+     "start": 344.54,
+     "end": 350.62
+    },
+    {
+     "text": "Elasticity is the one that flips: stiffer, less elastic vessels raise resistance and pressure.",
+     "start": 351.07,
+     "end": 357.08
+    },
+    {
+     "text": "Thicker blood, higher pressure. Longer vessels, higher pressure.",
+     "start": 357.53,
+     "end": 360.96
+    },
+    {
+     "text": "Diameter is the major way the body controls resistance. Vasoconstriction narrows vessels and raises pressure. Vasodilation widens them and lowers it.",
+     "start": 361.41,
+     "end": 371.65
+    }
+   ],
+   "end": 372.75
+  },
+  {
+   "lec": "L20 · Slide 30–34",
+   "title": "The vasomotor center and its sensors",
+   "img": null,
+   "terms": [
+    "Vasomotor center",
+    "Baroreceptors",
+    "Chemoreceptors"
+   ],
+   "seg": "core",
+   "slide": "30–34",
+   "start": 372.75,
+   "tstart": 372.75,
+   "tend": 374.93,
+   "lines": [
+    {
+     "text": "The **vasomotor center** is part of the medulla oblongata. Turned on, it constricts vessels and raises pressure. Turned off, vessels relax and pressure falls.",
+     "start": 375.63,
+     "end": 386.23,
+     "pron": [
+      [
+       "vasomotor",
+       "vay-zoh-MOH-ter"
+      ]
+     ]
+    },
+    {
+     "text": "Two kinds of sensors control it.",
+     "start": 386.68,
+     "end": 388.46
+    },
+    {
+     "text": "**Baroreceptors** sense stretch in the vessel wall. The main ones are in the aortic arch and the carotid sinus. They handle sudden, short-term changes.",
+     "start": 388.91,
+     "end": 398.53,
+     "pron": [
+      [
+       "baroreceptor",
+       "bair-oh-ree-SEP-ter"
+      ]
+     ]
+    },
+    {
+     "text": "Pressure drops, the wall stretches less, the vasomotor center turns on, vessels constrict, and pressure comes back up. That's negative feedback.",
+     "start": 398.98,
+     "end": 408.15
+    },
+    {
+     "text": "**Chemoreceptors** in the aortic bodies and carotid body sense carbon dioxide, pH, and oxygen. High carbon dioxide, low pH, or very low oxygen turns the vasomotor center on too.",
+     "start": 408.6,
+     "end": 422.94,
+     "pron": [
+      [
+       "chemoreceptor",
+       "kee-moh-ree-SEP-ter"
+      ]
+     ]
+    },
+    {
+     "text": "Standing up suddenly, bleeding, severe dehydration, and exercise all switch it on.",
+     "start": 423.39,
+     "end": 428.88
+    }
+   ],
+   "end": 429.98
+  },
+  {
+   "lec": "L20 · Slide 35–40",
+   "title": "Four hormones",
+   "img": "L20_40.jpg",
+   "terms": [
+    "Epinephrine",
+    "ADH",
+    "Aldosterone",
+    "ANF"
+   ],
+   "seg": "core",
+   "slide": "35–40",
+   "start": 429.98,
+   "tstart": 429.98,
+   "tend": 430.92,
+   "lines": [
+    {
+     "text": "Four hormones regulate blood pressure. Three raise it, one lowers it.",
+     "start": 431.62,
+     "end": 435.84
+    },
+    {
+     "text": "**Epinephrine** from the adrenal medulla constricts vessels body-wide and speeds the heart.",
+     "start": 436.29,
+     "end": 441.76
+    },
+    {
+     "text": "**ADH** from the posterior pituitary makes the kidneys retain water, adding blood volume. In high amounts, as vasopressin, it also constricts vessels.",
+     "start": 442.21,
+     "end": 453.67,
+     "say": "Antidiuretic hormone from the posterior pituitary makes the kidneys retain water, adding blood volume. In high amounts, as vasopressin, it also constricts vessels.",
+     "pron": [
+      [
+       "vasopressin",
+       "vay-zoh-PRES-in"
+      ]
+     ]
+    },
+    {
+     "text": "**Aldosterone** from the adrenal cortex makes the kidneys absorb sodium, which adds blood volume.",
+     "start": 454.12,
+     "end": 460.04
+    },
+    {
+     "text": "**ANF**, atrial natriuretic factor, comes from the heart's atria. It's the opposite: vasodilation and more urine, so pressure falls.",
+     "start": 460.49,
+     "end": 468.78,
+     "say": "Atrial natriuretic factor comes from the heart's atria. It's the opposite: vasodilation and more urine, so pressure falls.",
+     "pron": [
+      [
+       "natriuretic",
+       "nay-tree-yoo-RET-ik"
+      ]
+     ]
+    }
+   ],
+   "end": 469.88
+  },
+  {
+   "lec": "L20 · Slide 42–46",
+   "title": "Four types of shock",
+   "img": null,
+   "terms": [
+    "Hypovolemic",
+    "Cardiogenic",
+    "Obstructive",
+    "Distributive"
+   ],
+   "seg": "core",
+   "slide": "42–46",
+   "start": 469.88,
+   "tstart": 469.88,
+   "tend": 471.05,
+   "lines": [
+    {
+     "text": "**Shock** is inadequate blood flow to the tissues, leading to organ failure. It's the body's response to a sudden drop in blood pressure.",
+     "start": 471.75,
+     "end": 479.95
+    },
+    {
+     "text": "**Hypovolemic** shock: severe loss of blood volume, from bleeding, burns, or extreme vomiting.",
+     "start": 480.4,
+     "end": 486.52,
+     "pron": [
+      [
+       "hypovolemic",
+       "hy-poh-voh-LEE-mik"
+      ]
+     ]
+    },
+    {
+     "text": "**Cardiogenic** shock: the heart itself fails, from weak contraction or an arrhythmia.",
+     "start": 486.97,
+     "end": 492.03,
+     "pron": [
+      [
+       "arrhythmia",
+       "uh-RITH-mee-uh"
+      ]
+     ]
+    },
+    {
+     "text": "**Obstructive** shock: something outside the heart blocks it, like a pulmonary embolism, or cardiac tamponade from Lecture 18.",
+     "start": 492.48,
+     "end": 500.83,
+     "pron": [
+      [
+       "embolism",
+       "EM-buh-liz-um"
+      ],
+      [
+       "tamponade",
+       "tam-puh-NAYD"
+      ]
+     ]
+    },
+    {
+     "text": "**Distributive** shock: vessels dilate everywhere and resistance collapses. Septic shock from infection, anaphylactic shock from a body-wide allergic reaction, or neurogenic shock from a nervous system injury.",
+     "start": 501.28,
+     "end": 515.26
+    },
+    {
+     "text": "Each one maps to the formula: low volume, low output, blocked output, or low resistance.",
+     "start": 515.71,
+     "end": 521.75
+    }
+   ],
+   "end": 522.85
+  },
+  {
+   "lec": "Beyond the slides",
+   "title": "On the table",
+   "img": null,
+   "terms": [
+    "Sit up slowly",
+    "170/100",
+    "Relaxation"
+   ],
+   "seg": "table",
+   "start": 522.85,
+   "tstart": 522.85,
+   "tend": 523.6,
+   "lines": [
+    {
+     "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
+     "start": 524.3,
+     "end": 530.25
+    },
+    {
+     "text": "Massage's reflex effects include relaxation and lower blood pressure, from MA1. That's part of why clients get dizzy getting up.",
+     "start": 530.7,
+     "end": 539.45
+    },
+    {
+     "text": "So when you send a client home, have them **sit up slowly**, pause at the edge of the table, then stand. That gives the baroreceptor reflex time to catch up.",
+     "start": 539.9,
+     "end": 549.06
+    },
+    {
+     "text": "And now you know what your intake numbers mean. The NYIM clinic's limit is **170 over 100**.",
+     "start": 549.51,
+     "end": 556.88
+    }
+   ],
+   "end": 557.98
+  },
+  {
+   "lec": "After class",
+   "title": "Quick check",
+   "img": null,
+   "terms": [
+    "5 questions"
+   ],
+   "seg": "check",
+   "start": 557.98,
+   "tstart": 557.98,
+   "tend": 558.68,
+   "lines": [
+    {
+     "text": "Quick check. Answer out loud or in your head before the answer plays.",
+     "start": 559.38,
+     "end": 563.22
+    },
+    {
+     "text": "What's the formula for cardiac output?",
+     "start": 563.67,
+     "end": 565.8
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 566.25,
+     "end": 570.25
+    },
+    {
+     "text": "**Heart rate times stroke volume.**",
+     "start": 570.25,
+     "end": 572.0
+    },
+    {
+     "text": "Which number is systolic, the top or the bottom?",
+     "start": 572.45,
+     "end": 575.22
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 575.67,
+     "end": 579.67
+    },
+    {
+     "text": "**The top.** Saints over devils.",
+     "start": 579.67,
+     "end": 581.48
+    },
+    {
+     "text": "What are the four factors in peripheral resistance?",
+     "start": 581.93,
+     "end": 584.55
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 5.0,
+     "start": 585.0,
+     "end": 590.0
+    },
+    {
+     "text": "**The DEViL**: diameter, elasticity, viscosity, length.",
+     "start": 590.0,
+     "end": 593.69
+    },
+    {
+     "text": "Which hormone lowers blood pressure?",
+     "start": 594.14,
+     "end": 595.9
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 596.35,
+     "end": 600.35
+    },
+    {
+     "text": "**Atrial natriuretic factor**, from the atria.",
+     "start": 600.35,
+     "end": 603.17
+    },
+    {
+     "text": "Anaphylactic shock is which type?",
+     "start": 603.62,
+     "end": 605.47
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 605.92,
+     "end": 609.92
+    },
+    {
+     "text": "**Distributive.** Vessels dilate and resistance drops.",
+     "start": 609.92,
+     "end": 613.23
+    }
+   ],
+   "end": 614.33
+  },
+  {
+   "lec": "After class",
+   "title": "Recap",
+   "img": null,
+   "terms": [
+    "CO = HR × SV",
+    "BP = CO × PR",
+    "DEViL",
+    "Shock"
+   ],
+   "seg": "recap",
+   "start": 614.33,
+   "tstart": 614.33,
+   "tend": 614.94,
+   "lines": [
+    {
+     "text": "Cardiac output is heart rate times stroke volume.",
+     "start": 615.64,
+     "end": 618.64
+    },
+    {
+     "text": "Blood pressure depends on cardiac output, peripheral resistance, and blood volume.",
+     "start": 619.09,
+     "end": 624.11
+    },
+    {
+     "text": "Nerves, through the vasomotor center, and four hormones keep it in range.",
+     "start": 624.56,
+     "end": 628.85
+    },
+    {
+     "text": "When pressure crashes, that's shock: hypovolemic, cardiogenic, obstructive, or distributive.",
+     "start": 629.3,
+     "end": 635.27
+    },
+    {
+     "text": "Next lecture, on Thursday: the blood vessels, and the major arteries and veins.",
+     "start": 635.72,
+     "end": 640.59
+    }
+   ],
+   "end": 641.69
+  }
+ ],
+ "duration": 641.69,
+ "audio": "stories/p20.mp3"
+}

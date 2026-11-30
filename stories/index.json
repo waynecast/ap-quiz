@@ -33,6 +33,17 @@
   "lecture_date": "2026-12-04"
  },
  {
+  "id": "p20",
+  "group": "prebrief",
+  "num": 20,
+  "title": "L20 · Heart Function",
+  "subtitle": "Cardiac output, pulse, blood pressure and how it's regulated, shock",
+  "lectures": "Lecture 20 · Tue 12/8",
+  "duration": 641.69,
+  "release": "2026-12-07T06:00:00-05:00",
+  "lecture_date": "2026-12-08"
+ },
+ {
   "id": "calcium",
   "group": "thread",
   "num": 1,
