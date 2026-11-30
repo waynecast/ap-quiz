@@ -880,12 +880,12 @@
     {
      "text": "Draping and boundaries matter here as in every session. Follow NYIM's draping policy and MA1's ethics guidelines.",
      "start": 600.4,
-     "end": 608.06
+     "end": 609.06
     },
     {
      "text": "Many breast cancer survivors have had lymph nodes removed, which brings back the lymphedema caution from Lecture 22.",
-     "start": 608.51,
-     "end": 615.99,
+     "start": 609.51,
+     "end": 616.99,
      "pron": [
       [
        "lymphedema",
@@ -894,7 +894,7 @@
      ]
     }
    ],
-   "end": 617.09
+   "end": 618.09
   },
   {
    "lec": "After class",
@@ -904,97 +904,97 @@
     "5 questions"
    ],
    "seg": "check",
-   "start": 617.09,
-   "tstart": 617.09,
-   "tend": 617.78,
+   "start": 618.09,
+   "tstart": 618.09,
+   "tend": 618.78,
    "lines": [
     {
      "text": "Quick check. Answer out loud or in your head before the answer plays.",
-     "start": 618.48,
-     "end": 622.32
+     "start": 619.48,
+     "end": 623.32
     },
     {
      "text": "What does the corpus luteum secrete?",
-     "start": 622.77,
-     "end": 624.74
+     "start": 623.77,
+     "end": 625.74
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 625.19,
-     "end": 629.19
+     "start": 626.19,
+     "end": 630.19
     },
     {
      "text": "**Progesterone**, plus estrogen.",
-     "start": 629.19,
-     "end": 631.26
+     "start": 630.19,
+     "end": 632.26
     },
     {
      "text": "Where does fertilization usually occur?",
-     "start": 631.71,
-     "end": 633.89
+     "start": 632.71,
+     "end": 634.88
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 634.34,
-     "end": 638.34
+     "start": 635.33,
+     "end": 639.33
     },
     {
      "text": "**The ampulla of the uterine tube.**",
-     "start": 638.34,
-     "end": 640.21
+     "start": 639.33,
+     "end": 641.21
     },
     {
      "text": "Which layer of the endometrium is shed during menstruation?",
-     "start": 640.66,
-     "end": 644.24
+     "start": 641.66,
+     "end": 645.23
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 644.69,
-     "end": 648.69
+     "start": 645.68,
+     "end": 649.68
     },
     {
      "text": "**The stratum functionalis.**",
-     "start": 648.69,
-     "end": 650.1
+     "start": 649.68,
+     "end": 651.1
     },
     {
      "text": "Which hormone peaks to trigger ovulation?",
-     "start": 650.55,
-     "end": 652.83
+     "start": 651.55,
+     "end": 653.83
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 653.28,
-     "end": 657.28
+     "start": 654.28,
+     "end": 658.28
     },
     {
      "text": "**LH**, luteinizing hormone.",
-     "start": 657.28,
-     "end": 659.27
+     "start": 658.28,
+     "end": 660.27
     },
     {
      "text": "Which hormone rebuilds the endometrium during the proliferative phase?",
-     "start": 659.72,
-     "end": 663.78
+     "start": 660.72,
+     "end": 664.78
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 664.23,
-     "end": 668.23
+     "start": 665.23,
+     "end": 669.23
     },
     {
      "text": "**Estrogen.**",
-     "start": 668.23,
-     "end": 668.99
+     "start": 669.23,
+     "end": 669.98
     }
    ],
-   "end": 670.09
+   "end": 671.08
   },
   {
    "lec": "After class",
@@ -1006,34 +1006,34 @@
     "Two cycles"
    ],
    "seg": "recap",
-   "start": 670.09,
-   "tstart": 670.09,
-   "tend": 670.69,
+   "start": 671.08,
+   "tstart": 671.08,
+   "tend": 671.69,
    "lines": [
     {
      "text": "Follicles mature from primordial to mature, then become the corpus luteum and corpus albicans.",
-     "start": 671.39,
-     "end": 677.37
+     "start": 672.39,
+     "end": 678.37
     },
     {
      "text": "The oocyte travels through the infundibulum, ampulla, and isthmus to the uterus, whose endometrium is built and shed each month.",
-     "start": 677.82,
-     "end": 686.0
+     "start": 678.82,
+     "end": 687.0
     },
     {
      "text": "The ovarian cycle runs on FSH and LH: follicular, ovulation, luteal. The menstrual cycle runs on estrogen and progesterone: menstrual, proliferative, secretory.",
-     "start": 686.45,
-     "end": 699.47
+     "start": 687.45,
+     "end": 700.47
     },
     {
      "text": "Next lecture, on Thursday: pregnancy.",
-     "start": 699.92,
-     "end": 702.39
+     "start": 700.92,
+     "end": 703.38
     }
    ],
-   "end": 703.49
+   "end": 704.48
   }
  ],
- "duration": 703.49,
+ "duration": 704.48,
  "audio": "stories/p30.mp3"
 }
