@@ -105,10 +105,10 @@
     {
      "text": "The deck ends with ten disease slides marked FYI.",
      "start": 47.06,
-     "end": 50.32
+     "end": 50.54
     }
    ],
-   "end": 51.42
+   "end": 51.64
   },
   {
    "lec": "Callbacks",
@@ -121,34 +121,34 @@
     "L1 · Positive feedback"
    ],
    "seg": "callback",
-   "start": 51.42,
-   "tstart": 51.42,
-   "tend": 52.53,
+   "start": 51.64,
+   "tstart": 51.64,
+   "tend": 52.75,
    "lines": [
     {
      "text": "Four ideas from the first half come back today.",
-     "start": 53.23,
-     "end": 55.85
+     "start": 53.45,
+     "end": 56.07
     },
     {
      "text": "**Lecture 5**: blood is connective tissue, the only liquid one. Like every tissue, it's cells plus matrix.",
-     "start": 56.3,
-     "end": 63.03
+     "start": 56.52,
+     "end": 63.25
     },
     {
      "text": "In Lecture 5, blood's fibers were dissolved clotting proteins. Today you'll watch them turn into a solid mesh.",
-     "start": 63.48,
-     "end": 70.46
+     "start": 63.7,
+     "end": 70.67
     },
     {
      "text": "**Lecture 7**: blood cells are made in **red marrow**. In adults that's mostly the vertebrae, ribs, pelvis, skull, and the upper ends of the femur and humerus.",
-     "start": 70.91,
-     "end": 81.07
+     "start": 71.12,
+     "end": 81.29
     },
     {
      "text": "**Lecture 15**: when blood oxygen is low, the kidneys release erythropoietin, or **EPO**. EPO tells the marrow to make more red cells.",
-     "start": 81.52,
-     "end": 91.46,
+     "start": 81.74,
+     "end": 91.7,
      "pron": [
       [
        "erythropoietin",
@@ -158,11 +158,11 @@
     },
     {
      "text": "**Lecture 1**: blood clotting was the classic example of **positive feedback**. Today you'll see why.",
-     "start": 91.91,
-     "end": 97.74
+     "start": 92.15,
+     "end": 97.99
     }
    ],
-   "end": 98.84
+   "end": 99.09
   },
   {
    "lec": "L17 · Slide 3",
@@ -177,42 +177,43 @@
    ],
    "seg": "core",
    "slide": "3",
-   "start": 98.84,
-   "tstart": 98.84,
-   "tend": 100.12,
+   "start": 99.09,
+   "tstart": 99.09,
+   "tend": 100.36,
    "lines": [
     {
      "text": "**Color**. Oxygen-rich blood is bright scarlet. Oxygen-poor blood is dark red. It's never blue.",
-     "start": 100.82,
-     "end": 107.08
+     "start": 101.06,
+     "end": 107.33
     },
     {
      "text": "Veins only look bluish because of how light reflects back through the skin.",
-     "start": 107.53,
-     "end": 111.62
+     "start": 107.78,
+     "end": 111.86
     },
     {
      "text": "Temperature. Blood runs about 2 degrees warmer than the body, around **100.4 °F**.",
-     "start": 112.07,
-     "end": 118.89
+     "start": 112.31,
+     "end": 119.14,
+     "say": "Temperature. Blood runs about 2 degrees warmer than the body, around 100.4 degrees Fahrenheit."
     },
     {
      "text": "**pH**: slightly alkaline, **7.35 to 7.45**. From Lecture 2: 7 is neutral, so above 7 is basic.",
-     "start": 119.34,
-     "end": 128.73
+     "start": 119.59,
+     "end": 128.97
     },
     {
      "text": "Volume. An average adult has about **5 liters**.",
-     "start": 129.18,
-     "end": 132.37
+     "start": 129.42,
+     "end": 132.62
     },
     {
      "text": "Viscosity. Blood is about **5 times thicker** than water.",
-     "start": 132.82,
-     "end": 136.29
+     "start": 133.07,
+     "end": 136.54
     }
    ],
-   "end": 137.39
+   "end": 137.64
   },
   {
    "lec": "L17 · Slide 4–6",
@@ -225,42 +226,42 @@
    ],
    "seg": "core",
    "slide": "4–6",
-   "start": 137.39,
-   "tstart": 137.39,
-   "tend": 140.34,
+   "start": 137.64,
+   "tstart": 137.64,
+   "tend": 140.59,
    "lines": [
     {
      "text": "Blood has three main functions.",
-     "start": 141.04,
-     "end": 142.75
+     "start": 141.29,
+     "end": 143.0
     },
     {
      "text": "**Transportation**: oxygen, carbon dioxide, nutrients, hormones, wastes, and medications.",
-     "start": 143.2,
-     "end": 149.52
+     "start": 143.45,
+     "end": 149.77
     },
     {
      "text": "**Regulation** of temperature: blood absorbs heat from cells and releases it at vessels near the skin.",
-     "start": 149.97,
-     "end": 156.29
+     "start": 150.22,
+     "end": 156.53
     },
     {
      "text": "Regulation of pH: blood absorbs acids and bases, and it contains buffers.",
-     "start": 156.74,
-     "end": 162.3
+     "start": 156.98,
+     "end": 162.55
     },
     {
      "text": "Regulation of fluid balance: plasma proteins pull fluid back into the capillaries from the fluid between cells.",
-     "start": 162.75,
-     "end": 169.96
+     "start": 163.0,
+     "end": 170.21
     },
     {
      "text": "**Protection**: white blood cells fight infection. Platelets prevent too much blood loss.",
-     "start": 170.41,
-     "end": 175.61
+     "start": 170.66,
+     "end": 175.85
     }
    ],
-   "end": 176.71
+   "end": 176.95
   },
   {
    "lec": "L17 · Slide 7–9",
@@ -274,34 +275,34 @@
    ],
    "seg": "core",
    "slide": "7–9",
-   "start": 176.71,
-   "tstart": 176.71,
-   "tend": 178.44,
+   "start": 176.95,
+   "tstart": 176.95,
+   "tend": 178.69,
    "lines": [
     {
      "text": "Blood has a matrix, **plasma**, and **formed elements**: red cells, white cells, and platelets.",
-     "start": 179.14,
-     "end": 184.6
+     "start": 179.39,
+     "end": 184.85
     },
     {
      "text": "Spin blood in a centrifuge and it separates into three layers.",
-     "start": 185.05,
-     "end": 188.78
+     "start": 185.3,
+     "end": 189.03
     },
     {
      "text": "On top, **plasma**: about 55 percent.",
-     "start": 189.23,
-     "end": 192.11
+     "start": 189.48,
+     "end": 192.36
     },
     {
      "text": "In the middle, a thin **buffy coat**, about 1 percent: white blood cells and platelets.",
-     "start": 192.56,
-     "end": 197.45
+     "start": 192.81,
+     "end": 197.7
     },
     {
      "text": "On the bottom, **erythrocytes**, the red blood cells: about 44 percent.",
-     "start": 197.9,
-     "end": 202.52,
+     "start": 198.15,
+     "end": 202.76,
      "pron": [
       [
        "erythrocyte",
@@ -311,8 +312,8 @@
     },
     {
      "text": "**Hematocrit** is the percent of blood volume made of formed elements. Normal is about 44 percent red cells.",
-     "start": 202.97,
-     "end": 210.17,
+     "start": 203.21,
+     "end": 210.41,
      "pron": [
       [
        "hematocrit",
@@ -321,7 +322,7 @@
      ]
     }
    ],
-   "end": 211.27
+   "end": 211.51
   },
   {
    "lec": "L17 · Slide 11",
@@ -335,24 +336,24 @@
    ],
    "seg": "core",
    "slide": "11",
-   "start": 211.27,
-   "tstart": 211.27,
-   "tend": 212.28,
+   "start": 211.51,
+   "tstart": 211.51,
+   "tend": 212.52,
    "lines": [
     {
      "text": "Plasma is about **92 percent water**.",
-     "start": 212.98,
-     "end": 215.36
+     "start": 213.22,
+     "end": 215.6
     },
     {
      "text": "Three plasma proteins to know.",
-     "start": 215.81,
-     "end": 217.5
+     "start": 216.05,
+     "end": 217.74
     },
     {
      "text": "**Albumin** maintains blood volume.",
-     "start": 217.95,
-     "end": 219.82,
+     "start": 218.19,
+     "end": 220.06,
      "pron": [
       [
        "albumin",
@@ -362,8 +363,8 @@
     },
     {
      "text": "**Globulins** transport molecules that don't dissolve in water, plus hormones and ions.",
-     "start": 220.27,
-     "end": 225.51,
+     "start": 220.51,
+     "end": 225.75,
      "pron": [
       [
        "globulin",
@@ -373,8 +374,8 @@
     },
     {
      "text": "**Fibrinogen** and the other clotting factors form clots. Remember fibrinogen. It's the star of the clotting story.",
-     "start": 225.96,
-     "end": 232.89,
+     "start": 226.2,
+     "end": 233.13,
      "pron": [
       [
        "fibrinogen",
@@ -384,11 +385,11 @@
     },
     {
      "text": "Plasma also carries electrolytes, nutrients, and gases.",
-     "start": 233.34,
-     "end": 237.03
+     "start": 233.58,
+     "end": 237.27
     }
    ],
-   "end": 238.13
+   "end": 238.37
   },
   {
    "lec": "L17 · Slide 13–14",
@@ -402,14 +403,14 @@
    ],
    "seg": "core",
    "slide": "13–14",
-   "start": 238.13,
-   "tstart": 238.13,
-   "tend": 239.87,
+   "start": 238.37,
+   "tstart": 238.37,
+   "tend": 240.12,
    "lines": [
     {
      "text": "**Hemopoiesis** means making blood. Hemo, blood. Poiesis, to make.",
-     "start": 240.57,
-     "end": 245.15,
+     "start": 240.82,
+     "end": 245.4,
      "pron": [
       [
        "hemopoiesis",
@@ -419,8 +420,8 @@
     },
     {
      "text": "Lecture 7 called it hematopoiesis. Same process, same place.",
-     "start": 245.6,
-     "end": 250.05,
+     "start": 245.85,
+     "end": 250.29,
      "pron": [
       [
        "hematopoiesis",
@@ -430,8 +431,8 @@
     },
     {
      "text": "Every formed element starts in **red bone marrow** as one stem cell: the **hemocytoblast**.",
-     "start": 250.5,
-     "end": 255.76,
+     "start": 250.74,
+     "end": 256.0,
      "pron": [
       [
        "hemocytoblast",
@@ -441,13 +442,14 @@
     },
     {
      "text": "**Colony-stimulating factors**, or **CSFs**, steer what each cell becomes.",
-     "start": 256.21,
-     "end": 259.71
+     "start": 256.45,
+     "end": 259.96,
+     "say": "Colony-stimulating factors steer what each cell becomes."
     },
     {
      "text": "Listen for the pattern today: erythropoiesis, leukopoiesis, thrombopoiesis. Same ending, different cell.",
-     "start": 260.16,
-     "end": 267.22,
+     "start": 260.41,
+     "end": 267.46,
      "pron": [
       [
        "erythropoiesis",
@@ -464,7 +466,7 @@
      ]
     }
    ],
-   "end": 268.32
+   "end": 268.56
   },
   {
    "lec": "L17 · Slide 16–17",
@@ -478,24 +480,24 @@
    ],
    "seg": "core",
    "slide": "16–17",
-   "start": 268.32,
-   "tstart": 268.32,
-   "tend": 270.09,
+   "start": 268.56,
+   "tstart": 268.56,
+   "tend": 270.33,
    "lines": [
     {
      "text": "**Erythrocytes** carry oxygen, and some carbon dioxide, between the lungs and the tissues.",
-     "start": 270.79,
-     "end": 276.37
+     "start": 271.03,
+     "end": 276.62
     },
     {
      "text": "They live about **120 days**. You make and lose about 2 million every second.",
-     "start": 276.82,
-     "end": 282.02
+     "start": 277.07,
+     "end": 282.26
     },
     {
      "text": "They're not true cells. They're small **biconcave** discs.",
-     "start": 282.47,
-     "end": 285.52,
+     "start": 282.71,
+     "end": 285.76,
      "pron": [
       [
        "biconcave",
@@ -505,8 +507,8 @@
     },
     {
      "text": "They're **anucleate**, with no nucleus, and they lack most organelles.",
-     "start": 285.97,
-     "end": 289.84,
+     "start": 286.21,
+     "end": 290.09,
      "pron": [
       [
        "anucleate",
@@ -516,8 +518,8 @@
     },
     {
      "text": "That leaves room for one thing: **hemoglobin**.",
-     "start": 290.29,
-     "end": 292.78,
+     "start": 290.54,
+     "end": 293.03,
      "pron": [
       [
        "hemoglobin",
@@ -526,7 +528,7 @@
      ]
     }
    ],
-   "end": 293.88
+   "end": 294.13
   },
   {
    "lec": "L17 · Slide 18",
@@ -540,24 +542,24 @@
    ],
    "seg": "core",
    "slide": "18",
-   "start": 293.88,
-   "tstart": 293.88,
-   "tend": 296.74,
+   "start": 294.13,
+   "tstart": 294.13,
+   "tend": 296.99,
    "lines": [
     {
      "text": "Hemoglobin is an iron-bearing protein. It carries most of the oxygen in blood.",
-     "start": 297.44,
-     "end": 302.81
+     "start": 297.69,
+     "end": 303.06
     },
     {
      "text": "It has **4 globins**, or protein chains: two alpha and two beta.",
-     "start": 303.26,
-     "end": 307.19
+     "start": 303.51,
+     "end": 307.44
     },
     {
      "text": "Each chain holds a **heme** group with an **iron** at its center. Oxygen binds to the iron.",
-     "start": 307.64,
-     "end": 312.94,
+     "start": 307.89,
+     "end": 313.19,
      "pron": [
       [
        "heme",
@@ -567,16 +569,17 @@
     },
     {
      "text": "So one hemoglobin equals 4 hemes, 4 irons, **4 O₂**.",
-     "start": 313.39,
-     "end": 317.84
+     "start": 313.64,
+     "end": 318.09,
+     "say": "So one hemoglobin equals four hemes, four irons, four oxygens."
     },
     {
      "text": "One red cell holds about 270 million hemoglobin molecules.",
-     "start": 318.29,
-     "end": 322.88
+     "start": 318.54,
+     "end": 323.12
     }
    ],
-   "end": 323.98
+   "end": 324.22
   },
   {
    "lec": "L17 · Slide 19",
@@ -590,32 +593,32 @@
    ],
    "seg": "core",
    "slide": "19",
-   "start": 323.98,
-   "tstart": 323.98,
-   "tend": 325.91,
+   "start": 324.22,
+   "tstart": 324.22,
+   "tend": 326.17,
    "lines": [
     {
      "text": "**Erythropoiesis** is making red blood cells only. It happens in red marrow and takes about **7 days**.",
-     "start": 326.61,
-     "end": 333.51
+     "start": 326.87,
+     "end": 333.77
     },
     {
      "text": "It needs **iron**, **B vitamins** like folic acid and riboflavin, and amino acids.",
-     "start": 333.96,
-     "end": 339.63
+     "start": 334.22,
+     "end": 339.89
     },
     {
      "text": "It's regulated by erythropoietin, **EPO**.",
-     "start": 340.08,
-     "end": 343.09
+     "start": 340.34,
+     "end": 343.48
     },
     {
      "text": "That's your Lecture 15 kidney hormone. Low oxygen, more EPO, more red cells.",
-     "start": 343.54,
-     "end": 349.31
+     "start": 343.93,
+     "end": 349.68
     }
    ],
-   "end": 350.41
+   "end": 350.78
   },
   {
    "lec": "L17 · Slide 21–22",
@@ -628,42 +631,42 @@
    ],
    "seg": "core",
    "slide": "21–22",
-   "start": 350.41,
-   "tstart": 350.41,
-   "tend": 352.01,
+   "start": 350.78,
+   "tstart": 350.78,
+   "tend": 352.37,
    "lines": [
     {
      "text": "An **antigen** is a protein ID tag on the red cell's surface. It tells your immune system: this is me.",
-     "start": 352.71,
-     "end": 359.24
+     "start": 353.07,
+     "end": 359.78
     },
     {
      "text": "An **antibody** floats in plasma. It attaches to foreign antigens and disables or kills the cell carrying them.",
-     "start": 359.69,
-     "end": 366.76
+     "start": 360.23,
+     "end": 367.3
     },
     {
      "text": "Your antibodies never attack your own antigens.",
-     "start": 367.21,
-     "end": 370.15
+     "start": 367.75,
+     "end": 370.69
     },
     {
      "text": "Blood type depends on three antigens: **A, B, and Rh** factor.",
-     "start": 370.6,
-     "end": 375.12
+     "start": 371.14,
+     "end": 375.63
     },
     {
      "text": "Rh positive: you're born with it, and you'll never make antibodies against it.",
-     "start": 375.57,
-     "end": 380.24
+     "start": 376.08,
+     "end": 380.77
     },
     {
      "text": "Rh negative: you're born without it. You make anti-Rh antibodies only after exposure to Rh-positive blood.",
-     "start": 380.69,
-     "end": 388.95
+     "start": 381.22,
+     "end": 389.57
     }
    ],
-   "end": 390.05
+   "end": 390.67
   },
   {
    "lec": "L17 · Slide 23",
@@ -677,37 +680,37 @@
    ],
    "seg": "core",
    "slide": "23",
-   "start": 390.05,
-   "tstart": 390.05,
-   "tend": 391.21,
+   "start": 390.67,
+   "tstart": 390.67,
+   "tend": 391.83,
    "lines": [
     {
      "text": "Type **A** has A antigens and anti-B antibodies. It can receive A or O. About 40 percent of people.",
-     "start": 391.91,
-     "end": 398.88
+     "start": 392.53,
+     "end": 399.5
     },
     {
      "text": "Type **B** has B antigens and anti-A antibodies. It can receive B or O. About 10 percent.",
-     "start": 399.33,
-     "end": 405.9
+     "start": 399.95,
+     "end": 406.52
     },
     {
      "text": "Type **AB** has both antigens and no antibodies, so it can receive any type. That's the universal recipient, and the least common, about 3 percent.",
-     "start": 406.35,
-     "end": 416.14
+     "start": 406.97,
+     "end": 416.87
     },
     {
      "text": "Type **O** has no antigens and both antibodies. It can receive only O. It's the universal donor, and the most common, about 50 percent.",
-     "start": 416.59,
-     "end": 425.92
+     "start": 417.32,
+     "end": 426.64
     },
     {
      "text": "The shortcut: your antibodies always target the antigens you don't have.",
-     "start": 426.37,
-     "end": 430.55
+     "start": 427.09,
+     "end": 431.28
     }
    ],
-   "end": 431.65
+   "end": 432.38
   },
   {
    "lec": "L17 · Slide 24",
@@ -720,19 +723,19 @@
    ],
    "seg": "core",
    "slide": "24",
-   "start": 431.65,
-   "tstart": 431.65,
-   "tend": 432.94,
+   "start": 432.38,
+   "tstart": 432.38,
+   "tend": 433.67,
    "lines": [
     {
      "text": "Blood types matter most in a transfusion.",
-     "start": 433.64,
-     "end": 435.96
+     "start": 434.37,
+     "end": 436.69
     },
     {
      "text": "**Agglutination** is clumping: antibodies latch onto foreign antigens, and red cells stick together.",
-     "start": 436.41,
-     "end": 442.48,
+     "start": 437.14,
+     "end": 443.21,
      "pron": [
       [
        "agglutination",
@@ -742,8 +745,8 @@
     },
     {
      "text": "**Hemolysis** is the clumped red cells rupturing, which damages organs.",
-     "start": 442.93,
-     "end": 447.46,
+     "start": 443.66,
+     "end": 448.18,
      "pron": [
       [
        "hemolysis",
@@ -753,8 +756,8 @@
     },
     {
      "text": "Hemolytic disease of the newborn, also called **erythroblastosis fetalis**: an Rh-negative mother is exposed to Rh-positive blood, often in an earlier pregnancy.",
-     "start": 447.91,
-     "end": 459.67,
+     "start": 448.63,
+     "end": 460.51,
      "pron": [
       [
        "erythroblastosis fetalis",
@@ -764,11 +767,11 @@
     },
     {
      "text": "She makes Rh antibodies, and a later Rh-positive baby may be miscarried.",
-     "start": 460.12,
-     "end": 465.21
+     "start": 460.96,
+     "end": 466.05
     }
    ],
-   "end": 466.31
+   "end": 467.15
   },
   {
    "lec": "L17 · Slide 26",
@@ -781,14 +784,14 @@
    ],
    "seg": "core",
    "slide": "26",
-   "start": 466.31,
-   "tstart": 466.31,
-   "tend": 468.26,
+   "start": 467.15,
+   "tstart": 467.15,
+   "tend": 469.1,
    "lines": [
     {
      "text": "**Leukocytes**, the white blood cells, defend the body against pathogens.",
-     "start": 468.96,
-     "end": 473.08,
+     "start": 469.8,
+     "end": 473.92,
      "pron": [
       [
        "leukocyte",
@@ -798,13 +801,13 @@
     },
     {
      "text": "Unlike red cells, they're **true cells**, with a nucleus and organelles.",
-     "start": 473.53,
-     "end": 477.51
+     "start": 474.37,
+     "end": 478.35
     },
     {
      "text": "And they aren't confined to blood. In **diapedesis**, they squeeze between the cells of the vessel wall into the tissue.",
-     "start": 477.96,
-     "end": 484.55,
+     "start": 478.8,
+     "end": 485.39,
      "pron": [
       [
        "diapedesis",
@@ -814,8 +817,8 @@
     },
     {
      "text": "In **chemotaxis**, they follow chemicals released by damaged cells and pathogens to the site of infection.",
-     "start": 485.0,
-     "end": 491.56,
+     "start": 485.84,
+     "end": 492.4,
      "pron": [
       [
        "chemotaxis",
@@ -824,7 +827,7 @@
      ]
     }
    ],
-   "end": 492.66
+   "end": 493.5
   },
   {
    "lec": "L17 · Slide 27–28",
@@ -836,19 +839,19 @@
    ],
    "seg": "core",
    "slide": "27–28",
-   "start": 492.66,
-   "tstart": 492.66,
-   "tend": 494.21,
+   "start": 493.5,
+   "tstart": 493.5,
+   "tend": 495.05,
    "lines": [
     {
      "text": "White cells come in two families.",
-     "start": 494.91,
-     "end": 496.67
+     "start": 495.75,
+     "end": 497.51
     },
     {
      "text": "**Granulocytes** have visible granules: neutrophils, eosinophils, and basophils.",
-     "start": 497.12,
-     "end": 502.32,
+     "start": 497.96,
+     "end": 503.16,
      "pron": [
       [
        "granulocyte",
@@ -870,8 +873,8 @@
     },
     {
      "text": "**Agranulocytes** don't: lymphocytes and monocytes.",
-     "start": 502.77,
-     "end": 506.0,
+     "start": 503.61,
+     "end": 506.84,
      "pron": [
       [
        "agranulocyte",
@@ -888,7 +891,7 @@
      ]
     }
    ],
-   "end": 507.1
+   "end": 507.94
   },
   {
    "lec": "L17 · Slide 29–30",
@@ -903,29 +906,29 @@
    ],
    "seg": "core",
    "slide": "29–30",
-   "start": 507.1,
-   "tstart": 507.1,
-   "tend": 508.21,
+   "start": 507.94,
+   "tstart": 507.94,
+   "tend": 509.05,
    "lines": [
     {
      "text": "**Neutrophils** are the most numerous, 50 to 70 percent. They circulate 10 to 12 hours, then enter the tissue and eat bacteria.",
-     "start": 508.91,
-     "end": 517.48
+     "start": 509.75,
+     "end": 518.32
     },
     {
      "text": "**Eosinophils**, 1 to 4 percent, eat allergens and parasitic worms.",
-     "start": 517.93,
-     "end": 522.21
+     "start": 518.77,
+     "end": 523.04
     },
     {
      "text": "**Basophils**, half a percent to 1 percent, are prominent during inflammation.",
-     "start": 522.66,
-     "end": 527.24
+     "start": 523.49,
+     "end": 528.07
     },
     {
      "text": "They release **histamine**, a vasodilator that makes capillaries more permeable,",
-     "start": 527.69,
-     "end": 532.22,
+     "start": 528.52,
+     "end": 533.06,
      "pron": [
       [
        "histamine",
@@ -935,8 +938,8 @@
     },
     {
      "text": "and **heparin**, an anticoagulant that inhibits clotting.",
-     "start": 532.67,
-     "end": 535.9,
+     "start": 533.51,
+     "end": 536.73,
      "pron": [
       [
        "heparin",
@@ -945,7 +948,7 @@
      ]
     }
    ],
-   "end": 537.0
+   "end": 537.83
   },
   {
    "lec": "L17 · Slide 31–32",
@@ -960,34 +963,35 @@
    ],
    "seg": "core",
    "slide": "31–32",
-   "start": 537.0,
-   "tstart": 537.0,
-   "tend": 538.18,
+   "start": 537.83,
+   "tstart": 537.83,
+   "tend": 539.02,
    "lines": [
     {
      "text": "**Lymphocytes**, 20 to 40 percent, live in the lymphatic organs. Three kinds.",
-     "start": 538.88,
-     "end": 543.94
+     "start": 539.72,
+     "end": 544.77
     },
     {
      "text": "**T cells** manage and direct the immune response. From Lecture 15: the thymus hormone thymosin matures them.",
-     "start": 544.39,
-     "end": 551.8
+     "start": 545.22,
+     "end": 552.63
     },
     {
      "text": "**B cells** produce antibodies, or plasma cells.",
-     "start": 552.25,
-     "end": 555.21
+     "start": 553.08,
+     "end": 556.05
     },
     {
      "text": "Natural killer cells, or **NK cells**, attack cancer cells and viruses.",
-     "start": 555.66,
-     "end": 559.08
+     "start": 556.5,
+     "end": 559.92,
+     "say": "Natural killer cells attack cancer cells and viruses."
     },
     {
      "text": "**Monocytes**, 4 to 8 percent, circulate about 3 days, then enter the tissue as macrophages.",
-     "start": 559.53,
-     "end": 565.84,
+     "start": 560.37,
+     "end": 566.68,
      "pron": [
       [
        "macrophage",
@@ -997,11 +1001,11 @@
     },
     {
      "text": "Macrophages clean up during chronic infections: bacteria, viruses, dead cells, and debris.",
-     "start": 566.29,
-     "end": 572.43
+     "start": 567.13,
+     "end": 573.27
     }
    ],
-   "end": 573.53
+   "end": 574.37
   },
   {
    "lec": "L17 · Slide 33–34",
@@ -1016,32 +1020,32 @@
    ],
    "seg": "core",
    "slide": "33–34",
-   "start": 573.53,
-   "tstart": 573.53,
-   "tend": 575.34,
+   "start": 574.37,
+   "tstart": 574.37,
+   "tend": 576.18,
    "lines": [
     {
      "text": "White cells are far less numerous than red cells, and each type comes in a different amount.",
-     "start": 576.04,
-     "end": 581.12
+     "start": 576.88,
+     "end": 581.96
     },
     {
      "text": "From most to least numerous: **Never Let Monkeys Eat Bananas**.",
-     "start": 581.57,
-     "end": 585.21
+     "start": 582.41,
+     "end": 586.05
     },
     {
      "text": "**Neutrophil**, **lymphocyte**, **monocyte**, **eosinophil**, **basophil**.",
-     "start": 585.66,
-     "end": 589.42
+     "start": 586.5,
+     "end": 590.26
     },
     {
      "text": "Leukopoiesis, making white cells, happens in red marrow, regulated by growth factors.",
-     "start": 589.87,
-     "end": 595.67
+     "start": 590.71,
+     "end": 596.51
     }
    ],
-   "end": 596.77
+   "end": 597.61
   },
   {
    "lec": "L17 · Slide 36–37",
@@ -1055,14 +1059,14 @@
    ],
    "seg": "core",
    "slide": "36–37",
-   "start": 596.77,
-   "tstart": 596.77,
-   "tend": 598.34,
+   "start": 597.61,
+   "tstart": 597.61,
+   "tend": 599.18,
    "lines": [
     {
      "text": "**Platelets**, also called **thrombocytes**, handle clotting.",
-     "start": 599.04,
-     "end": 602.13,
+     "start": 599.88,
+     "end": 602.97,
      "pron": [
       [
        "thrombocyte",
@@ -1072,18 +1076,18 @@
     },
     {
      "text": "Like red cells, they're not true cells. They're **cell fragments**, and they last about **10 days**.",
-     "start": 602.58,
-     "end": 607.59
+     "start": 603.42,
+     "end": 608.42
     },
     {
      "text": "In thrombopoiesis, the force of blood flow slices larger proplatelets into platelets.",
-     "start": 608.04,
-     "end": 613.62
+     "start": 608.87,
+     "end": 614.46
     },
     {
      "text": "The hormone **thrombopoietin** regulates it.",
-     "start": 614.07,
-     "end": 616.59,
+     "start": 614.91,
+     "end": 617.43,
      "pron": [
       [
        "thrombopoietin",
@@ -1092,7 +1096,7 @@
      ]
     }
    ],
-   "end": 617.69
+   "end": 618.53
   },
   {
    "lec": "L17 · Slide 39–41",
@@ -1105,27 +1109,27 @@
    ],
    "seg": "core",
    "slide": "39–41",
-   "start": 617.69,
-   "tstart": 617.69,
-   "tend": 620.65,
+   "start": 618.53,
+   "tstart": 618.53,
+   "tend": 621.49,
    "lines": [
     {
      "text": "**Hemostasis** means stopping bleeding. Hemo, blood. Stasis, stop. It happens in three steps.",
-     "start": 621.35,
-     "end": 627.81
+     "start": 622.19,
+     "end": 628.65
     },
     {
      "text": "Step one, **vascular spasm**. Smooth muscle in the injured vessel wall contracts. That's **vasoconstriction**.",
-     "start": 628.26,
-     "end": 635.13
+     "start": 629.1,
+     "end": 635.96
     },
     {
      "text": "It slows blood flow and limits how much leaks out.",
-     "start": 635.58,
-     "end": 638.39
+     "start": 636.41,
+     "end": 639.22
     }
    ],
-   "end": 639.49
+   "end": 640.32
   },
   {
    "lec": "L17 · Slide 42–43",
@@ -1138,19 +1142,19 @@
    ],
    "seg": "core",
    "slide": "42–43",
-   "start": 639.49,
-   "tstart": 639.49,
-   "tend": 641.24,
+   "start": 640.32,
+   "tstart": 640.32,
+   "tend": 642.07,
    "lines": [
     {
      "text": "Step two, the **platelet plug**. Damage **exposes collagen** fibers in the vessel wall.",
-     "start": 641.94,
-     "end": 647.05
+     "start": 642.77,
+     "end": 647.89
     },
     {
      "text": "Platelets stick to that collagen through **von Willebrand factor**, a bridge between the two.",
-     "start": 647.5,
-     "end": 652.5,
+     "start": 648.34,
+     "end": 653.34,
      "pron": [
       [
        "von Willebrand",
@@ -1160,16 +1164,16 @@
     },
     {
      "text": "Stuck platelets draw in more platelets, which draw in more. That's **positive feedback**, your Lecture 1 example.",
-     "start": 652.95,
-     "end": 659.58
+     "start": 653.79,
+     "end": 660.42
     },
     {
      "text": "The plug blocks blood from flowing out through the damaged wall.",
-     "start": 660.03,
-     "end": 663.15
+     "start": 660.87,
+     "end": 663.99
     }
    ],
-   "end": 664.25
+   "end": 665.09
   },
   {
    "lec": "L17 · Slide 44–47",
@@ -1183,14 +1187,15 @@
    ],
    "seg": "core",
    "slide": "44–47",
-   "start": 664.25,
-   "tstart": 664.25,
-   "tend": 666.05,
+   "start": 665.09,
+   "tstart": 665.09,
+   "tend": 666.88,
    "lines": [
     {
      "text": "Step three, **coagulation**: the clot itself. It needs calcium, clotting factors I through XIII, platelets, and vitamin K.",
-     "start": 666.75,
-     "end": 675.08,
+     "start": 667.58,
+     "end": 675.92,
+     "say": "Step three, coagulation: the clot itself. It needs calcium, clotting factors one through thirteen, platelets, and vitamin K.",
      "pron": [
       [
        "coagulation",
@@ -1200,18 +1205,19 @@
     },
     {
      "text": "The **intrinsic** pathway starts with damage inside the vessel wall. The **extrinsic** pathway starts with damage to tissue outside the vessel.",
-     "start": 675.53,
-     "end": 684.07
+     "start": 676.37,
+     "end": 684.9
     },
     {
      "text": "Both converge on a common pathway.",
-     "start": 684.52,
-     "end": 686.47
+     "start": 685.35,
+     "end": 687.3
     },
     {
      "text": "Active factor X helps make prothrombin activator. That turns prothrombin into **thrombin**.",
-     "start": 686.92,
-     "end": 692.98,
+     "start": 687.75,
+     "end": 693.82,
+     "say": "Active factor ten helps make prothrombin activator. That turns prothrombin into thrombin.",
      "pron": [
       [
        "prothrombin",
@@ -1225,8 +1231,8 @@
     },
     {
      "text": "Thrombin turns soluble fibrinogen into insoluble **fibrin**.",
-     "start": 693.43,
-     "end": 697.55,
+     "start": 694.27,
+     "end": 698.39,
      "pron": [
       [
        "fibrin",
@@ -1236,16 +1242,16 @@
     },
     {
      "text": "Fibrin forms a spiderweb mesh that traps red cells, white cells, and platelets. That's the clot.",
-     "start": 698.0,
-     "end": 704.02
+     "start": 698.84,
+     "end": 704.85
     },
     {
      "text": "Remember those dissolved fibers from Lecture 5? This is them, turned solid.",
-     "start": 704.47,
-     "end": 709.19
+     "start": 705.3,
+     "end": 710.03
     }
    ],
-   "end": 710.29
+   "end": 711.13
   },
   {
    "lec": "L17 · Slide 48",
@@ -1258,24 +1264,24 @@
    ],
    "seg": "core",
    "slide": "48",
-   "start": 710.29,
-   "tstart": 710.29,
-   "tend": 711.25,
+   "start": 711.13,
+   "tstart": 711.13,
+   "tend": 712.09,
    "lines": [
     {
      "text": "A clot is only temporary.",
-     "start": 711.95,
-     "end": 713.6
+     "start": 712.79,
+     "end": 714.44
     },
     {
      "text": "**Retraction** begins almost right away. The clot shrinks as the vessel walls are pulled closer together.",
-     "start": 714.05,
-     "end": 720.1
+     "start": 714.89,
+     "end": 720.94
     },
     {
      "text": "**Fibrinolysis** begins within 2 days. **Plasmin** breaks down the fibrin framework.",
-     "start": 720.55,
-     "end": 725.65,
+     "start": 721.39,
+     "end": 726.49,
      "pron": [
       [
        "fibrinolysis",
@@ -1288,7 +1294,7 @@
      ]
     }
    ],
-   "end": 726.75
+   "end": 727.59
   },
   {
    "lec": "L17 · Slide 49",
@@ -1301,19 +1307,19 @@
    ],
    "seg": "core",
    "slide": "49",
-   "start": 726.75,
-   "tstart": 726.75,
-   "tend": 728.82,
+   "start": 727.59,
+   "tstart": 727.59,
+   "tend": 729.66,
    "lines": [
     {
      "text": "Three words that are easy to mix up.",
-     "start": 729.52,
-     "end": 731.53
+     "start": 730.36,
+     "end": 732.37
     },
     {
      "text": "A **thrombus** stays put on the vessel wall. It can be a clot, calcium, fat, or another deposit.",
-     "start": 731.98,
-     "end": 738.0,
+     "start": 732.82,
+     "end": 738.84,
      "pron": [
       [
        "thrombus",
@@ -1323,8 +1329,8 @@
     },
     {
      "text": "An **embolus** is a piece that has broken away and travels.",
-     "start": 738.45,
-     "end": 741.87,
+     "start": 739.29,
+     "end": 742.71,
      "pron": [
       [
        "embolus",
@@ -1334,8 +1340,8 @@
     },
     {
      "text": "An **embolism** is an embolus stuck in a smaller vessel, blocking blood flow.",
-     "start": 742.32,
-     "end": 746.85,
+     "start": 743.16,
+     "end": 747.69,
      "pron": [
       [
        "embolism",
@@ -1345,11 +1351,11 @@
     },
     {
      "text": "Stays. Travels. Stuck.",
-     "start": 747.3,
-     "end": 748.88
+     "start": 748.14,
+     "end": 749.72
     }
    ],
-   "end": 749.98
+   "end": 750.82
   },
   {
    "lec": "L17 · Slide 50–59",
@@ -1363,29 +1369,29 @@
    ],
    "seg": "core",
    "slide": "50–59",
-   "start": 749.98,
-   "tstart": 749.98,
-   "tend": 751.71,
+   "start": 750.82,
+   "tstart": 750.82,
+   "tend": 752.63,
    "lines": [
     {
      "text": "The deck ends with diseases marked FYI. Here's the short version.",
-     "start": 752.41,
-     "end": 756.63
+     "start": 753.33,
+     "end": 757.47
     },
     {
      "text": "**Anemia** means too few red cells, or blood that carries less oxygen. Iron deficiency is the most common type.",
-     "start": 757.08,
-     "end": 764.34
+     "start": 757.92,
+     "end": 765.18
     },
     {
      "text": "Several of the eight anemias tie back to today: missing iron or B vitamins, sickle cell's abnormal hemoglobin, and aplastic anemia from damaged marrow.",
-     "start": 764.79,
-     "end": 775.29
+     "start": 765.63,
+     "end": 776.13
     },
     {
      "text": "**Polycythemia** is too many red cells. The secondary type responds to high altitude, exercise, or COPD.",
-     "start": 775.74,
-     "end": 783.65,
+     "start": 776.58,
+     "end": 784.5,
      "pron": [
       [
        "polycythemia",
@@ -1395,8 +1401,8 @@
     },
     {
      "text": "Leukocytosis is a normal rise in white cells during infection. **Leukemia** is cancer of the cells that make white cells.",
-     "start": 784.1,
-     "end": 792.02,
+     "start": 784.95,
+     "end": 792.86,
      "pron": [
       [
        "leukemia",
@@ -1406,8 +1412,8 @@
     },
     {
      "text": "Thrombocytopenia is a low platelet count. **Hemophilia** is a genetic bleeding disorder from missing clotting factors.",
-     "start": 792.47,
-     "end": 800.01,
+     "start": 793.31,
+     "end": 800.85,
      "pron": [
       [
        "thrombocytopenia",
@@ -1421,11 +1427,11 @@
     },
     {
      "text": "And liver disease causes easy bruising, because the liver makes clotting factors.",
-     "start": 800.46,
-     "end": 805.14
+     "start": 801.3,
+     "end": 805.98
     }
    ],
-   "end": 806.24
+   "end": 807.08
   },
   {
    "lec": "Beyond the slides",
@@ -1439,34 +1445,35 @@
     "Gloves"
    ],
    "seg": "table",
-   "start": 806.24,
-   "tstart": 806.24,
-   "tend": 806.99,
+   "start": 807.08,
+   "tstart": 807.08,
+   "tend": 807.83,
    "lines": [
     {
      "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
-     "start": 807.69,
-     "end": 813.64
+     "start": 808.53,
+     "end": 814.48
     },
     {
      "text": "Back to our client. New York's guidelines list medication that increases bleeding as a caution. Modify the massage: lighter pressure, and no deep, specific work.",
-     "start": 814.09,
-     "end": 824.71
+     "start": 814.93,
+     "end": 825.55
     },
     {
      "text": "Deep vein thrombosis, **DVT**, is on the same caution list. A thrombus in a deep leg vein could break loose and become an embolus.",
-     "start": 825.16,
-     "end": 832.81
+     "start": 826.0,
+     "end": 833.66,
+     "say": "Deep vein thrombosis is on the same caution list. A thrombus in a deep leg vein could break loose and become an embolus."
     },
     {
      "text": "If you suspect a clot, don't massage the area, and refer the client to a doctor.",
-     "start": 833.26,
-     "end": 837.87
+     "start": 834.11,
+     "end": 838.71
     },
     {
      "text": "A **hematoma**, blood pooled in tissue, is a local contraindication. Massage the rest of the body and avoid that spot.",
-     "start": 838.32,
-     "end": 846.11,
+     "start": 839.16,
+     "end": 846.95,
      "pron": [
       [
        "hematoma",
@@ -1475,65 +1482,23 @@
      ]
     },
     {
-     "text": "Remember MA1's **Big 3**: fever, acute, inflammation. Redness, swelling, heat. Now you know part of the chemistry: histamine widens vessels and makes capillaries leaky.",
-     "start": 846.56,
-     "end": 858.4
+     "text": "Remember the **Big 3** from MA1: fever, acute, inflammation. Redness, swelling, heat. Now you know part of the chemistry: histamine widens vessels and makes capillaries leaky.",
+     "start": 847.4,
+     "end": 859.35,
+     "say": "Remember the Big 3 from M A one: fever, acute, inflammation. Redness, swelling, heat. Now you know part of the chemistry: histamine widens vessels and makes capillaries leaky."
     },
     {
      "text": "Universal precautions: wear **gloves** whenever you might touch blood or body fluids.",
-     "start": 858.85,
-     "end": 864.01
+     "start": 859.8,
+     "end": 864.95
     },
     {
      "text": "And the tired client? Fatigue has many causes. Note it in your SOAP notes, and stay within scope: we don't diagnose.",
-     "start": 864.46,
-     "end": 871.74
+     "start": 865.4,
+     "end": 872.68
     }
    ],
-   "end": 872.84
-  },
-  {
-   "lec": "Ask in class",
-   "title": "Questions for your professor",
-   "img": null,
-   "terms": [
-    "120 days?",
-    "O negative?",
-    "Two pathways?",
-    "Blood thinners?"
-   ],
-   "seg": "ask",
-   "start": 872.84,
-   "tstart": 872.84,
-   "tend": 874.36,
-   "lines": [
-    {
-     "text": "A few questions worth bringing to class.",
-     "start": 875.06,
-     "end": 877.32
-    },
-    {
-     "text": "Red cells have no nucleus. How does the body know when one is 120 days old and ready to be removed?",
-     "start": 877.77,
-     "end": 884.72
-    },
-    {
-     "text": "If Rh-negative people only make antibodies after exposure, why is O negative the go-to emergency blood?",
-     "start": 885.17,
-     "end": 892.3
-    },
-    {
-     "text": "Why does clotting need two pathways, intrinsic and extrinsic, if they end in the same place?",
-     "start": 892.75,
-     "end": 898.34
-    },
-    {
-     "text": "How do blood thinners interfere with these steps?",
-     "start": 898.79,
-     "end": 901.17
-    }
-   ],
-   "end": 902.27
+   "end": 873.78
   },
   {
    "lec": "After class",
@@ -1543,97 +1508,97 @@
     "5 questions"
    ],
    "seg": "check",
-   "start": 902.27,
-   "tstart": 902.27,
-   "tend": 902.97,
+   "start": 873.78,
+   "tstart": 873.78,
+   "tend": 874.47,
    "lines": [
     {
      "text": "Quick check. Answer out loud or in your head before the answer plays.",
-     "start": 903.67,
-     "end": 907.51
+     "start": 875.17,
+     "end": 879.01
     },
     {
      "text": "Which blood type is the universal donor?",
-     "start": 907.96,
-     "end": 910.23
+     "start": 879.46,
+     "end": 881.73
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 910.68,
-     "end": 914.68
+     "start": 882.18,
+     "end": 886.18
     },
     {
      "text": "**Type O.** It has no A or B antigens to trigger a reaction.",
-     "start": 914.68,
-     "end": 918.38
+     "start": 886.18,
+     "end": 889.89
     },
     {
      "text": "Name the five white blood cells, from most to least numerous.",
-     "start": 918.83,
-     "end": 922.23
+     "start": 890.34,
+     "end": 893.73
     },
     {
      "text": "Pause and answer.",
      "pause": 6.0,
-     "start": 922.68,
-     "end": 928.68
+     "start": 894.18,
+     "end": 900.18
     },
     {
      "text": "**Never Let Monkeys Eat Bananas**: neutrophil, lymphocyte, monocyte, eosinophil, basophil.",
-     "start": 928.68,
-     "end": 934.81
+     "start": 900.18,
+     "end": 906.31
     },
     {
      "text": "What does thrombin do?",
-     "start": 935.26,
-     "end": 936.46
+     "start": 906.76,
+     "end": 907.97
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 936.91,
-     "end": 940.91
+     "start": 908.42,
+     "end": 912.42
     },
     {
      "text": "**It turns soluble fibrinogen into insoluble fibrin**, the mesh of the clot.",
-     "start": 940.91,
-     "end": 945.78
+     "start": 912.42,
+     "end": 917.28
     },
     {
      "text": "How many oxygen molecules can one hemoglobin carry?",
-     "start": 946.23,
-     "end": 949.53
+     "start": 917.73,
+     "end": 921.04
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 949.98,
-     "end": 953.98
+     "start": 921.49,
+     "end": 925.49
     },
     {
      "text": "**Four.** One on each heme's iron.",
-     "start": 953.98,
-     "end": 955.79
+     "start": 925.49,
+     "end": 927.3
     },
     {
      "text": "Thrombus or embolus: which one travels?",
-     "start": 956.24,
-     "end": 958.7
+     "start": 927.75,
+     "end": 930.21
     },
     {
      "text": "Pause and answer.",
      "pause": 4.0,
-     "start": 959.15,
-     "end": 963.15
+     "start": 930.66,
+     "end": 934.66
     },
     {
      "text": "**The embolus.** A thrombus stays put.",
-     "start": 963.15,
-     "end": 965.31
+     "start": 934.66,
+     "end": 936.82
     }
    ],
-   "end": 966.41
+   "end": 937.92
   },
   {
    "lec": "After class",
@@ -1646,39 +1611,39 @@
     "Spasm · plug · clot"
    ],
    "seg": "recap",
-   "start": 966.41,
-   "tstart": 966.41,
-   "tend": 967.02,
+   "start": 937.92,
+   "tstart": 937.92,
+   "tend": 938.52,
    "lines": [
     {
      "text": "Blood is the only **liquid CT**: plasma plus formed elements.",
-     "start": 967.72,
-     "end": 971.68
+     "start": 939.22,
+     "end": 943.14
     },
     {
      "text": "Red cells carry oxygen on hemoglobin's iron. White cells defend. Platelets clot.",
-     "start": 972.13,
-     "end": 977.86
+     "start": 943.59,
+     "end": 949.31
     },
     {
      "text": "Blood type comes down to **antigens** on the red cell and **antibodies** in the plasma.",
-     "start": 978.31,
-     "end": 983.37
+     "start": 949.76,
+     "end": 954.83
     },
     {
      "text": "Hemostasis is spasm, plug, then coagulation, where thrombin turns fibrinogen into fibrin.",
-     "start": 983.82,
-     "end": 990.33
+     "start": 955.28,
+     "end": 961.78
     },
     {
      "text": "Next lecture, on Thursday: the heart, the pump that moves all of this.",
-     "start": 990.78,
-     "end": 994.94
+     "start": 962.23,
+     "end": 966.39
     }
    ],
-   "end": 996.04
+   "end": 967.49
   }
  ],
- "duration": 996.04,
+ "duration": 967.49,
  "audio": "stories/p17.mp3"
 }

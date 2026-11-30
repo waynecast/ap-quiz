@@ -32,6 +32,12 @@ segs, _ = w.transcribe(audio, language="en", word_timestamps=True, beam_size=5, 
 words = [(x.start, x.end, norm(x.word)) for s in segs for x in s.words]
 
 def heard(term, t0, t1):
+    if term.startswith("ACR:"):   # acronyms must come back exactly ("EAPO" is not "EPO")
+        a = norm(term[4:])
+        near = [wd for (s, e, wd) in words if e >= t0 - 1.5 and s <= t1 + 1.5]
+        joined = " ".join(near).replace(" ", "")
+        ok = any(wd in (a, a + "s") for wd in near) or a in joined   # "a b" counts as "AB"
+        return ok, 1.0 if ok else 0.0
     parts = [norm(p) for p in term.split()]
     cand = [wd for (s, e, wd) in words if e >= t0 - 1.5 and s <= t1 + 1.5]
     joined = "".join(cand)
@@ -46,11 +52,13 @@ flags, checked = [], 0
 for sc in cue["scenes"]:
     for ln in sc["lines"]:
         if ln.get("pause"): continue
-        text = re.sub(r"\*\*", "", ln["text"])
+        text = ln.get("say") or re.sub(r"\*\*", "", ln["text"])
         found = set()
         for term in sorted(VOCAB, key=len, reverse=True):
             if re.search(r"(?<![a-z])" + re.escape(term) + r"(e?s)?(?![a-z])", text.lower()) and not any(term in f for f in found):
                 found.add(term)
+        for tok in re.findall(r"(?<![A-Za-z])[A-Z]{2,5}(?![a-z])", text):
+            found.add("ACR:" + tok)
         for tok in WORD.findall(text):
             if len(tok) >= 11 and tok.lower() not in found: found.add(tok.lower())
         for term in found:

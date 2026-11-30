@@ -70,9 +70,7 @@ IPA = {
  "meissner's": "mˈaɪsnɚz",
  "krause": "kɹˈaʊz",
  "lysis": "lˈaɪsɪs",
- "atp": "ˌeɪtˌiːpˈiː", "pth": "ˌpiːˌtiːˈeɪtʃ", "epo": "ˌiːˌpiːˈoʊ", "adh": "ˌeɪˌdiːˈeɪtʃ",
- "adp": "ˌeɪdˌiːpˈiː",
- "er": "ˌiːˈɑːɹ",
+ "rh": "ˈɑːɹ ˈeɪtʃ",
  "ism": "ˌaɪˌɛsˈɛm",
  # --- Lecture 17: Blood (checked against Merriam-Webster Medical, US clinical) ---
  "hematopoiesis": "hˌiːmətoʊpɔɪˈiːsɪs", "hemocytoblast": "hˌiːməsˈaɪɾəblˌæst",
@@ -89,7 +87,7 @@ IPA = {
  "hemostasis": "hˌiːməstˈeɪsɪs", "prothrombin": "pɹoʊθɹˈɑːmbɪn", "fibrinolysis": "fˌaɪbɹɪnˈɑːlɪsɪs",
  "embolus": "ˈɛmbələs", "polycythemia": "pˌɑːlisaɪθˈiːmiə", "leukocytosis": "lˌuːkəsaɪtˈoʊsɪs",
  "thrombocytopenia": "θɹˌɑːmbəsˌaɪɾəpˈiːniə", "aplastic": "eɪplˈæstɪk", "riboflavin": "ɹˈaɪbəflˌeɪvɪn",
- "vasodilator": "vˌeɪzoʊdˈaɪleɪɾɚ", "hypoxic": "haɪpˈɑːksɪk", "copd": "sˈiː ˈoʊ pˈiː dˈiː",
+ "vasodilator": "vˌeɪzoʊdˈaɪleɪɾɚ", "hypoxic": "haɪpˈɑːksɪk",
 }
 _RX = re.compile(r"(?<![A-Za-z'])(" + "|".join(sorted(map(re.escape, IPA), key=len, reverse=True)) + r")(?![A-Za-z'])", re.I)
 
@@ -128,15 +126,37 @@ def guides(text, seen):
         seen.add(real); out.append([real, RESPELL[real]])
     return out
 
+# Acronyms: any ALL-CAPS token of 2-5 letters (optionally plural, "CSFs") is spelled out letter by
+# letter, with a space between letters so the narrator doesn't blend them ("EPO" -> E P O).
+LETTER = {"A": "ˈeɪ", "B": "bˈiː", "C": "sˈiː", "D": "dˈiː", "E": "ˈiː", "F": "ˈɛf", "G": "dʒˈiː",
+          "H": "ˈeɪtʃ", "I": "ˈaɪ", "J": "dʒˈeɪ", "K": "kˈeɪ", "L": "ˈɛl", "M": "ˈɛm", "N": "ˈɛn",
+          "O": "ˈoʊ", "P": "pˈiː", "Q": "kjˈuː", "R": "ˈɑːɹ", "S": "ˈɛs", "T": "tˈiː", "U": "jˈuː",
+          "V": "vˈiː", "W": "dˈʌbəljuː", "X": "ˈɛks", "Y": "wˈaɪ", "Z": "zˈiː"}
+SAY_AS_WORD = {"SOAP", "AIDS", "COVID", "NASA"}
+_ACR = re.compile(r"(?<![A-Za-z'])([A-Z]{2,5})(s?)(?![A-Za-z'])")
+
+def spell(acr, plural=""):
+    return " ".join(LETTER[c] for c in acr) + ("z" if plural else "")
+
 def to_phonemes(text, phonemize):
-    """Return a phoneme string with dictionary words swapped in, or None if no word matched."""
-    parts = _RX.split(text)
-    if len(parts) == 1:
-        return None
+    """Return a phoneme string with acronyms spelled out and dictionary words swapped in,
+    or None if nothing needed changing."""
+    pieces, pos, changed = [], 0, False
+    for m in _ACR.finditer(text):
+        if m.group(1) in SAY_AS_WORD:
+            continue
+        pieces.append(("text", text[pos:m.start()]))
+        pieces.append(("ipa", spell(m.group(1), m.group(2))))
+        pos, changed = m.end(), True
+    pieces.append(("text", text[pos:]))
     out = []
-    for i, p in enumerate(parts):
-        if i % 2:
-            out.append(IPA[p.lower()])
-        elif p.strip():
-            out.append(phonemize(p).strip())
-    return " ".join(x for x in out if x)
+    for kind, p in pieces:
+        if kind == "ipa":
+            out.append(p); continue
+        parts = _RX.split(p)
+        for i, q in enumerate(parts):
+            if i % 2:
+                out.append(IPA[q.lower()]); changed = True
+            elif q.strip():
+                out.append(phonemize(q).strip())
+    return " ".join(x for x in out if x) if changed else None

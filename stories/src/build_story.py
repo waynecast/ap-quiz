@@ -82,6 +82,7 @@ for si, sc in enumerate(story["scenes"]):
         start = t
         chunks.append(audio); t += len(audio) / SR
         entry = {"text": show, "start": round(start, 2), "end": round(t, 2)}
+        if say != strip(show): entry["say"] = say   # spoken wording differs (used by check_pron)
         g = guides(show, seen)
         if g: entry["pron"] = g
         scene["lines"].append(entry)
