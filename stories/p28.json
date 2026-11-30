@@ -1,0 +1,949 @@
+{
+ "id": "p28",
+ "group": "prebrief",
+ "num": 28,
+ "title": "L28 · Urine Formation & Acid–Base",
+ "title_say": "Lecture 28. Urine formation and acid-base balance",
+ "subtitle": "Filtration, reabsorption, secretion, urine, kidney control of BP, buffers",
+ "lectures": "Lecture 28 · Thu 1/7",
+ "lecture_date": "2027-01-07",
+ "release": "2027-01-06T06:00:00-05:00",
+ "deck": "AP - 28 Urine Formation, Urine & Acid-Base Balance.pptx",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "lec": "Before class",
+   "title": "A client on your table",
+   "img": null,
+   "terms": [
+    "Water pill",
+    "Restroom",
+    "Blood pressure"
+   ],
+   "seg": "case",
+   "start": 0.4,
+   "tstart": 0.4,
+   "tend": 1.62,
+   "lines": [
+    {
+     "text": "Welcome to the pre-brief for Lecture 28: how the kidneys make urine, control blood pressure, and balance acid and base.",
+     "start": 2.32,
+     "end": 10.29
+    },
+    {
+     "text": "Picture a client on a **water pill**, a diuretic for **blood pressure**. Halfway through the session, she needs the **restroom**.",
+     "start": 10.74,
+     "end": 17.55
+    },
+    {
+     "text": "Tomorrow you'll learn how the kidneys decide how much water to keep, and how hormones push that decision one way or the other.",
+     "start": 18.0,
+     "end": 25.3
+    },
+    {
+     "text": "You'll also find out which organ is the body's fastest buffer, and which is its strongest.",
+     "start": 25.75,
+     "end": 30.83
+    }
+   ],
+   "end": 31.93
+  },
+  {
+   "lec": "Today's map",
+   "title": "Today's map",
+   "img": null,
+   "terms": [
+    "Filtration",
+    "Reabsorption",
+    "Secretion",
+    "Blood pressure",
+    "Acid–base"
+   ],
+   "seg": "map",
+   "slide": "2",
+   "start": 31.93,
+   "tstart": 31.93,
+   "tend": 32.78,
+   "lines": [
+    {
+     "text": "The deck starts with a review of the nephron from Lecture 27. Then:",
+     "start": 33.48,
+     "end": 37.72,
+     "pron": [
+      [
+       "nephron",
+       "NEF-ron"
+      ]
+     ]
+    },
+    {
+     "text": "The three steps of urine formation: **filtration**, **reabsorption**, and **secretion**.",
+     "start": 38.17,
+     "end": 42.96
+    },
+    {
+     "text": "What urine is, and how urination is controlled.",
+     "start": 43.41,
+     "end": 46.31
+    },
+    {
+     "text": "Three ways the kidneys control **blood pressure**, including the renin-angiotensin-aldosterone system.",
+     "start": 46.76,
+     "end": 53.02,
+     "pron": [
+      [
+       "renin",
+       "REE-nin"
+      ],
+      [
+       "angiotensin",
+       "an-jee-oh-TEN-sin"
+      ],
+      [
+       "aldosterone",
+       "al-DOS-ter-ohn"
+      ]
+     ]
+    },
+    {
+     "text": "And **acid–base** balance: buffers, the lungs, and the kidneys.",
+     "start": 53.47,
+     "end": 57.11
+    }
+   ],
+   "end": 58.21
+  },
+  {
+   "lec": "Callbacks",
+   "title": "You already know this",
+   "img": null,
+   "terms": [
+    "L27 · Nephron",
+    "L20 · ADH & aldosterone",
+    "L26 · Bicarbonate",
+    "L2 · pH"
+   ],
+   "seg": "callback",
+   "start": 58.21,
+   "tstart": 58.21,
+   "tend": 59.32,
+   "lines": [
+    {
+     "text": "Four ideas come back today.",
+     "start": 60.02,
+     "end": 61.64
+    },
+    {
+     "text": "**Lecture 27**: the **nephron**. Glomerulus, Bowman's capsule, proximal tubule, nephron loop, distal tubule, and the peritubular capillaries wrapped around them.",
+     "start": 62.09,
+     "end": 73.08,
+     "pron": [
+      [
+       "glomerulus",
+       "gloh-MAIR-yoo-lus"
+      ],
+      [
+       "Bowman's",
+       "BOH-munz"
+      ],
+      [
+       "peritubular",
+       "pair-ih-TOO-byoo-ler"
+      ]
+     ]
+    },
+    {
+     "text": "**Lecture 20**: **ADH** and **aldosterone** raise blood volume and blood pressure. Today you'll see how, inside the kidney.",
+     "start": 73.53,
+     "end": 81.26
+    },
+    {
+     "text": "**Lecture 26**: most carbon dioxide travels as **bicarbonate**, and breathing responds to carbon dioxide and pH.",
+     "start": 81.71,
+     "end": 90.31
+    },
+    {
+     "text": "**Lecture 2**: the **pH** scale. Normal blood is 7.35 to 7.45, from Lecture 17.",
+     "start": 90.76,
+     "end": 98.74
+    }
+   ],
+   "end": 99.84
+  },
+  {
+   "lec": "L28 · Slide 3–12",
+   "title": "Nephron review",
+   "img": "L28_06.jpg",
+   "terms": [
+    "Renal corpuscle",
+    "Renal tubule",
+    "Collecting duct"
+   ],
+   "seg": "core",
+   "slide": "3–12",
+   "start": 99.84,
+   "tstart": 99.84,
+   "tend": 100.88,
+   "lines": [
+    {
+     "text": "The first ten slides repeat Lecture 27.",
+     "start": 101.58,
+     "end": 104.56
+    },
+    {
+     "text": "The renal corpuscle is the glomerulus plus Bowman's capsule. The renal tubule is the proximal convoluted tubule, the nephron loop, and the distal convoluted tubule.",
+     "start": 105.01,
+     "end": 115.89,
+     "pron": [
+      [
+       "convoluted",
+       "KON-vuh-loo-tid"
+      ]
+     ]
+    },
+    {
+     "text": "Collecting ducts drain several nephrons and aren't part of the nephron.",
+     "start": 116.34,
+     "end": 120.35
+    },
+    {
+     "text": "If that's solid, you're ready for today.",
+     "start": 120.8,
+     "end": 122.92
+    }
+   ],
+   "end": 124.02
+  },
+  {
+   "lec": "L28 · Slide 14",
+   "title": "Three steps, three directions",
+   "img": null,
+   "terms": [
+    "Filtration: blood → filtrate",
+    "Reabsorption: filtrate → blood",
+    "Secretion: blood → filtrate"
+   ],
+   "seg": "core",
+   "slide": "14",
+   "start": 124.02,
+   "tstart": 124.02,
+   "tend": 125.6,
+   "lines": [
+    {
+     "text": "Urine formation has three steps. The trick is to track the direction of each one.",
+     "start": 126.3,
+     "end": 131.4
+    },
+    {
+     "text": "**Glomerular filtration**: from the glomerulus into Bowman's capsule. **Blood to filtrate.**",
+     "start": 131.85,
+     "end": 137.45
+    },
+    {
+     "text": "**Tubular reabsorption**: from the tubules into the peritubular capillaries. **Filtrate back to blood.**",
+     "start": 137.9,
+     "end": 143.78
+    },
+    {
+     "text": "**Tubular secretion**: from the peritubular capillaries into the distal tubule. **Blood to filtrate** again, but selectively.",
+     "start": 144.23,
+     "end": 151.43
+    }
+   ],
+   "end": 152.53
+  },
+  {
+   "lec": "L28 · Slide 15–16",
+   "title": "Step 1: glomerular filtration",
+   "img": "L28_16.jpg",
+   "terms": [
+    "~180 L/day",
+    "Passive",
+    "No proteins"
+   ],
+   "seg": "core",
+   "slide": "15–16",
+   "start": 152.53,
+   "tstart": 152.53,
+   "tend": 154.87,
+   "lines": [
+    {
+     "text": "**Glomerular filtration** separates water and dissolved solutes from plasma to make filtrate.",
+     "start": 155.57,
+     "end": 161.61
+    },
+    {
+     "text": "Filtrate is plasma without the proteins. The kidneys make about **180 liters** of it a day.",
+     "start": 162.06,
+     "end": 168.28
+    },
+    {
+     "text": "It's **passive**: blood pressure pushes substances out of the glomerular capillaries into Bowman's capsule.",
+     "start": 168.73,
+     "end": 175.06
+    }
+   ],
+   "end": 176.16
+  },
+  {
+   "lec": "L28 · Slide 17–18",
+   "title": "Step 2: tubular reabsorption",
+   "img": "L28_18.jpg",
+   "terms": [
+    "Glucose & amino acids",
+    "Na⁺, K⁺, water",
+    "Mostly in the PCT"
+   ],
+   "seg": "core",
+   "slide": "17–18",
+   "start": 176.16,
+   "tstart": 176.16,
+   "tend": 178.23,
+   "lines": [
+    {
+     "text": "**Tubular reabsorption** returns what the body needs back to the blood. It's both passive and active.",
+     "start": 178.93,
+     "end": 185.07
+    },
+    {
+     "text": "Nutrients like glucose and amino acids, plasma proteins, sodium and potassium, and water.",
+     "start": 185.52,
+     "end": 191.67
+    },
+    {
+     "text": "It happens mainly in the **proximal convoluted tubule**, plus the nephron loop.",
+     "start": 192.12,
+     "end": 196.49
+    },
+    {
+     "text": "That's why the proximal tubule has those cuboidal cells built for reabsorption.",
+     "start": 196.94,
+     "end": 201.58
+    }
+   ],
+   "end": 202.68
+  },
+  {
+   "lec": "L28 · Slide 19–20",
+   "title": "Step 3: tubular secretion",
+   "img": "L28_20.jpg",
+   "terms": [
+    "Active",
+    "Urea · uric acid · creatinine",
+    "H⁺ and K⁺",
+    "Mostly in the DCT"
+   ],
+   "seg": "core",
+   "slide": "19–20",
+   "start": 202.68,
+   "tstart": 202.68,
+   "tend": 204.72,
+   "lines": [
+    {
+     "text": "**Tubular secretion** actively moves selected substances out of the blood into the tubule, to be eliminated.",
+     "start": 205.42,
+     "end": 211.85
+    },
+    {
+     "text": "Nitrogen wastes like urea, uric acid, and creatinine. Excess hydrogen and potassium ions. Drugs. And some hormones, like HCG, which is how pregnancy tests work.",
+     "start": 212.3,
+     "end": 224.96,
+     "pron": [
+      [
+       "creatinine",
+       "kree-AT-ih-neen"
+      ]
+     ]
+    },
+    {
+     "text": "It happens mainly in the **distal convoluted tubule**.",
+     "start": 225.41,
+     "end": 228.47
+    },
+    {
+     "text": "So: reabsorption is mostly proximal, secretion is mostly distal.",
+     "start": 228.92,
+     "end": 233.36
+    }
+   ],
+   "end": 234.46
+  },
+  {
+   "lec": "L28 · Slide 21",
+   "title": "Urine",
+   "img": null,
+   "terms": [
+    "95% water",
+    "1–2 L/day",
+    "pH ~6"
+   ],
+   "seg": "core",
+   "slide": "21",
+   "start": 234.46,
+   "tstart": 234.46,
+   "tend": 235.06,
+   "lines": [
+    {
+     "text": "Filtrate becomes urine once the collecting ducts collect it.",
+     "start": 235.76,
+     "end": 239.14
+    },
+    {
+     "text": "Urine is **95 percent water** and 5 percent solutes: salts, nitrogen wastes, and drugs.",
+     "start": 239.59,
+     "end": 245.96
+    },
+    {
+     "text": "You make **1 to 2 liters** a day, out of 180 liters of filtrate. The kidneys reabsorb about 99 percent.",
+     "start": 246.41,
+     "end": 254.07
+    },
+    {
+     "text": "Normal urine is clear or pale yellow, sterile, slightly aromatic, and slightly acidic, around pH 6.",
+     "start": 254.52,
+     "end": 262.03
+    }
+   ],
+   "end": 263.13
+  },
+  {
+   "lec": "L28 · Slide 22–23",
+   "title": "Urination",
+   "img": null,
+   "terms": [
+    "Micturition",
+    "200–300 mL",
+    "Pons",
+    "Incontinence",
+    "Retention"
+   ],
+   "seg": "core",
+   "slide": "22–23",
+   "start": 263.13,
+   "tstart": 263.13,
+   "tend": 263.94,
+   "lines": [
+    {
+     "text": "Urination is also called **micturition** or voiding. The nervous system controls it.",
+     "start": 264.64,
+     "end": 270.16,
+     "pron": [
+      [
+       "micturition",
+       "mik-choo-RISH-un"
+      ]
+     ]
+    },
+    {
+     "text": "When the bladder holds about 200 to 300 milliliters, stretch receptors signal the **pons**.",
+     "start": 270.61,
+     "end": 276.78
+    },
+    {
+     "text": "The pons makes the bladder muscle contract and the internal sphincter relax. The cerebral cortex gets the message that you need to go.",
+     "start": 277.23,
+     "end": 285.58
+    },
+    {
+     "text": "**Incontinence** is urinating when you don't intend to, from childbirth, medications, or fright.",
+     "start": 286.03,
+     "end": 291.66
+    },
+    {
+     "text": "**Retention** is trouble starting or fully emptying the bladder, for example after anesthesia.",
+     "start": 292.11,
+     "end": 297.66
+    }
+   ],
+   "end": 298.76
+  },
+  {
+   "lec": "L28 · Slide 25–27",
+   "title": "Blood pressure: ADH and aldosterone",
+   "img": null,
+   "terms": [
+    "ADH",
+    "Aldosterone",
+    "Water follows sodium"
+   ],
+   "seg": "core",
+   "slide": "25–27",
+   "start": 298.76,
+   "tstart": 298.76,
+   "tend": 301.4,
+   "lines": [
+    {
+     "text": "The kidneys control blood pressure three ways: two hormones, and one hormone system.",
+     "start": 302.1,
+     "end": 307.17
+    },
+    {
+     "text": "**ADH**, antidiuretic hormone. Anti means against. Diuretic means urination. It's released from the posterior pituitary, and makes the kidneys reabsorb water, so blood pressure rises.",
+     "start": 307.62,
+     "end": 320.27,
+     "say": "Antidiuretic hormone. Anti means against. Diuretic means urination. It's released from the posterior pituitary, and makes the kidneys reabsorb water, so blood pressure rises."
+    },
+    {
+     "text": "In high amounts, as vasopressin, it also constricts vessels.",
+     "start": 320.72,
+     "end": 324.7,
+     "pron": [
+      [
+       "vasopressin",
+       "vay-zoh-PRES-in"
+      ]
+     ]
+    },
+    {
+     "text": "**Aldosterone**, from the adrenal cortex, makes the kidneys keep sodium and secrete potassium.",
+     "start": 325.15,
+     "end": 331.03
+    },
+    {
+     "text": "The key phrase: **where sodium goes, water follows**. Keep sodium, keep water, raise pressure.",
+     "start": 331.48,
+     "end": 337.22
+    }
+   ],
+   "end": 338.32
+  },
+  {
+   "lec": "L28 · Slide 28–30",
+   "title": "The juxtaglomerular apparatus",
+   "img": "L28_30.jpg",
+   "terms": [
+    "JG apparatus",
+    "Granular cells · renin",
+    "Macula densa"
+   ],
+   "seg": "core",
+   "slide": "28–30",
+   "start": 338.32,
+   "tstart": 338.32,
+   "tend": 340.2,
+   "lines": [
+    {
+     "text": "The third way is the **renin-angiotensin-aldosterone system**, run by the **juxtaglomerular apparatus**, where the afferent arteriole touches the distal tubule.",
+     "start": 340.9,
+     "end": 351.24,
+     "pron": [
+      [
+       "juxtaglomerular",
+       "juks-tuh-gloh-MAIR-yoo-ler"
+      ],
+      [
+       "arteriole",
+       "ar-TEER-ee-ohl"
+      ]
+     ]
+    },
+    {
+     "text": "**Granular cells**, also called juxtaglomerular cells, are modified smooth muscle in the afferent arteriole. Low blood pressure stimulates them to release the enzyme **renin**.",
+     "start": 351.69,
+     "end": 363.1
+    },
+    {
+     "text": "The **macula densa** is modified epithelium in the distal tubule wall. It senses salt in the filtrate and signals the granular cells.",
+     "start": 363.55,
+     "end": 372.49,
+     "pron": [
+      [
+       "macula densa",
+       "MAK-yoo-luh DEN-suh"
+      ]
+     ]
+    }
+   ],
+   "end": 373.59
+  },
+  {
+   "lec": "L28 · Slide 31–33",
+   "title": "RAAS, step by step",
+   "img": "L28_33.jpg",
+   "terms": [
+    "Renin",
+    "Angiotensinogen → I",
+    "Lungs: I → II",
+    "Aldosterone"
+   ],
+   "seg": "core",
+   "slide": "31–33",
+   "start": 373.59,
+   "tstart": 373.59,
+   "tend": 375.48,
+   "lines": [
+    {
+     "text": "The trigger: a drop in blood pressure, or a change in sodium in the filtrate.",
+     "start": 376.18,
+     "end": 380.83
+    },
+    {
+     "text": "The granular cells release **renin** into the blood.",
+     "start": 381.28,
+     "end": 383.88
+    },
+    {
+     "text": "Renin activates **angiotensinogen**, turning it into angiotensin one, and triggers aldosterone release.",
+     "start": 384.33,
+     "end": 391.44,
+     "pron": [
+      [
+       "angiotensinogen",
+       "an-jee-oh-ten-SIN-oh-jen"
+      ]
+     ]
+    },
+    {
+     "text": "Angiotensin one travels to the lungs, where it's converted to **angiotensin two**, a powerful vasoconstrictor.",
+     "start": 391.89,
+     "end": 399.22
+    },
+    {
+     "text": "Constricted vessels plus more blood volume from aldosterone: blood pressure comes back up.",
+     "start": 399.67,
+     "end": 405.18
+    }
+   ],
+   "end": 406.28
+  },
+  {
+   "lec": "L28 · Slide 35",
+   "title": "Acidosis and alkalosis",
+   "img": null,
+   "terms": [
+    "Alkalosis > 7.45",
+    "Acidosis < 7.35",
+    "Metabolic",
+    "Respiratory"
+   ],
+   "seg": "core",
+   "slide": "35",
+   "start": 406.28,
+   "tstart": 406.28,
+   "tend": 407.99,
+   "lines": [
+    {
+     "text": "Normal blood pH is 7.35 to 7.45. Outside that range, cells stop working well.",
+     "start": 408.69,
+     "end": 416.42
+    },
+    {
+     "text": "**Alkalosis** is pH above 7.45. Metabolic alkalosis comes from diuretics, antacids, or vomiting. Respiratory alkalosis comes from hyperventilation, fast deep breathing.",
+     "start": 416.87,
+     "end": 430.96,
+     "pron": [
+      [
+       "alkalosis",
+       "al-kuh-LOH-sis"
+      ]
+     ]
+    },
+    {
+     "text": "**Acidosis** is pH below 7.35. Metabolic acidosis can come from acidic foods. Respiratory acidosis comes from hypoventilation, slow shallow breathing, as in asthma or COPD.",
+     "start": 431.41,
+     "end": 446.26,
+     "pron": [
+      [
+       "acidosis",
+       "as-ih-DOH-sis"
+      ]
+     ]
+    }
+   ],
+   "end": 447.36
+  },
+  {
+   "lec": "L28 · Slide 36",
+   "title": "Chemical buffers",
+   "img": null,
+   "terms": [
+    "Buffers",
+    "Bicarbonate",
+    "Phosphate",
+    "Protein"
+   ],
+   "seg": "core",
+   "slide": "36",
+   "start": 447.36,
+   "tstart": 447.36,
+   "tend": 448.47,
+   "lines": [
+    {
+     "text": "**Buffers** resist sudden pH changes by adding or removing hydrogen ions. They're weak acids or weak bases.",
+     "start": 449.17,
+     "end": 457.15
+    },
+    {
+     "text": "They act as acids when pH is high, and as bases when pH is low.",
+     "start": 457.6,
+     "end": 462.25
+    },
+    {
+     "text": "Three chemical buffer systems: **bicarbonate**, **phosphate**, and **protein**.",
+     "start": 462.7,
+     "end": 466.98
+    }
+   ],
+   "end": 468.08
+  },
+  {
+   "lec": "L28 · Slide 37–38",
+   "title": "The lungs: fastest buffer",
+   "img": null,
+   "terms": [
+    "CO₂ ⇌ H⁺",
+    "Breathe more",
+    "Breathe less",
+    "Fastest"
+   ],
+   "seg": "core",
+   "slide": "37–38",
+   "start": 468.08,
+   "tstart": 468.08,
+   "tend": 469.77,
+   "lines": [
+    {
+     "text": "Carbon dioxide joins water to make carbonic acid, which splits into bicarbonate and a hydrogen ion. More carbon dioxide means more acid.",
+     "start": 470.47,
+     "end": 480.56
+    },
+    {
+     "text": "When pH drops, breathing rate and depth increase, blowing off carbon dioxide and acid.",
+     "start": 481.01,
+     "end": 486.84
+    },
+    {
+     "text": "When pH rises, breathing slows, keeping more carbon dioxide.",
+     "start": 487.29,
+     "end": 491.68
+    },
+    {
+     "text": "The lungs are the body's **fastest** buffer.",
+     "start": 492.13,
+     "end": 494.3
+    }
+   ],
+   "end": 495.4
+  },
+  {
+   "lec": "L28 · Slide 39–40",
+   "title": "The kidneys: best buffer",
+   "img": null,
+   "terms": [
+    "Only kidneys",
+    "Secrete H⁺",
+    "Make bicarbonate",
+    "Best"
+   ],
+   "seg": "core",
+   "slide": "39–40",
+   "start": 495.4,
+   "tstart": 495.4,
+   "tend": 497.02,
+   "lines": [
+    {
+     "text": "Only the kidneys can get rid of acids other than carbonic acid, and regulate alkaline substances in the blood.",
+     "start": 497.72,
+     "end": 504.57
+    },
+    {
+     "text": "In acidosis, the kidneys reabsorb or make new bicarbonate, and secrete hydrogen ions.",
+     "start": 505.02,
+     "end": 511.02
+    },
+    {
+     "text": "In alkalosis, they excrete bicarbonate in urine and keep hydrogen ions.",
+     "start": 511.47,
+     "end": 516.55
+    },
+    {
+     "text": "They're slower than the lungs, but they're the body's **best**, or strongest, buffer.",
+     "start": 517.0,
+     "end": 521.37
+    },
+    {
+     "text": "Lungs fastest, kidneys best.",
+     "start": 521.82,
+     "end": 523.76
+    }
+   ],
+   "end": 524.86
+  },
+  {
+   "lec": "Beyond the slides",
+   "title": "On the table",
+   "img": null,
+   "terms": [
+    "Diuretics",
+    "Restroom",
+    "Breathing"
+   ],
+   "seg": "table",
+   "start": 524.86,
+   "tstart": 524.86,
+   "tend": 525.61,
+   "lines": [
+    {
+     "text": "This part goes beyond the slides. It won't be on the A&P quiz, but it will come up in the clinic.",
+     "start": 526.31,
+     "end": 532.26
+    },
+    {
+     "text": "Diuretics, water pills, make the kidneys get rid of more water. Clients who take them may need a restroom break, so offer one before you start, and make it easy to pause.",
+     "start": 532.71,
+     "end": 543.48
+    },
+    {
+     "text": "Diuretics usually mean a blood pressure condition, so your intake reading matters.",
+     "start": 543.93,
+     "end": 548.68
+    },
+    {
+     "text": "A client who's anxious and breathing fast can feel dizzy or tingly. That's respiratory alkalosis starting. Slow, easy breathing together helps.",
+     "start": 549.13,
+     "end": 558.4
+    }
+   ],
+   "end": 559.5
+  },
+  {
+   "lec": "After class",
+   "title": "Quick check",
+   "img": null,
+   "terms": [
+    "5 questions"
+   ],
+   "seg": "check",
+   "start": 559.5,
+   "tstart": 559.5,
+   "tend": 560.2,
+   "lines": [
+    {
+     "text": "Quick check. Answer out loud or in your head before the answer plays.",
+     "start": 560.9,
+     "end": 564.74
+    },
+    {
+     "text": "In tubular reabsorption, which direction do substances move?",
+     "start": 565.19,
+     "end": 569.01
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 569.46,
+     "end": 573.46
+    },
+    {
+     "text": "**From filtrate back into the blood.**",
+     "start": 573.46,
+     "end": 575.27
+    },
+    {
+     "text": "Where does most reabsorption happen?",
+     "start": 575.73,
+     "end": 577.46
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 577.91,
+     "end": 581.91
+    },
+    {
+     "text": "**The proximal convoluted tubule.**",
+     "start": 581.91,
+     "end": 583.81
+    },
+    {
+     "text": "Which cells release renin?",
+     "start": 584.26,
+     "end": 585.68
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 586.13,
+     "end": 590.13
+    },
+    {
+     "text": "**The granular, or juxtaglomerular, cells** of the afferent arteriole.",
+     "start": 590.13,
+     "end": 594.35
+    },
+    {
+     "text": "Where is angiotensin one converted to angiotensin two?",
+     "start": 594.8,
+     "end": 598.68
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 599.13,
+     "end": 603.13
+    },
+    {
+     "text": "**In the lungs.**",
+     "start": 603.13,
+     "end": 603.95
+    },
+    {
+     "text": "Which is the fastest buffer, and which is the best?",
+     "start": 604.4,
+     "end": 607.11
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 607.56,
+     "end": 611.56
+    },
+    {
+     "text": "**The lungs are fastest. The kidneys are best.**",
+     "start": 611.56,
+     "end": 614.24
+    }
+   ],
+   "end": 615.34
+  },
+  {
+   "lec": "After class",
+   "title": "Recap",
+   "img": null,
+   "terms": [
+    "Filter · reabsorb · secrete",
+    "ADH · aldosterone · RAAS",
+    "Lungs fastest, kidneys best"
+   ],
+   "seg": "recap",
+   "start": 615.34,
+   "tstart": 615.34,
+   "tend": 615.95,
+   "lines": [
+    {
+     "text": "Urine forms in three steps: filtration out of the glomerulus, reabsorption mostly in the proximal tubule, and secretion mostly in the distal tubule.",
+     "start": 616.65,
+     "end": 626.39
+    },
+    {
+     "text": "The kidneys raise blood pressure with ADH, aldosterone, and the renin-angiotensin-aldosterone system.",
+     "start": 626.84,
+     "end": 634.08
+    },
+    {
+     "text": "Buffers, the lungs, and the kidneys keep blood pH between 7.35 and 7.45.",
+     "start": 634.53,
+     "end": 641.6
+    },
+    {
+     "text": "Next lecture, on Friday: the male reproductive system.",
+     "start": 642.05,
+     "end": 645.61
+    }
+   ],
+   "end": 646.71
+  }
+ ],
+ "duration": 646.71,
+ "audio": "stories/p28.mp3"
+}

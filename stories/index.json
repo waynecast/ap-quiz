@@ -121,6 +121,17 @@
   "lecture_date": "2027-01-05"
  },
  {
+  "id": "p28",
+  "group": "prebrief",
+  "num": 28,
+  "title": "L28 · Urine Formation & Acid–Base",
+  "subtitle": "Filtration, reabsorption, secretion, urine, kidney control of BP, buffers",
+  "lectures": "Lecture 28 · Thu 1/7",
+  "duration": 646.71,
+  "release": "2027-01-06T06:00:00-05:00",
+  "lecture_date": "2027-01-07"
+ },
+ {
   "id": "calcium",
   "group": "thread",
   "num": 1,
