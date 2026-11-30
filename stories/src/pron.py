@@ -255,10 +255,16 @@ LETTER = {"A": "ˈeɪ", "B": "bˈiː", "C": "sˈiː", "D": "dˈiː", "E": "ˈiː
           "O": "ˈoʊ", "P": "pˈiː", "Q": "kjˈuː", "R": "ˈɑːɹ", "S": "ˈɛs", "T": "tˈiː", "U": "jˈuː",
           "V": "vˈiː", "W": "dˈʌbəljuː", "X": "ˈɛks", "Y": "wˈaɪ", "Z": "zˈiː"}
 SAY_AS_WORD = {"SOAP", "AIDS", "COVID", "NASA", "MALT"}
-_ACR = re.compile(r"(?<![A-Za-z'])([A-Z]{2,5})(s?)(?![A-Za-z'])")
+_ACR = re.compile(r"(?<![A-Za-z'])([A-Z]{2,5})(\d*)('s|s)?(?![A-Za-z'])")
+DIGIT = {"0": "zˈiəɹoʊ", "1": "wˈʌn", "2": "tˈuː", "3": "θɹˈiː", "4": "fˈɔːɹ", "5": "fˈaɪv",
+         "6": "sˈɪks", "7": "sˈɛvən", "8": "ˈeɪt", "9": "nˈaɪn"}
 
-def spell(acr, plural=""):
-    return " ".join(LETTER[c] for c in acr) + ("z" if plural else "")
+def spell(acr, digits="", plural=""):
+    """Letters (and any trailing digits, "MA1") spoken one by one; "'s" or "s" adds a final z."""
+    out = " ".join([LETTER[c] for c in acr] + [DIGIT[d] for d in digits])
+    if plural:
+        out += "z"
+    return out
 
 def to_phonemes(text, phonemize):
     """Return a phoneme string with acronyms spelled out and dictionary words swapped in,
@@ -268,7 +274,7 @@ def to_phonemes(text, phonemize):
         if m.group(1) in SAY_AS_WORD:
             continue
         pieces.append(("text", text[pos:m.start()]))
-        pieces.append(("ipa", spell(m.group(1), m.group(2))))
+        pieces.append(("ipa", spell(m.group(1), m.group(2), m.group(3))))
         pos, changed = m.end(), True
     pieces.append(("text", text[pos:]))
     out = []
