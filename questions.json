@@ -14630,8 +14630,8 @@
      "q": "Pelvis handout: which label is the ischium?",
      "a": "B",
      "w": [
-      "A",
       "C",
+      "A",
       "E"
      ],
      "e": "B = Ischium. Lower posterior part of the coxal bone.",
@@ -14672,8 +14672,8 @@
      "q": "Pelvis handout: what does B point to?",
      "a": "Ischium",
      "w": [
-      "Pubis",
       "Ilium",
+      "Pubis",
       "Obturator foramen"
      ],
      "e": "B = Ischium. Lower posterior part of the coxal bone.",
@@ -25496,8 +25496,8 @@
      "q": "Pelvis handout: what does B point to?",
      "a": "Ischium",
      "w": [
-      "Pubis",
       "Ilium",
+      "Pubis",
       "ASIS (anterior superior iliac spine)"
      ],
      "e": "B = Ischium. Lower posterior part of the coxal bone.",
@@ -25511,8 +25511,8 @@
      "q": "Pelvis handout: which label is the ischium?",
      "a": "B",
      "w": [
-      "C",
       "A",
+      "C",
       "#1"
      ],
      "e": "B = Ischium. Lower posterior part of the coxal bone.",
@@ -27188,6 +27188,2920 @@
     }
    ],
    "cards": []
+  },
+  {
+   "id": "q5",
+   "title": "A&P Quiz #5",
+   "lectures": "Lecture 13",
+   "units": {
+    "L13": "Muscle Tissue"
+   },
+   "topics": {
+    "1": "What sets muscle apart from all other tissues",
+    "2": "Cardiac vs. skeletal: scar tissue? voluntary or involuntary?",
+    "3": "Shape of cardiac muscle fibers",
+    "4": "Smooth vs. cardiac vs. skeletal (A)",
+    "5": "The 3rd (oblique) layer of smooth muscle",
+    "6": "What inside a skeletal fiber makes it contract (myofibrils)",
+    "7": "Muscle cell organelles and their 'sarco-' names",
+    "8": "Transverse (T) tubules",
+    "9": "Purpose of the sarcoplasmic reticulum",
+    "10": "Role of tropomyosin",
+    "11": "Sarcomere: the A band",
+    "12": "Sarcomere: the I band",
+    "13": "Sarcomere: the H zone (and M line)",
+    "14": "Which part of the sarcomere binds calcium",
+    "15": "Contraction: which regions get SHORTER",
+    "16": "Contraction: what gets longer / stays the same",
+    "17": "Thick vs. thin filament",
+    "18": "CT wrappings: endomysium, perimysium, epimysium (A)",
+    "19": "CT wrappings: endomysium, perimysium, epimysium (B)",
+    "20": "Tendon vs. ligament",
+    "21": "Aponeurosis",
+    "22": "Fascia",
+    "23": "Size order: myofibril, muscle fiber, fascicle",
+    "24": "Basic unit of muscle: the sarcomere (Z line to Z line)",
+    "25": "Smooth vs. cardiac vs. skeletal (B)"
+   },
+   "questions": [
+    {
+     "topic": 1,
+     "q": "Which characteristic sets muscle tissue apart from ALL other tissue types?",
+     "a": "Contractility",
+     "w": [
+      "Excitability",
+      "Elasticity",
+      "Extensibility"
+     ],
+     "e": "Contractility = the ability to forcibly shorten. Only muscle can do it.",
+     "s": "L13, slide 4",
+     "u": "L13"
+    },
+    {
+     "topic": 1,
+     "q": "Contractility is the ability to:",
+     "a": "Forcibly shorten",
+     "w": [
+      "Be stretched",
+      "Recoil to resting length",
+      "Respond to a stimulus"
+     ],
+     "e": "Contract = forcibly shorten. This is the property unique to muscle.",
+     "s": "L13, slide 4",
+     "u": "L13"
+    },
+    {
+     "topic": 1,
+     "q": "The ability of a muscle to recoil to its resting length after contracting or stretching is called:",
+     "a": "Elasticity",
+     "w": [
+      "Contractility",
+      "Extensibility",
+      "Excitability"
+     ],
+     "e": "Elasticity = spring back to original shape. Extensibility = can be stretched.",
+     "s": "L13, slide 4",
+     "u": "L13"
+    },
+    {
+     "topic": 1,
+     "q": "Excitability (also called irritability or responsiveness) is the ability to:",
+     "a": "Receive and respond to a stimulus",
+     "w": [
+      "Forcibly shorten",
+      "Be stretched",
+      "Return to resting length"
+     ],
+     "e": "Nerve and muscle both have excitability, so it is not unique to muscle.",
+     "s": "L13, slide 4",
+     "u": "L13"
+    },
+    {
+     "topic": 1,
+     "q": "The ability of a muscle to be stretched is called:",
+     "a": "Extensibility",
+     "w": [
+      "Elasticity",
+      "Contractility",
+      "Excitability"
+     ],
+     "e": "EXTENSibility = EXTEND it (stretch). Elasticity = snap back.",
+     "s": "L13, slide 4",
+     "u": "L13"
+    },
+    {
+     "topic": 1,
+     "q": "A muscle shortens forcefully, then springs back to its resting length. Which two properties are these, in order?",
+     "a": "Contractility, then elasticity",
+     "w": [
+      "Elasticity, then contractility",
+      "Excitability, then extensibility",
+      "Extensibility, then excitability"
+     ],
+     "e": "Shorten = contractility. Return to original shape = elasticity.",
+     "s": "L13, slide 4",
+     "u": "L13"
+    },
+    {
+     "topic": 1,
+     "q": "Which prefixes all refer to muscle?",
+     "a": "Myo-, sarco-, mys-",
+     "w": [
+      "Osteo-, chondro-, myo-",
+      "Neuro-, sarco-, derm-",
+      "Hema-, mys-, cyto-"
+     ],
+     "e": "Myo- (myofibril), sarco- (sarcomere), mys- (endomysium) all mean muscle.",
+     "s": "L13, slide 4",
+     "u": "L13"
+    },
+    {
+     "topic": 1,
+     "q": "Muscle tissue has four characteristics. Which list is correct?",
+     "a": "Contractility, excitability, extensibility, elasticity",
+     "w": [
+      "Contractility, conductivity, secretion, absorption",
+      "Excitability, avascularity, polarity, regeneration",
+      "Elasticity, filtration, extensibility, conductivity"
+     ],
+     "e": "The 4 E's & C: contractility, excitability, extensibility, elasticity.",
+     "s": "L13, slide 4",
+     "u": "L13"
+    },
+    {
+     "topic": 2,
+     "q": "When cardiac muscle is damaged (for example, in a heart attack), the heart:",
+     "a": "Forms scar tissue; it does not regenerate",
+     "w": [
+      "Regenerates new cardiac muscle cells",
+      "Replaces it with smooth muscle",
+      "Grows new skeletal muscle in its place"
+     ],
+     "e": "Cardiac muscle is amitotic (does NOT divide), so dead tissue is replaced by fibrous scar tissue.",
+     "s": "L13, slide 12; textbook Ch. 3 (tissue repair)",
+     "u": "L13"
+    },
+    {
+     "topic": 2,
+     "q": "Why does the heart heal with scar tissue instead of new muscle?",
+     "a": "Cardiac muscle cells are amitotic (don't divide)",
+     "w": [
+      "Cardiac muscle has no blood supply",
+      "Cardiac muscle is multinucleated",
+      "Cardiac muscle is non-striated"
+     ],
+     "e": "No mitosis = no new muscle cells. Connective (scar) tissue fills the gap.",
+     "s": "L13, slide 12; textbook Ch. 3 (tissue repair)",
+     "u": "L13"
+    },
+    {
+     "topic": 2,
+     "q": "Which type of muscle is under voluntary (conscious) control?",
+     "a": "Skeletal",
+     "w": [
+      "Cardiac",
+      "Smooth",
+      "Both cardiac and smooth"
+     ],
+     "e": "Skeletal = voluntary. Cardiac and smooth = involuntary.",
+     "s": "L13, slides 9, 12",
+     "u": "L13"
+    },
+    {
+     "topic": 2,
+     "q": "Which muscle is involuntary?",
+     "a": "Cardiac",
+     "w": [
+      "Skeletal",
+      "Biceps brachii",
+      "Muscles that attach to bones"
+     ],
+     "e": "Cardiac is involuntary (so is smooth). Skeletal is voluntary.",
+     "s": "L13, slide 12",
+     "u": "L13"
+    },
+    {
+     "topic": 2,
+     "q": "Cardiac and skeletal muscle are alike because both are:",
+     "a": "Striated and amitotic",
+     "w": [
+      "Voluntary and multinucleated",
+      "Branched and uninucleate",
+      "Fusiform and mitotic"
+     ],
+     "e": "Both have stripes and neither divides. They differ in control, shape and nuclei.",
+     "s": "L13, slides 9, 12",
+     "u": "L13"
+    },
+    {
+     "topic": 2,
+     "q": "Which feature is found in cardiac muscle but NOT skeletal muscle?",
+     "a": "Intercalated discs",
+     "w": [
+      "Striations",
+      "Myofibrils",
+      "Sarcomeres"
+     ],
+     "e": "Intercalated discs (desmosomes + gap junctions) are unique to cardiac muscle.",
+     "s": "L13, slide 13",
+     "u": "L13"
+    },
+    {
+     "topic": 2,
+     "q": "Skeletal muscle fibers are multinucleated. Cardiac muscle cells are usually:",
+     "a": "Uninucleate (sometimes binucleate)",
+     "w": [
+      "Multinucleated",
+      "Without a nucleus",
+      "Always binucleate"
+     ],
+     "e": "Cardiac: usually 1 nucleus, sometimes 2. Skeletal: many, because myoblasts fuse.",
+     "s": "L13, slides 9, 12",
+     "u": "L13"
+    },
+    {
+     "topic": 2,
+     "q": "Which statement about cardiac vs. skeletal muscle is TRUE?",
+     "a": "Cardiac is involuntary; skeletal is voluntary",
+     "w": [
+      "Cardiac is voluntary; skeletal is involuntary",
+      "Both are voluntary",
+      "Both can regenerate by mitosis"
+     ],
+     "e": "You can't consciously control your heartbeat.",
+     "s": "L13, slides 9, 12",
+     "u": "L13"
+    },
+    {
+     "topic": 2,
+     "q": "Skeletal muscle fibers are long and cylindrical. Cardiac muscle cells are:",
+     "a": "Short, thick and branched",
+     "w": [
+      "Long and cylindrical too",
+      "Fusiform (spindle-shaped)",
+      "Flat and scale-like"
+     ],
+     "e": "Cardiac: branched (Y-shaped), short and thick.",
+     "s": "L13, slide 12",
+     "u": "L13"
+    },
+    {
+     "topic": 3,
+     "q": "What shape are cardiac muscle cells?",
+     "a": "Branched (Y-shaped)",
+     "w": [
+      "Long and cylindrical",
+      "Fusiform (spindle-shaped)",
+      "Round"
+     ],
+     "e": "Cardiac cells branch like a Y and link end to end at intercalated discs.",
+     "s": "L13, slide 12",
+     "u": "L13"
+    },
+    {
+     "topic": 3,
+     "q": "Cardiac muscle cells are described as:",
+     "a": "Short, thick and branched",
+     "w": [
+      "Long, thin and unbranched",
+      "Spindle-shaped with tapered ends",
+      "Up to 12 inches long"
+     ],
+     "e": "Short, thick, branched (Y-shaped).",
+     "s": "L13, slide 12",
+     "u": "L13"
+    },
+    {
+     "topic": 3,
+     "q": "Cardiac muscle's striations look less uniform than skeletal muscle's because:",
+     "a": "The cells branch",
+     "w": [
+      "It has no sarcomeres",
+      "It is fusiform",
+      "It has many nuclei"
+     ],
+     "e": "Branching makes the stripe pattern less even.",
+     "s": "L13, slide 12",
+     "u": "L13"
+    },
+    {
+     "topic": 3,
+     "q": "In a cardiac muscle slide, the dark lines where branched cells join end to end are:",
+     "a": "Intercalated discs",
+     "w": [
+      "Z discs",
+      "Gap zones",
+      "Tendons"
+     ],
+     "e": "Intercalated discs connect neighboring cardiac cells.",
+     "s": "L13, slides 13, 15",
+     "u": "L13"
+    },
+    {
+     "topic": 3,
+     "q": "A muscle cell that is branched, striated and has 1–2 nuclei is:",
+     "a": "Cardiac",
+     "w": [
+      "Skeletal",
+      "Smooth",
+      "Multi-unit smooth"
+     ],
+     "e": "Branched + striated = cardiac.",
+     "s": "L13, slide 12",
+     "u": "L13"
+    },
+    {
+     "topic": 3,
+     "q": "Intercalated discs contain which two structures?",
+     "a": "Desmosomes and gap junctions",
+     "w": [
+      "Tight junctions and T-tubules",
+      "Sarcomeres and tendons",
+      "Myofibrils and the SR"
+     ],
+     "e": "Desmosomes resist mechanical stress; gap junctions let ions pass to the next cell.",
+     "s": "L13, slide 13",
+     "u": "L13"
+    },
+    {
+     "topic": 3,
+     "q": "Which shape belongs to which muscle? (skeletal / cardiac / smooth)",
+     "a": "Cylindrical / branched / fusiform",
+     "w": [
+      "Branched / cylindrical / fusiform",
+      "Fusiform / branched / cylindrical",
+      "Cylindrical / fusiform / branched"
+     ],
+     "e": "Skeletal: long cylinder. Cardiac: branched Y. Smooth: fusiform.",
+     "s": "L13, slides 9, 12, 16",
+     "u": "L13"
+    },
+    {
+     "topic": 3,
+     "q": "The gap junctions in cardiac muscle's intercalated discs allow:",
+     "a": "Ions to pass between neighboring cells",
+     "w": [
+      "The cells to divide",
+      "Calcium to be stored",
+      "The muscle to attach to bone"
+     ],
+     "e": "Communicating junctions: ions flow cell to cell, so the heart contracts as a unit.",
+     "s": "L13, slide 13",
+     "u": "L13"
+    },
+    {
+     "topic": 4,
+     "q": "Which muscle type is mitotic (its cells DO divide)?",
+     "a": "Smooth",
+     "w": [
+      "Skeletal",
+      "Cardiac",
+      "Skeletal and cardiac"
+     ],
+     "e": "Smooth = mitotic. Skeletal and cardiac = amitotic.",
+     "s": "L13, slides 9, 12, 16",
+     "u": "L13"
+    },
+    {
+     "topic": 4,
+     "q": "Which muscle type is NON-striated?",
+     "a": "Smooth",
+     "w": [
+      "Skeletal",
+      "Cardiac",
+      "All three are striated"
+     ],
+     "e": "Smooth muscle has no stripes; that's why it is called 'smooth'.",
+     "s": "L13, slide 16",
+     "u": "L13"
+    },
+    {
+     "topic": 4,
+     "q": "Which muscle is found ONLY in the heart?",
+     "a": "Cardiac",
+     "w": [
+      "Smooth",
+      "Skeletal",
+      "Visceral"
+     ],
+     "e": "Cardiac is in the heart only.",
+     "s": "L13, slides 5, 12",
+     "u": "L13"
+    },
+    {
+     "topic": 4,
+     "q": "Smooth muscle is found in:",
+     "a": "Walls of hollow organs",
+     "w": [
+      "The heart only",
+      "Attached to bones",
+      "Tendons"
+     ],
+     "e": "Stomach, intestines, blood vessels, bladder, uterus…",
+     "s": "L13, slides 5, 16",
+     "u": "L13"
+    },
+    {
+     "topic": 4,
+     "q": "Which muscle type is multinucleated?",
+     "a": "Skeletal",
+     "w": [
+      "Cardiac",
+      "Smooth",
+      "All three"
+     ],
+     "e": "Myoblasts fuse during development to form one fiber with many nuclei.",
+     "s": "L13, slide 9",
+     "u": "L13"
+    },
+    {
+     "topic": 4,
+     "q": "Which muscle type is the most abundant (30–40% of body mass)?",
+     "a": "Skeletal",
+     "w": [
+      "Smooth",
+      "Cardiac",
+      "They are equal"
+     ],
+     "e": "Skeletal muscle attaches to bones and crosses joints.",
+     "s": "L13, slides 5, 8",
+     "u": "L13"
+    },
+    {
+     "topic": 4,
+     "q": "Smooth muscle cells are best described as:",
+     "a": "Fusiform, uninucleate, non-striated, involuntary",
+     "w": [
+      "Branched, uninucleate, striated, involuntary",
+      "Cylindrical, multinucleated, striated, voluntary",
+      "Fusiform, multinucleated, striated, voluntary"
+     ],
+     "e": "Spindle-shaped, 1 nucleus, no stripes, involuntary, mitotic.",
+     "s": "L13, slide 16",
+     "u": "L13"
+    },
+    {
+     "topic": 4,
+     "q": "Which muscle is voluntary, striated and multinucleated?",
+     "a": "Skeletal",
+     "w": [
+      "Cardiac",
+      "Smooth",
+      "Visceral"
+     ],
+     "e": "Skeletal: voluntary, long cylinders, many nuclei, striated, amitotic.",
+     "s": "L13, slide 9",
+     "u": "L13"
+    },
+    {
+     "topic": 4,
+     "q": "Which pair of muscle types are BOTH involuntary?",
+     "a": "Cardiac and smooth",
+     "w": [
+      "Skeletal and cardiac",
+      "Skeletal and smooth",
+      "Only skeletal"
+     ],
+     "e": "Only skeletal is voluntary.",
+     "s": "L13, slides 12, 16",
+     "u": "L13"
+    },
+    {
+     "topic": 5,
+     "q": "Which two organs have a THIRD layer of smooth muscle?",
+     "a": "Stomach and uterus",
+     "w": [
+      "Heart and lungs",
+      "Esophagus and bladder",
+      "Small intestine and kidney"
+     ],
+     "e": "Stomach and uterus add an oblique layer.",
+     "s": "L13, slide 18",
+     "u": "L13"
+    },
+    {
+     "topic": 5,
+     "q": "What is the third layer of smooth muscle called?",
+     "a": "Oblique layer",
+     "w": [
+      "Transverse layer",
+      "Circular layer",
+      "Longitudinal layer"
+     ],
+     "e": "Oblique = runs at an angle, in addition to circular and longitudinal.",
+     "s": "L13, slide 18",
+     "u": "L13"
+    },
+    {
+     "topic": 5,
+     "q": "The oblique layer of smooth muscle runs:",
+     "a": "At an angle",
+     "w": [
+      "Around the organ in rings",
+      "Along the length of the organ",
+      "Straight up and down through the wall"
+     ],
+     "e": "Oblique = slanted, at an angle.",
+     "s": "L13, slide 18",
+     "u": "L13"
+    },
+    {
+     "topic": 5,
+     "q": "Visceral smooth muscle usually has two layers. They are:",
+     "a": "Inner circular and outer longitudinal",
+     "w": [
+      "Inner longitudinal and outer circular",
+      "Inner oblique and outer circular",
+      "Inner circular and outer oblique"
+     ],
+     "e": "Circular inside, longitudinal outside; stomach and uterus add an oblique layer.",
+     "s": "L13, slide 18",
+     "u": "L13"
+    },
+    {
+     "topic": 5,
+     "q": "The stomach has three smooth muscle layers. Which list is correct?",
+     "a": "Circular, longitudinal, oblique",
+     "w": [
+      "Circular, longitudinal, transverse",
+      "Endomysium, perimysium, epimysium",
+      "Oblique, striated, cardiac"
+     ],
+     "e": "The 3rd (oblique) layer lets the stomach churn food.",
+     "s": "L13, slide 18",
+     "u": "L13"
+    },
+    {
+     "topic": 5,
+     "q": "Which organ does NOT normally have an oblique smooth muscle layer?",
+     "a": "Bladder",
+     "w": [
+      "Stomach",
+      "Uterus",
+      "None of these; all three have it"
+     ],
+     "e": "The slides list only the stomach and uterus.",
+     "s": "L13, slide 18",
+     "u": "L13"
+    },
+    {
+     "topic": 5,
+     "q": "The layered smooth muscle with a possible oblique layer is which type?",
+     "a": "Visceral (single-unit) smooth muscle",
+     "w": [
+      "Multi-unit smooth muscle",
+      "Cardiac muscle",
+      "Skeletal muscle"
+     ],
+     "e": "Visceral (single-unit) is the common type in hollow organ walls. Multi-unit is rare (iris, arrector pili).",
+     "s": "L13, slides 18–19",
+     "u": "L13"
+    },
+    {
+     "topic": 5,
+     "q": "Why does the uterus benefit from a third (oblique) layer?",
+     "a": "It helps expel the baby during childbirth",
+     "w": [
+      "It stores calcium",
+      "It lets the uterus contract voluntarily",
+      "It attaches the uterus to bone"
+     ],
+     "e": "Smooth muscle in the female reproductive system expels the baby during childbirth.",
+     "s": "L13, slides 17–18",
+     "u": "L13"
+    },
+    {
+     "topic": 6,
+     "q": "What inside a skeletal muscle fiber makes it contract?",
+     "a": "Myofibrils",
+     "w": [
+      "Mitochondria",
+      "Nuclei",
+      "Endomysium"
+     ],
+     "e": "Myofibrils are made of contractile myofilaments (actin + myosin).",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 6,
+     "q": "Myofibrils fill about what percent of a muscle fiber?",
+     "a": "80%",
+     "w": [
+      "10%",
+      "30%",
+      "50%"
+     ],
+     "e": "Long ribbon-like organelles filling 80% of the fiber.",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 6,
+     "q": "Myofibrils are made of contractile proteins called:",
+     "a": "Myofilaments (actin and myosin)",
+     "w": [
+      "Collagen and elastin",
+      "Keratin and melanin",
+      "Fascicles"
+     ],
+     "e": "Myofibril = bundle of myofilaments.",
+     "s": "L13, slides 23, 25",
+     "u": "L13"
+    },
+    {
+     "topic": 6,
+     "q": "Myofibrils are described as:",
+     "a": "Long, ribbon-like organelles",
+     "w": [
+      "Round storage sacs",
+      "Tubes from the cell membrane",
+      "Connective tissue sheets"
+     ],
+     "e": "They run the length of the muscle fiber.",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 6,
+     "q": "A muscle fiber is a bundle of:",
+     "a": "Myofibrils",
+     "w": [
+      "Fascicles",
+      "Muscles",
+      "Tendons"
+     ],
+     "e": "Fiber (cell) → contains myofibrils → made of myofilaments.",
+     "s": "L13, slide 29",
+     "u": "L13"
+    },
+    {
+     "topic": 6,
+     "q": "Myofilaments within myofibrils are arranged in repeating units called:",
+     "a": "Sarcomeres",
+     "w": [
+      "Fascicles",
+      "T-tubules",
+      "Terminal cisternae"
+     ],
+     "e": "Many sarcomeres in a row make up the length of a myofibril.",
+     "s": "L13, slides 28, 31",
+     "u": "L13"
+    },
+    {
+     "topic": 6,
+     "q": "The striped look of skeletal muscle comes from:",
+     "a": "Overlapping thick and thin filaments in sarcomeres",
+     "w": [
+      "Many nuclei in a row",
+      "Intercalated discs",
+      "Layers of fascia"
+     ],
+     "e": "Repeating sarcomeres inside the myofibrils make the striations.",
+     "s": "L13, slide 31",
+     "u": "L13"
+    },
+    {
+     "topic": 6,
+     "q": "Which organelle is the contractile part of the skeletal muscle cell?",
+     "a": "Myofibril",
+     "w": [
+      "Sarcolemma",
+      "Sarcoplasm",
+      "Terminal cisterna"
+     ],
+     "e": "Sarcolemma = membrane, sarcoplasm = cytoplasm, terminal cisterna = calcium sac.",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 7,
+     "q": "The sarcoplasmic reticulum is the muscle cell's version of the:",
+     "a": "Smooth endoplasmic reticulum",
+     "w": [
+      "Golgi apparatus",
+      "Nucleus",
+      "Plasma membrane"
+     ],
+     "e": "SR = smooth ER of a muscle cell.",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 7,
+     "q": "The sarcolemma is the muscle fiber's:",
+     "a": "Plasma membrane",
+     "w": [
+      "Cytoplasm",
+      "Smooth ER",
+      "Contractile unit"
+     ],
+     "e": "Lemma = husk/membrane.",
+     "s": "L13, slide 22",
+     "u": "L13"
+    },
+    {
+     "topic": 7,
+     "q": "The sarcoplasm is the muscle fiber's:",
+     "a": "Cytoplasm",
+     "w": [
+      "Plasma membrane",
+      "Smooth ER",
+      "Nucleus"
+     ],
+     "e": "Sarco- (muscle) + plasm (cytoplasm).",
+     "s": "L13, slide 22",
+     "u": "L13"
+    },
+    {
+     "topic": 7,
+     "q": "Another name for a skeletal muscle cell is a:",
+     "a": "Muscle fiber",
+     "w": [
+      "Myofibril",
+      "Fascicle",
+      "Sarcomere"
+     ],
+     "e": "Muscle fiber = one skeletal muscle cell.",
+     "s": "L13, slide 22",
+     "u": "L13"
+    },
+    {
+     "topic": 7,
+     "q": "Match: SR / sarcolemma / sarcoplasm",
+     "a": "Smooth ER / plasma membrane / cytoplasm",
+     "w": [
+      "Plasma membrane / smooth ER / cytoplasm",
+      "Cytoplasm / plasma membrane / smooth ER",
+      "Smooth ER / cytoplasm / plasma membrane"
+     ],
+     "e": "Reticulum = network (ER); lemma = membrane; plasm = cytoplasm.",
+     "s": "L13, slides 22–23",
+     "u": "L13"
+    },
+    {
+     "topic": 7,
+     "q": "Sacs of the sarcoplasmic reticulum next to the T-tubules are called:",
+     "a": "Terminal cisternae",
+     "w": [
+      "Sarcomeres",
+      "Intercalated discs",
+      "Myofibrils"
+     ],
+     "e": "Terminal cisternae are the calcium reservoirs.",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 7,
+     "q": "Which structure is the muscle cell's version of the cytoplasm?",
+     "a": "Sarcoplasm",
+     "w": [
+      "Sarcolemma",
+      "Sarcomere",
+      "Sarcoplasmic reticulum"
+     ],
+     "e": "Sarcoplasm = cytoplasm.",
+     "s": "L13, slide 22",
+     "u": "L13"
+    },
+    {
+     "topic": 7,
+     "q": "Which 'sarco-' term is NOT an organelle or cell part, but the contractile UNIT made of filaments?",
+     "a": "Sarcomere",
+     "w": [
+      "Sarcolemma",
+      "Sarcoplasm",
+      "Sarcoplasmic reticulum"
+     ],
+     "e": "Sarcomere = Z disc to Z disc, the unit of contraction.",
+     "s": "L13, slides 22–23, 31",
+     "u": "L13"
+    },
+    {
+     "topic": 8,
+     "q": "Transverse (T) tubules are:",
+     "a": "Deep invaginations of the sarcolemma into the muscle fiber",
+     "w": [
+      "Sacs of SR that store calcium",
+      "Bundles of muscle fibers",
+      "Thick filaments"
+     ],
+     "e": "The cell membrane dips deep inside the fiber, reaching the SR.",
+     "s": "L13, slide 22",
+     "u": "L13"
+    },
+    {
+     "topic": 8,
+     "q": "T-tubules carry what into the muscle cell?",
+     "a": "Electrical signals (impulses)",
+     "w": [
+      "Calcium from the blood",
+      "ATP",
+      "Oxygen"
+     ],
+     "e": "Lined with voltage-gated channels that conduct impulses deep into the fiber.",
+     "s": "L13, slide 22",
+     "u": "L13"
+    },
+    {
+     "topic": 8,
+     "q": "T-tubules extend from the sarcolemma down to which structure?",
+     "a": "Sarcoplasmic reticulum",
+     "w": [
+      "The nucleus",
+      "The Z disc of the tendon",
+      "The epimysium"
+     ],
+     "e": "They reach the SR so the impulse can trigger calcium release.",
+     "s": "L13, slide 22",
+     "u": "L13"
+    },
+    {
+     "topic": 8,
+     "q": "T-tubules are lined with:",
+     "a": "Voltage-gated channels",
+     "w": [
+      "Myosin heads",
+      "Collagen fibers",
+      "Calcium-binding troponin"
+     ],
+     "e": "Voltage-gated channels help conduct the impulse.",
+     "s": "L13, slide 22",
+     "u": "L13"
+    },
+    {
+     "topic": 8,
+     "q": "T-tubules are part of which structure, folded inward?",
+     "a": "Sarcolemma (plasma membrane)",
+     "w": [
+      "Sarcoplasmic reticulum",
+      "Myofibril",
+      "Endomysium"
+     ],
+     "e": "Invaginations of the sarcolemma.",
+     "s": "L13, slide 22",
+     "u": "L13"
+    },
+    {
+     "topic": 8,
+     "q": "The terminal cisternae sit right next to the:",
+     "a": "T-tubules",
+     "w": [
+      "Tendons",
+      "Intercalated discs",
+      "M line"
+     ],
+     "e": "Terminal cisternae = SR sacs adjacent to T-tubules.",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 8,
+     "q": "What does 'transverse' tell you about T-tubules?",
+     "a": "They run across (crosswise into) the fiber",
+     "w": [
+      "They run along the length of a tendon",
+      "They are made of actin",
+      "They are only in cardiac muscle"
+     ],
+     "e": "Transverse = across. They plunge inward across the fiber.",
+     "s": "L13, slide 22",
+     "u": "L13"
+    },
+    {
+     "topic": 9,
+     "q": "What is the purpose of the sarcoplasmic reticulum?",
+     "a": "Store calcium and release it on demand",
+     "w": [
+      "Make ATP",
+      "Conduct impulses from the nerve",
+      "Anchor thin filaments"
+     ],
+     "e": "SR stores Ca2+ and releases it when the muscle is stimulated.",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 9,
+     "q": "Which ion does the sarcoplasmic reticulum store?",
+     "a": "Calcium",
+     "w": [
+      "Sodium",
+      "Potassium",
+      "Chloride"
+     ],
+     "e": "Calcium triggers contraction by binding troponin.",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 9,
+     "q": "The slide compares the SR to:",
+     "a": "A membrane netting around other organelles",
+     "w": [
+      "A cardboard box around straws",
+      "A zipper",
+      "A battery"
+     ],
+     "e": "SR = netting around the myofibrils.",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 9,
+     "q": "The calcium reservoirs of the SR are called:",
+     "a": "Terminal cisternae",
+     "w": [
+      "T-tubules",
+      "H zones",
+      "Gap junctions"
+     ],
+     "e": "SR sacs next to T-tubules.",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 9,
+     "q": "If the SR did not release calcium, the muscle would:",
+     "a": "Not contract",
+     "w": [
+      "Contract nonstop",
+      "Grow new fibers",
+      "Become striated"
+     ],
+     "e": "Sliding continues only as long as calcium is present.",
+     "s": "L13, slides 23, 37",
+     "u": "L13"
+    },
+    {
+     "topic": 9,
+     "q": "Where is the calcium that triggers skeletal muscle contraction stored?",
+     "a": "Sarcoplasmic reticulum",
+     "w": [
+      "Sarcolemma",
+      "Nucleus",
+      "Endomysium"
+     ],
+     "e": "SR (especially the terminal cisternae).",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 9,
+     "q": "The sarcoplasmic reticulum is which organelle, adapted for muscle?",
+     "a": "Smooth ER",
+     "w": [
+      "Rough ER",
+      "Mitochondrion",
+      "Lysosome"
+     ],
+     "e": "In other cells, smooth ER also stores calcium.",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 10,
+     "q": "What is the role of tropomyosin?",
+     "a": "It covers the myosin-binding sites on actin",
+     "w": [
+      "It binds calcium",
+      "It stores calcium",
+      "It forms the thick filament"
+     ],
+     "e": "At rest, tropomyosin blocks the sites so myosin can't attach.",
+     "s": "L13, slide 27",
+     "u": "L13"
+    },
+    {
+     "topic": 10,
+     "q": "Tropomyosin is described as:",
+     "a": "A short, thin, twisted filament",
+     "w": [
+      "A ball-like protein",
+      "A thick filament with heads",
+      "A membrane netting"
+     ],
+     "e": "Tropomyosin = twisted strand. Troponin = ball-like.",
+     "s": "L13, slide 27",
+     "u": "L13"
+    },
+    {
+     "topic": 10,
+     "q": "Tropomyosin and troponin are called:",
+     "a": "Regulatory proteins",
+     "w": [
+      "Contractile myofilaments",
+      "Connective tissue fibers",
+      "Hormones"
+     ],
+     "e": "They control when myosin can bind actin.",
+     "s": "L13, slides 26–27",
+     "u": "L13"
+    },
+    {
+     "topic": 10,
+     "q": "Tropomyosin is part of which filament?",
+     "a": "Thin filament (actin)",
+     "w": [
+      "Thick filament (myosin)",
+      "The Z disc",
+      "The sarcolemma"
+     ],
+     "e": "Actin (thin) filament = actin + tropomyosin + troponin.",
+     "s": "L13, slide 26",
+     "u": "L13"
+    },
+    {
+     "topic": 10,
+     "q": "Troponin is attached to which protein?",
+     "a": "Tropomyosin",
+     "w": [
+      "Myosin",
+      "Collagen",
+      "Titin"
+     ],
+     "e": "Troponin balls sit on the tropomyosin strand.",
+     "s": "L13, slide 27",
+     "u": "L13"
+    },
+    {
+     "topic": 10,
+     "q": "At rest, myosin heads can't grab actin because:",
+     "a": "Tropomyosin blocks the myosin-binding sites",
+     "w": [
+      "Troponin is missing",
+      "ATP blocks the heads",
+      "The Z discs are too far apart"
+     ],
+     "e": "Calcium must bind troponin to move tropomyosin off the sites.",
+     "s": "L13, slide 27",
+     "u": "L13"
+    },
+    {
+     "topic": 10,
+     "q": "When calcium binds troponin, tropomyosin:",
+     "a": "Moves aside and exposes the myosin-binding sites",
+     "w": [
+      "Binds the calcium too",
+      "Breaks into pieces",
+      "Attaches to the Z disc"
+     ],
+     "e": "Then myosin heads attach to actin and pull.",
+     "s": "L13, slides 26–27",
+     "u": "L13"
+    },
+    {
+     "topic": 10,
+     "q": "Which protein is the 'cover' and which is the 'calcium switch'?",
+     "a": "Tropomyosin covers; troponin binds calcium",
+     "w": [
+      "Troponin covers; tropomyosin binds calcium",
+      "Myosin covers; actin binds calcium",
+      "Actin covers; myosin binds calcium"
+     ],
+     "e": "Tropomyosin = cover. Troponin = calcium binding site.",
+     "s": "L13, slide 27",
+     "u": "L13"
+    },
+    {
+     "topic": 11,
+     "q": "The A band contains:",
+     "a": "The full length of the thick filament plus overlapping thin filament",
+     "w": [
+      "Only thin filament",
+      "Only thick filament",
+      "Only the Z disc"
+     ],
+     "e": "A band = whole thick filament (myosin) plus any overlapping actin.",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 11,
+     "q": "Which band is the DARK band?",
+     "a": "A band",
+     "w": [
+      "I band",
+      "Z disc",
+      "H zone"
+     ],
+     "e": "A = dArk. I = lIght.",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 11,
+     "q": "Which band does NOT change length during contraction?",
+     "a": "A band",
+     "w": [
+      "I band",
+      "H zone",
+      "The whole sarcomere"
+     ],
+     "e": "The thick filament doesn't shorten, so the A band stays the same.",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 11,
+     "q": "The A band is defined by the length of which filament?",
+     "a": "Myosin (thick)",
+     "w": [
+      "Actin (thin)",
+      "Tropomyosin",
+      "Collagen"
+     ],
+     "e": "It runs the entire length of the thick filament.",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 11,
+     "q": "Which proteins are found in the A band?",
+     "a": "Myosin and actin",
+     "w": [
+      "Actin only",
+      "Myosin only",
+      "Collagen and elastin"
+     ],
+     "e": "Thick (myosin) for its full length, plus overlapping thin (actin).",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 11,
+     "q": "The H zone and M line are found in the center of which band?",
+     "a": "A band",
+     "w": [
+      "I band",
+      "Z disc",
+      "Endomysium"
+     ],
+     "e": "H zone = central part of the A band; M line = center of H zone.",
+     "s": "L13, slide 35",
+     "u": "L13"
+    },
+    {
+     "topic": 11,
+     "q": "Memory trick for the A band:",
+     "a": "A = dArk, and it stays the sAme",
+     "w": [
+      "A = Actin only",
+      "A = disAppears",
+      "A = Anchors thin filaments"
+     ],
+     "e": "Dark, and does not change length.",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 12,
+     "q": "The I band contains:",
+     "a": "Only thin filament (actin)",
+     "w": [
+      "Only thick filament",
+      "Thick and thin overlapping",
+      "Only the M line"
+     ],
+     "e": "I band = end regions with ONLY thin filament.",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 12,
+     "q": "Which band is the LIGHT band?",
+     "a": "I band",
+     "w": [
+      "A band",
+      "M line",
+      "Dark band"
+     ],
+     "e": "I = lIght.",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 12,
+     "q": "At maximum contraction, which band disappears?",
+     "a": "I band",
+     "w": [
+      "A band",
+      "Z disc",
+      "M line"
+     ],
+     "e": "The I band (and H zone) disappear as thin filaments slide in.",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 12,
+     "q": "The I band sits on both sides of which line?",
+     "a": "Z disc",
+     "w": [
+      "M line",
+      "H zone",
+      "A band center"
+     ],
+     "e": "Each I band straddles a Z disc, half in each sarcomere.",
+     "s": "L13, slides 33–34",
+     "u": "L13"
+    },
+    {
+     "topic": 12,
+     "q": "Which protein is found in the I band?",
+     "a": "Actin",
+     "w": [
+      "Myosin",
+      "Myosin and actin",
+      "Collagen"
+     ],
+     "e": "Thin filament only.",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 12,
+     "q": "Memory trick for the I band:",
+     "a": "I = lIght, thIn only",
+     "w": [
+      "I = Inside the H zone",
+      "I = Includes myosin",
+      "I = Immovable"
+     ],
+     "e": "Light band, thin filament only.",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 12,
+     "q": "Where in the sarcomere are the I bands?",
+     "a": "At the end regions",
+     "w": [
+      "In the exact center",
+      "Only around the M line",
+      "Outside the muscle fiber"
+     ],
+     "e": "The ends, next to the Z discs.",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 13,
+     "q": "The H zone contains:",
+     "a": "Only thick filament (myosin)",
+     "w": [
+      "Only thin filament",
+      "Thick and thin overlapping",
+      "Only Z discs"
+     ],
+     "e": "H zone = center of the A band where thin filaments don't reach.",
+     "s": "L13, slide 35",
+     "u": "L13"
+    },
+    {
+     "topic": 13,
+     "q": "Where is the H zone?",
+     "a": "The center of the A band",
+     "w": [
+      "The end of the sarcomere",
+      "Inside the I band",
+      "Around the Z disc"
+     ],
+     "e": "Most central portion of the A band.",
+     "s": "L13, slide 35",
+     "u": "L13"
+    },
+    {
+     "topic": 13,
+     "q": "What happens to the H zone at maximum contraction?",
+     "a": "It disappears",
+     "w": [
+      "It gets longer",
+      "It stays the same",
+      "It becomes the I band"
+     ],
+     "e": "Thin filaments slide in and fill it.",
+     "s": "L13, slide 35",
+     "u": "L13"
+    },
+    {
+     "topic": 13,
+     "q": "The M line:",
+     "a": "Anchors thick filaments and keeps them aligned",
+     "w": [
+      "Anchors thin filaments",
+      "Binds calcium",
+      "Marks the end of the sarcomere"
+     ],
+     "e": "M line = center of the H zone; holds the myosin in line.",
+     "s": "L13, slide 35",
+     "u": "L13"
+    },
+    {
+     "topic": 13,
+     "q": "Which protein is in the H zone?",
+     "a": "Myosin",
+     "w": [
+      "Actin",
+      "Actin and myosin",
+      "Troponin only"
+     ],
+     "e": "Thick filament only.",
+     "s": "L13, slide 35",
+     "u": "L13"
+    },
+    {
+     "topic": 13,
+     "q": "From the center of a sarcomere outward, the order is:",
+     "a": "M line → H zone → rest of A band → I band → Z disc",
+     "w": [
+      "Z disc → I band → A band → H zone → M line",
+      "H zone → M line → I band → A band → Z disc",
+      "M line → I band → H zone → Z disc → A band"
+     ],
+     "e": "Center (M) out to the end (Z).",
+     "s": "L13, slides 33, 35",
+     "u": "L13"
+    },
+    {
+     "topic": 13,
+     "q": "Which region of the sarcomere has myosin but NO actin?",
+     "a": "H zone",
+     "w": [
+      "I band",
+      "Z disc",
+      "Overlap zone of the A band"
+     ],
+     "e": "H zone = thick only. I band = thin only.",
+     "s": "L13, slide 35",
+     "u": "L13"
+    },
+    {
+     "topic": 14,
+     "q": "Which part of the sarcomere binds calcium?",
+     "a": "Troponin",
+     "w": [
+      "Tropomyosin",
+      "Myosin",
+      "Z disc"
+     ],
+     "e": "Troponin has the binding site for calcium ions.",
+     "s": "L13, slide 27",
+     "u": "L13"
+    },
+    {
+     "topic": 14,
+     "q": "Troponin is shaped like a:",
+     "a": "Ball",
+     "w": [
+      "Twisted strand",
+      "Golf club",
+      "Zig-zag line"
+     ],
+     "e": "Ball-like, attached to tropomyosin.",
+     "s": "L13, slide 27",
+     "u": "L13"
+    },
+    {
+     "topic": 14,
+     "q": "The calcium-binding protein is part of which filament?",
+     "a": "Thin filament (actin)",
+     "w": [
+      "Thick filament (myosin)",
+      "M line",
+      "Sarcolemma"
+     ],
+     "e": "Thin filament = actin + tropomyosin + troponin.",
+     "s": "L13, slides 26–27",
+     "u": "L13"
+    },
+    {
+     "topic": 14,
+     "q": "Calcium released from the SR binds to:",
+     "a": "Troponin",
+     "w": [
+      "Tropomyosin",
+      "The myosin tail",
+      "Actin's myosin-binding site"
+     ],
+     "e": "Ca2+ → troponin → tropomyosin moves → sites exposed.",
+     "s": "L13, slides 23, 27",
+     "u": "L13"
+    },
+    {
+     "topic": 14,
+     "q": "Which protein has a binding site for CALCIUM (not for myosin)?",
+     "a": "Troponin",
+     "w": [
+      "Actin",
+      "Tropomyosin",
+      "Collagen"
+     ],
+     "e": "Actin has the myosin-binding sites; troponin has the calcium-binding site.",
+     "s": "L13, slides 26–27",
+     "u": "L13"
+    },
+    {
+     "topic": 14,
+     "q": "Myosin heads contain a binding site for:",
+     "a": "Actin",
+     "w": [
+      "Calcium",
+      "Tropomyosin",
+      "Collagen"
+     ],
+     "e": "Myosin heads bind actin; troponin binds calcium.",
+     "s": "L13, slide 28",
+     "u": "L13"
+    },
+    {
+     "topic": 14,
+     "q": "Sliding of the filaments continues as long as ___ is present.",
+     "a": "Calcium (with ATP for energy)",
+     "w": [
+      "Sodium",
+      "Glucose",
+      "Collagen"
+     ],
+     "e": "ATP provides the energy; sliding continues as long as calcium is present.",
+     "s": "L13, slide 37",
+     "u": "L13"
+    },
+    {
+     "topic": 15,
+     "q": "As a muscle contracts, which regions get SHORTER?",
+     "a": "I band and H zone",
+     "w": [
+      "A band and I band",
+      "A band only",
+      "A band and M line"
+     ],
+     "e": "I band and H zone shrink (and disappear at max contraction). A band stays the same.",
+     "s": "L13, slides 33, 35",
+     "u": "L13"
+    },
+    {
+     "topic": 15,
+     "q": "During contraction, the distance between Z discs:",
+     "a": "Shortens",
+     "w": [
+      "Lengthens",
+      "Stays the same",
+      "Disappears"
+     ],
+     "e": "Thin filaments are pulled toward the center, dragging the Z discs closer.",
+     "s": "L13, slide 37",
+     "u": "L13"
+    },
+    {
+     "topic": 15,
+     "q": "Which of these shortens during contraction?",
+     "a": "The sarcomere",
+     "w": [
+      "The A band",
+      "The thick filament",
+      "The thin filament"
+     ],
+     "e": "The sarcomere shortens; the filaments themselves don't change length; they slide.",
+     "s": "L13, slide 37",
+     "u": "L13"
+    },
+    {
+     "topic": 15,
+     "q": "Why does the I band shorten during contraction?",
+     "a": "Thin filaments slide toward the center over the thick filaments",
+     "w": [
+      "Actin filaments shrink",
+      "Myosin filaments shrink",
+      "Calcium dissolves the I band"
+     ],
+     "e": "Sliding filament theory: filaments slide, they don't shrink.",
+     "s": "L13, slide 37",
+     "u": "L13"
+    },
+    {
+     "topic": 15,
+     "q": "Which TWO regions disappear at maximum contraction?",
+     "a": "I band and H zone",
+     "w": [
+      "A band and Z disc",
+      "M line and A band",
+      "Z disc and M line"
+     ],
+     "e": "Both are the 'only one kind of filament' zones.",
+     "s": "L13, slides 33, 35",
+     "u": "L13"
+    },
+    {
+     "topic": 15,
+     "q": "During contraction, thin filaments are pulled toward the:",
+     "a": "Center of the sarcomere (M line)",
+     "w": [
+      "Z discs",
+      "Sarcolemma",
+      "Tendon"
+     ],
+     "e": "Myosin 'walks' along actin, pulling it toward the center.",
+     "s": "L13, slide 37",
+     "u": "L13"
+    },
+    {
+     "topic": 15,
+     "q": "The H zone gets shorter during contraction because:",
+     "a": "Thin filaments slide into it from both sides",
+     "w": [
+      "Myosin filaments get shorter",
+      "The M line disappears",
+      "The A band gets longer"
+     ],
+     "e": "The thin filaments overlap more of the thick filaments.",
+     "s": "L13, slides 35, 37",
+     "u": "L13"
+    },
+    {
+     "topic": 16,
+     "q": "As a muscle contracts, which band stays the SAME length?",
+     "a": "A band",
+     "w": [
+      "I band",
+      "H zone",
+      "Sarcomere"
+     ],
+     "e": "The A band is the length of the thick filament, which doesn't change.",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 16,
+     "q": "As a muscle contracts, which sarcomere band gets LONGER?",
+     "a": "None; the A band stays the same and the I band and H zone shorten",
+     "w": [
+      "The I band",
+      "The H zone",
+      "The A band"
+     ],
+     "e": "No band lengthens. What increases is the OVERLAP of thick and thin filaments.",
+     "s": "L13, slides 33, 35, 37",
+     "u": "L13"
+    },
+    {
+     "topic": 16,
+     "q": "During contraction, what increases?",
+     "a": "The overlap between thick and thin filaments",
+     "w": [
+      "The length of the thick filament",
+      "The length of the I band",
+      "The width of the H zone"
+     ],
+     "e": "Filaments slide past each other, overlapping more.",
+     "s": "L13, slide 37",
+     "u": "L13"
+    },
+    {
+     "topic": 16,
+     "q": "During contraction, the length of each thin (actin) filament:",
+     "a": "Stays the same",
+     "w": [
+      "Shortens",
+      "Lengthens",
+      "Doubles"
+     ],
+     "e": "Filaments slide; they don't change length.",
+     "s": "L13, slide 37",
+     "u": "L13"
+    },
+    {
+     "topic": 16,
+     "q": "During contraction, the length of each thick (myosin) filament:",
+     "a": "Stays the same",
+     "w": [
+      "Shortens",
+      "Lengthens",
+      "Disappears"
+     ],
+     "e": "That's why the A band (thick filament length) stays the same.",
+     "s": "L13, slides 33, 37",
+     "u": "L13"
+    },
+    {
+     "topic": 16,
+     "q": "Which statement about a contracting sarcomere is correct?",
+     "a": "A band stays the same; I band and H zone shorten",
+     "w": [
+      "A band shortens; I band stays the same",
+      "All bands lengthen",
+      "H zone lengthens; A band shortens"
+     ],
+     "e": "Key exam fact.",
+     "s": "L13, slides 33, 35",
+     "u": "L13"
+    },
+    {
+     "topic": 16,
+     "q": "When a contracted muscle RELAXES (is stretched back), which regions get longer again?",
+     "a": "I band and H zone",
+     "w": [
+      "A band only",
+      "The thick filament",
+      "The Z disc"
+     ],
+     "e": "The reverse of contraction: thin filaments slide back out.",
+     "s": "L13, slides 33, 35, 37",
+     "u": "L13"
+    },
+    {
+     "topic": 17,
+     "q": "Which myofilament is the THICK filament?",
+     "a": "Myosin",
+     "w": [
+      "Actin",
+      "Tropomyosin",
+      "Troponin"
+     ],
+     "e": "Myosin = thick (has heads and a tail).",
+     "s": "L13, slides 25, 28",
+     "u": "L13"
+    },
+    {
+     "topic": 17,
+     "q": "Which myofilament is the THIN filament?",
+     "a": "Actin",
+     "w": [
+      "Myosin",
+      "Collagen",
+      "Titin"
+     ],
+     "e": "Actin = thin, with tropomyosin and troponin.",
+     "s": "L13, slides 25–26",
+     "u": "L13"
+    },
+    {
+     "topic": 17,
+     "q": "The thin filament is made of which three proteins?",
+     "a": "Actin, tropomyosin, troponin",
+     "w": [
+      "Myosin, actin, collagen",
+      "Myosin, troponin, keratin",
+      "Actin, myosin, elastin"
+     ],
+     "e": "Actin plus its two regulatory proteins.",
+     "s": "L13, slide 26",
+     "u": "L13"
+    },
+    {
+     "topic": 17,
+     "q": "Myosin has two strands, each with:",
+     "a": "2 heads and 1 tail",
+     "w": [
+      "1 head and 2 tails",
+      "A calcium-binding ball",
+      "A twisted cover strand"
+     ],
+     "e": "Heads point to the sides of the sarcomere; tail points to the center.",
+     "s": "L13, slide 28",
+     "u": "L13"
+    },
+    {
+     "topic": 17,
+     "q": "Myosin heads point toward the ___ of the sarcomere; the tails point toward the ___.",
+     "a": "Sides; center",
+     "w": [
+      "Center; sides",
+      "Z disc; Z disc",
+      "M line; sarcolemma"
+     ],
+     "e": "Heads face outward toward the Z discs, tails toward the M line.",
+     "s": "L13, slide 28",
+     "u": "L13"
+    },
+    {
+     "topic": 17,
+     "q": "Which filament contains the myosin-binding sites?",
+     "a": "Actin (thin)",
+     "w": [
+      "Myosin (thick)",
+      "Tropomyosin only",
+      "The M line"
+     ],
+     "e": "Myosin heads attach to binding sites on actin.",
+     "s": "L13, slide 26",
+     "u": "L13"
+    },
+    {
+     "topic": 17,
+     "q": "Which filament has the 'heads' that form cross bridges?",
+     "a": "Myosin (thick)",
+     "w": [
+      "Actin (thin)",
+      "Troponin",
+      "Tropomyosin"
+     ],
+     "e": "Myosin heads 'walk' along actin using ATP.",
+     "s": "L13, slides 28, 37",
+     "u": "L13"
+    },
+    {
+     "topic": 17,
+     "q": "Thin filaments are anchored at the ___; thick filaments are anchored at the ___.",
+     "a": "Z disc; M line",
+     "w": [
+      "M line; Z disc",
+      "H zone; I band",
+      "Sarcolemma; SR"
+     ],
+     "e": "Z discs anchor actin; M line anchors myosin.",
+     "s": "L13, slides 33, 35",
+     "u": "L13"
+    },
+    {
+     "topic": 18,
+     "q": "Which connective tissue wrapping surrounds a SINGLE muscle fiber?",
+     "a": "Endomysium",
+     "w": [
+      "Perimysium",
+      "Epimysium",
+      "Fascia"
+     ],
+     "e": "Endo- = within.",
+     "s": "L13, slide 41",
+     "u": "L13"
+    },
+    {
+     "topic": 18,
+     "q": "Which wrapping surrounds a FASCICLE (bundle of fibers)?",
+     "a": "Perimysium",
+     "w": [
+      "Endomysium",
+      "Epimysium",
+      "Aponeurosis"
+     ],
+     "e": "Peri- = around (around the bundle).",
+     "s": "L13, slide 43",
+     "u": "L13"
+    },
+    {
+     "topic": 18,
+     "q": "Which wrapping surrounds the WHOLE muscle?",
+     "a": "Epimysium",
+     "w": [
+      "Perimysium",
+      "Endomysium",
+      "Sarcolemma"
+     ],
+     "e": "Epi- = on top of.",
+     "s": "L13, slide 45",
+     "u": "L13"
+    },
+    {
+     "topic": 18,
+     "q": "From innermost to outermost, the CT wrappings of skeletal muscle are:",
+     "a": "Endomysium → perimysium → epimysium",
+     "w": [
+      "Epimysium → perimysium → endomysium",
+      "Perimysium → endomysium → epimysium",
+      "Endomysium → epimysium → perimysium"
+     ],
+     "e": "Endo (fiber) → peri (fascicle) → epi (whole muscle).",
+     "s": "L13, slides 40–46",
+     "u": "L13"
+    },
+    {
+     "topic": 18,
+     "q": "Endomysium is like:",
+     "a": "Paper wrapping a single straw",
+     "w": [
+      "A cardboard box around a bunch of straws",
+      "A big box holding many boxes",
+      "The tape on the shipping box"
+     ],
+     "e": "Speaker notes: endo = paper around one straw.",
+     "s": "L13, slide 41 (notes)",
+     "u": "L13"
+    },
+    {
+     "topic": 18,
+     "q": "Perimysium is like:",
+     "a": "A cardboard box around a bunch of straws",
+     "w": [
+      "Paper around a single straw",
+      "A big shipping box of boxes",
+      "A string tied to a straw"
+     ],
+     "e": "Speaker notes: peri = box of straws (a fascicle).",
+     "s": "L13, slide 43 (notes)",
+     "u": "L13"
+    },
+    {
+     "topic": 18,
+     "q": "Epimysium is like:",
+     "a": "A big box to ship the individual boxes",
+     "w": [
+      "Paper around one straw",
+      "A cardboard box of straws",
+      "A single straw"
+     ],
+     "e": "Speaker notes: epi = shipping box of boxes (the whole muscle).",
+     "s": "L13, slide 45 (notes)",
+     "u": "L13"
+    },
+    {
+     "topic": 18,
+     "q": "What do the prefixes endo-, peri-, epi- mean?",
+     "a": "Within, around, on top of",
+     "w": [
+      "On top of, within, around",
+      "Around, within, on top of",
+      "Within, on top of, around"
+     ],
+     "e": "Endo = within; peri = around; epi = on top of.",
+     "s": "L13, slides 41, 43, 45",
+     "u": "L13"
+    },
+    {
+     "topic": 19,
+     "q": "Endomysium is made of which connective tissue?",
+     "a": "Areolar CT",
+     "w": [
+      "Dense irregular CT",
+      "Dense regular CT",
+      "Hyaline cartilage"
+     ],
+     "e": "Endomysium = areolar. Peri and epi = dense irregular.",
+     "s": "L13, slide 41",
+     "u": "L13"
+    },
+    {
+     "topic": 19,
+     "q": "Perimysium and epimysium are made of:",
+     "a": "Dense irregular CT",
+     "w": [
+      "Areolar CT",
+      "Dense regular CT",
+      "Adipose tissue"
+     ],
+     "e": "Both dense irregular.",
+     "s": "L13, slides 43, 45",
+     "u": "L13"
+    },
+    {
+     "topic": 19,
+     "q": "Which wrapping electrically insulates every muscle fiber?",
+     "a": "Endomysium",
+     "w": [
+      "Perimysium",
+      "Epimysium",
+      "Fascia"
+     ],
+     "e": "Endomysium insulates each fiber.",
+     "s": "L13, slide 41",
+     "u": "L13"
+    },
+    {
+     "topic": 19,
+     "q": "Which wrapping protects and supports each BUNDLE of muscle fibers?",
+     "a": "Perimysium",
+     "w": [
+      "Endomysium",
+      "Epimysium",
+      "Sarcolemma"
+     ],
+     "e": "Perimysium wraps the fascicle.",
+     "s": "L13, slide 43",
+     "u": "L13"
+    },
+    {
+     "topic": 19,
+     "q": "Which wrapping protects and supports the ENTIRE skeletal muscle?",
+     "a": "Epimysium",
+     "w": [
+      "Endomysium",
+      "Perimysium",
+      "Myofibril"
+     ],
+     "e": "Epimysium wraps the whole muscle.",
+     "s": "L13, slide 45",
+     "u": "L13"
+    },
+    {
+     "topic": 19,
+     "q": "Which muscle type has all three CT wrapping layers?",
+     "a": "Skeletal only",
+     "w": [
+      "Cardiac only",
+      "Smooth only",
+      "All three muscle types"
+     ],
+     "e": "Cardiac and smooth muscle do NOT have all three layers.",
+     "s": "L13, slide 40",
+     "u": "L13"
+    },
+    {
+     "topic": 19,
+     "q": "Which is NOT a function of connective tissue in muscle?",
+     "a": "Storing calcium for contraction",
+     "w": [
+      "Protection and support",
+      "Attaching muscle to bone",
+      "Distributing blood vessels and nerves"
+     ],
+     "e": "Calcium storage is the SR's job.",
+     "s": "L13, slide 40",
+     "u": "L13"
+    },
+    {
+     "topic": 19,
+     "q": "A fascicle is wrapped in perimysium. The individual fibers inside it are each wrapped in:",
+     "a": "Endomysium",
+     "w": [
+      "Epimysium",
+      "Fascia",
+      "Another perimysium"
+     ],
+     "e": "Each fiber has its own endomysium.",
+     "s": "L13, slides 41–44",
+     "u": "L13"
+    },
+    {
+     "topic": 20,
+     "q": "A tendon connects:",
+     "a": "Muscle to bone",
+     "w": [
+      "Bone to bone",
+      "Muscle to skin",
+      "Bone to cartilage only"
+     ],
+     "e": "Tendon = thick cord, muscle to bone.",
+     "s": "L13, slide 47",
+     "u": "L13"
+    },
+    {
+     "topic": 20,
+     "q": "A ligament connects:",
+     "a": "Bone to bone",
+     "w": [
+      "Muscle to bone",
+      "Muscle to muscle",
+      "Skin to muscle"
+     ],
+     "e": "Ligaments hold bones together at joints.",
+     "s": "L13, slide 47; L5, slide 52",
+     "u": "L13"
+    },
+    {
+     "topic": 20,
+     "q": "Tendons are made of which tissue?",
+     "a": "Dense regular CT",
+     "w": [
+      "Dense irregular CT",
+      "Areolar CT",
+      "Elastic cartilage"
+     ],
+     "e": "Parallel collagen fibers: strong in one direction.",
+     "s": "L13, slide 47",
+     "u": "L13"
+    },
+    {
+     "topic": 20,
+     "q": "Tendons and ligaments are both made of:",
+     "a": "Dense regular connective tissue",
+     "w": [
+      "Smooth muscle",
+      "Areolar connective tissue",
+      "Hyaline cartilage"
+     ],
+     "e": "Dense regular CT is found in tendons and ligaments.",
+     "s": "L13, slide 47; L5, slide 52",
+     "u": "L13"
+    },
+    {
+     "topic": 20,
+     "q": "A tendon is described as a:",
+     "a": "Thick, cord-like structure",
+     "w": [
+      "Thin, broad, flat sheet",
+      "Layer external to the epimysium",
+      "Membrane netting"
+     ],
+     "e": "Cord = tendon. Sheet = aponeurosis.",
+     "s": "L13, slide 47",
+     "u": "L13"
+    },
+    {
+     "topic": 20,
+     "q": "The Achilles (calcaneal) tendon attaches the calf muscles to the calcaneus. This is an example of:",
+     "a": "Muscle to bone (tendon)",
+     "w": [
+      "Bone to bone (ligament)",
+      "Muscle to muscle (aponeurosis)",
+      "Separating muscles (fascia)"
+     ],
+     "e": "Tendons always join muscle to bone.",
+     "s": "L13, slide 47",
+     "u": "L13"
+    },
+    {
+     "topic": 20,
+     "q": "The ACL connects the femur to the tibia. That makes it a:",
+     "a": "Ligament",
+     "w": [
+      "Tendon",
+      "Aponeurosis",
+      "Fascia"
+     ],
+     "e": "Bone to bone = ligament.",
+     "s": "L13, slide 47; L5, slide 52",
+     "u": "L13"
+    },
+    {
+     "topic": 20,
+     "q": "Memory trick: tendons and ligaments",
+     "a": "Tendon = muscle-to-bone (T for 'tie muscle'); Ligament = bone-to-bone",
+     "w": [
+      "Tendon = bone-to-bone; Ligament = muscle-to-bone",
+      "Both connect muscle to muscle",
+      "Both are sheets of fascia"
+     ],
+     "e": "MTB: Muscle-Tendon-Bone. BLB: Bone-Ligament-Bone.",
+     "s": "L13, slide 47; L5, slide 52",
+     "u": "L13"
+    },
+    {
+     "topic": 21,
+     "q": "An aponeurosis is a:",
+     "a": "Thin, broad, flat sheet",
+     "w": [
+      "Thick, cord-like structure",
+      "Wrapping around a single fiber",
+      "Membrane netting in the cell"
+     ],
+     "e": "A flat sheet version of a tendon.",
+     "s": "L13, slide 47",
+     "u": "L13"
+    },
+    {
+     "topic": 21,
+     "q": "An aponeurosis connects:",
+     "a": "Muscle to muscle, or muscle to bone",
+     "w": [
+      "Bone to bone only",
+      "Skin to bone only",
+      "Nerve to muscle"
+     ],
+     "e": "Thin broad sheet; muscle to muscle or muscle to bone.",
+     "s": "L13, slide 47",
+     "u": "L13"
+    },
+    {
+     "topic": 21,
+     "q": "An aponeurosis is made of:",
+     "a": "Dense regular CT",
+     "w": [
+      "Areolar CT",
+      "Dense irregular CT",
+      "Fibrocartilage"
+     ],
+     "e": "Same tissue as a tendon.",
+     "s": "L13, slide 47",
+     "u": "L13"
+    },
+    {
+     "topic": 21,
+     "q": "How does an aponeurosis differ from a tendon?",
+     "a": "It is a flat sheet instead of a cord",
+     "w": [
+      "It connects bone to bone",
+      "It is made of smooth muscle",
+      "It surrounds a single fiber"
+     ],
+     "e": "Tendon = cord; aponeurosis = sheet.",
+     "s": "L13, slide 47",
+     "u": "L13"
+    },
+    {
+     "topic": 21,
+     "q": "Which structure could connect one muscle to ANOTHER muscle?",
+     "a": "Aponeurosis",
+     "w": [
+      "Ligament",
+      "Endomysium",
+      "T-tubule"
+     ],
+     "e": "Aponeurosis: muscle to muscle or muscle to bone.",
+     "s": "L13, slide 47",
+     "u": "L13"
+    },
+    {
+     "topic": 21,
+     "q": "Aponeuroses, tendons and fascia form because:",
+     "a": "The CT wrappings extend past the muscle fibers",
+     "w": [
+      "Muscle fibers turn into bone",
+      "The SR grows outward",
+      "Ligaments split apart"
+     ],
+     "e": "The CT wrappings collectively extend past the fibers.",
+     "s": "L13, slides 47–48",
+     "u": "L13"
+    },
+    {
+     "topic": 21,
+     "q": "Tendon, aponeurosis and fascia are grouped as:",
+     "a": "CT accessory structures",
+     "w": [
+      "Myofilaments",
+      "Regulatory proteins",
+      "Sarcomere bands"
+     ],
+     "e": "CT accessory structures of skeletal muscle.",
+     "s": "L13, slides 39, 47–48",
+     "u": "L13"
+    },
+    {
+     "topic": 22,
+     "q": "Fascia is located:",
+     "a": "External to the epimysium",
+     "w": [
+      "Inside each muscle fiber",
+      "Around a single fascicle",
+      "Between Z discs"
+     ],
+     "e": "Fascia lies outside the epimysium.",
+     "s": "L13, slide 48",
+     "u": "L13"
+    },
+    {
+     "topic": 22,
+     "q": "Which is a function of fascia?",
+     "a": "Separates individual muscles and binds muscles of similar function",
+     "w": [
+      "Connects bone to bone",
+      "Stores calcium",
+      "Electrically insulates each fiber"
+     ],
+     "e": "Two functions: separate muscles, bind similar muscles together.",
+     "s": "L13, slide 48",
+     "u": "L13"
+    },
+    {
+     "topic": 22,
+     "q": "Fascia is made of:",
+     "a": "Dense regular CT",
+     "w": [
+      "Areolar CT",
+      "Dense irregular CT",
+      "Smooth muscle"
+     ],
+     "e": "Dense regular CT (per the slide).",
+     "s": "L13, slide 48",
+     "u": "L13"
+    },
+    {
+     "topic": 22,
+     "q": "Which structure binds together muscles of similar function?",
+     "a": "Fascia",
+     "w": [
+      "Ligament",
+      "Endomysium",
+      "Tendon"
+     ],
+     "e": "Fascia separates muscles and groups similar ones.",
+     "s": "L13, slide 48",
+     "u": "L13"
+    },
+    {
+     "topic": 22,
+     "q": "Which structure separates individual muscles from one another?",
+     "a": "Fascia",
+     "w": [
+      "Aponeurosis",
+      "Endomysium",
+      "Sarcolemma"
+     ],
+     "e": "Fascia, outside the epimysium.",
+     "s": "L13, slide 48",
+     "u": "L13"
+    },
+    {
+     "topic": 22,
+     "q": "Match: tendon / ligament / aponeurosis / fascia",
+     "a": "Muscle–bone cord / bone–bone / flat sheet / outside epimysium, separates muscles",
+     "w": [
+      "Bone–bone / muscle–bone cord / outside epimysium / flat sheet",
+      "Flat sheet / bone–bone / muscle–bone cord / outside epimysium",
+      "Outside epimysium / flat sheet / bone–bone / muscle–bone cord"
+     ],
+     "e": "The four are often tested together.",
+     "s": "L13, slides 47–48; L5, slide 52",
+     "u": "L13"
+    },
+    {
+     "topic": 22,
+     "q": "Going from the muscle outward, which order is correct?",
+     "a": "Epimysium, then fascia",
+     "w": [
+      "Fascia, then epimysium",
+      "Fascia, then perimysium",
+      "Endomysium, then fascia, then perimysium"
+     ],
+     "e": "Fascia is external to the epimysium.",
+     "s": "L13, slide 48",
+     "u": "L13"
+    },
+    {
+     "topic": 23,
+     "q": "Put these in order from SMALLEST to LARGEST:",
+     "a": "Myofibril → muscle fiber → fascicle",
+     "w": [
+      "Fascicle → muscle fiber → myofibril",
+      "Muscle fiber → myofibril → fascicle",
+      "Myofibril → fascicle → muscle fiber"
+     ],
+     "e": "Myofibrils fill a fiber; many fibers make a fascicle.",
+     "s": "L13, slides 29, 43",
+     "u": "L13"
+    },
+    {
+     "topic": 23,
+     "q": "Put these in order from LARGEST to SMALLEST:",
+     "a": "Muscle → fascicle → muscle fiber → myofibril → myofilament",
+     "w": [
+      "Muscle → muscle fiber → fascicle → myofilament → myofibril",
+      "Fascicle → muscle → myofibril → fiber → myofilament",
+      "Myofilament → myofibril → fiber → fascicle → muscle"
+     ],
+     "e": "A muscle is a bundle of bundles (fascicles) of fibers.",
+     "s": "L13, slides 29, 43",
+     "u": "L13"
+    },
+    {
+     "topic": 23,
+     "q": "A fascicle is a bundle of:",
+     "a": "Muscle fibers",
+     "w": [
+      "Myofibrils",
+      "Muscles",
+      "Myofilaments"
+     ],
+     "e": "Fascicle = bundle of muscle fibers, wrapped in perimysium.",
+     "s": "L13, slide 43",
+     "u": "L13"
+    },
+    {
+     "topic": 23,
+     "q": "Which is the LARGEST of these?",
+     "a": "Fascicle",
+     "w": [
+      "Muscle fiber",
+      "Myofibril",
+      "Myofilament"
+     ],
+     "e": "Fascicle > fiber > myofibril > myofilament.",
+     "s": "L13, slides 29, 43",
+     "u": "L13"
+    },
+    {
+     "topic": 23,
+     "q": "Which is the SMALLEST of these?",
+     "a": "Myofilament",
+     "w": [
+      "Myofibril",
+      "Muscle fiber",
+      "Fascicle"
+     ],
+     "e": "Actin and myosin are the smallest pieces listed.",
+     "s": "L13, slide 29",
+     "u": "L13"
+    },
+    {
+     "topic": 23,
+     "q": "The slide's recap: Myofilaments → ___ → muscle fibers → muscle tissue.",
+     "a": "Myofibrils",
+     "w": [
+      "Fascicles",
+      "Sarcomeres",
+      "Tendons"
+     ],
+     "e": "Myofilaments (actin + myosin) → myofibrils → muscle fibers → muscle tissue.",
+     "s": "L13, slide 29",
+     "u": "L13"
+    },
+    {
+     "topic": 23,
+     "q": "A skeletal muscle is described as:",
+     "a": "A bundle of bundles of muscle fibers",
+     "w": [
+      "A single long cell",
+      "A bundle of myofilaments only",
+      "A sheet of fascia"
+     ],
+     "e": "The 'bundles' are fascicles.",
+     "s": "L13, slide 29",
+     "u": "L13"
+    },
+    {
+     "topic": 24,
+     "q": "What is the basic structural and functional unit of skeletal muscle?",
+     "a": "Sarcomere",
+     "w": [
+      "Myofibril",
+      "Fascicle",
+      "Muscle fiber"
+     ],
+     "e": "Sarcomere = smallest part of a muscle that can contract.",
+     "s": "L13, slide 31",
+     "u": "L13"
+    },
+    {
+     "topic": 24,
+     "q": "A sarcomere runs from:",
+     "a": "One Z line to the next Z line",
+     "w": [
+      "One M line to the next M line",
+      "One H zone to the next",
+      "The tendon to the bone"
+     ],
+     "e": "Z disc to Z disc.",
+     "s": "L13, slides 32–33",
+     "u": "L13"
+    },
+    {
+     "topic": 24,
+     "q": "The smallest part of a muscle that can contract is the:",
+     "a": "Sarcomere",
+     "w": [
+      "Myofilament",
+      "Myofibril",
+      "Muscle fiber"
+     ],
+     "e": "Myofilaments can't contract alone; they slide within a sarcomere.",
+     "s": "L13, slide 31",
+     "u": "L13"
+    },
+    {
+     "topic": 24,
+     "q": "Z discs (lines) are:",
+     "a": "Zig-zag lines at the ends of a sarcomere that anchor thin filaments",
+     "w": [
+      "The center of the sarcomere that anchors thick filaments",
+      "Bands with only thick filament",
+      "Calcium storage sacs"
+     ],
+     "e": "Z = end; anchors actin.",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 24,
+     "q": "Sarcomeres are arranged:",
+     "a": "In repeating units along the length of a myofibril",
+     "w": [
+      "Randomly inside the sarcoplasm",
+      "Only at the ends of the muscle",
+      "Outside the sarcolemma"
+     ],
+     "e": "Many successive sarcomeres make up a myofibril.",
+     "s": "L13, slides 28, 31",
+     "u": "L13"
+    },
+    {
+     "topic": 24,
+     "q": "Sliding filament theory says the sarcomere shortens because:",
+     "a": "Myosin heads use ATP to 'walk' along actin, pulling it toward the center",
+     "w": [
+      "Actin filaments shrink",
+      "Calcium pulls the Z discs together directly",
+      "The tendon pulls on the sarcomere"
+     ],
+     "e": "Cross bridges pull thin filaments toward the M line.",
+     "s": "L13, slide 37",
+     "u": "L13"
+    },
+    {
+     "topic": 24,
+     "q": "What provides the energy for the filaments to slide?",
+     "a": "ATP",
+     "w": [
+      "Calcium",
+      "Glucose directly",
+      "Oxygen directly"
+     ],
+     "e": "ATP is the energy; calcium is the trigger.",
+     "s": "L13, slide 37",
+     "u": "L13"
+    },
+    {
+     "topic": 25,
+     "q": "Which muscle is involuntary, striated and branched?",
+     "a": "Cardiac",
+     "w": [
+      "Skeletal",
+      "Smooth",
+      "Multi-unit smooth"
+     ],
+     "e": "Branched + striated + involuntary = cardiac.",
+     "s": "L13, slide 12",
+     "u": "L13"
+    },
+    {
+     "topic": 25,
+     "q": "Which muscle is involuntary, non-striated and fusiform?",
+     "a": "Smooth",
+     "w": [
+      "Cardiac",
+      "Skeletal",
+      "None of these"
+     ],
+     "e": "Smooth muscle: wide middle, tapered ends.",
+     "s": "L13, slide 16",
+     "u": "L13"
+    },
+    {
+     "topic": 25,
+     "q": "Multi-unit smooth muscle is found in:",
+     "a": "The iris of the eye and arrector pili muscles",
+     "w": [
+      "The stomach and uterus",
+      "The heart",
+      "The biceps brachii"
+     ],
+     "e": "Multi-unit is rare and has no gap junctions.",
+     "s": "L13, slide 19",
+     "u": "L13"
+    },
+    {
+     "topic": 25,
+     "q": "Which muscle type attaches to bones and crosses joints?",
+     "a": "Skeletal",
+     "w": [
+      "Cardiac",
+      "Smooth",
+      "Visceral"
+     ],
+     "e": "Skeletal muscle moves bones.",
+     "s": "L13, slide 8",
+     "u": "L13"
+    },
+    {
+     "topic": 25,
+     "q": "Which is a function of SKELETAL muscle?",
+     "a": "Generating heat",
+     "w": [
+      "Moving food along the GI tract",
+      "Pumping blood through the heart",
+      "Moving urine from kidney to bladder"
+     ],
+     "e": "Skeletal: movement, posture, stabilize joints, generate heat, sphincters.",
+     "s": "L13, slide 10",
+     "u": "L13"
+    },
+    {
+     "topic": 25,
+     "q": "Moving food along the GI tract is a function of which muscle?",
+     "a": "Smooth",
+     "w": [
+      "Skeletal",
+      "Cardiac",
+      "All three"
+     ],
+     "e": "Smooth muscle's job depends on its location.",
+     "s": "L13, slide 17",
+     "u": "L13"
+    },
+    {
+     "topic": 25,
+     "q": "Which muscle can be up to 12 inches long?",
+     "a": "Skeletal",
+     "w": [
+      "Cardiac",
+      "Smooth",
+      "Multi-unit smooth"
+     ],
+     "e": "Long cylindrical fibers, 12 inches or longer.",
+     "s": "L13, slide 9",
+     "u": "L13"
+    },
+    {
+     "topic": 25,
+     "q": "When a skeletal muscle contracts, the insertion moves toward the:",
+     "a": "Origin",
+     "w": [
+      "Insertion",
+      "Belly",
+      "Fascia"
+     ],
+     "e": "Origin = doesn't move (usually proximal). Insertion = moves (usually distal).",
+     "s": "L13, slide 8",
+     "u": "L13"
+    },
+    {
+     "topic": 25,
+     "q": "Which muscle type is uninucleate, mitotic, and found in hollow organ walls?",
+     "a": "Smooth",
+     "w": [
+      "Cardiac",
+      "Skeletal",
+      "None"
+     ],
+     "e": "Smooth is the only mitotic muscle.",
+     "s": "L13, slide 16",
+     "u": "L13"
+    }
+   ],
+   "cards": [
+    {
+     "topic": 1,
+     "f": "What sets muscle apart from ALL other tissues?",
+     "b": "CONTRACTILITY: the ability to forcibly shorten",
+     "s": "L13, slide 4",
+     "u": "L13"
+    },
+    {
+     "topic": 1,
+     "f": "Excitability / extensibility / elasticity",
+     "b": "Respond to a stimulus / be stretched / recoil to resting length (return to original shape)",
+     "s": "L13, slide 4",
+     "u": "L13"
+    },
+    {
+     "topic": 1,
+     "f": "Muscle prefixes",
+     "b": "Myo-, sarco-, mys-",
+     "s": "L13, slide 4",
+     "u": "L13"
+    },
+    {
+     "topic": 2,
+     "f": "Damaged cardiac muscle: regenerate or scar?",
+     "b": "SCAR TISSUE. Cardiac muscle is amitotic, so it can't regenerate",
+     "s": "L13, slide 12; textbook Ch. 3",
+     "u": "L13"
+    },
+    {
+     "topic": 2,
+     "f": "Voluntary vs. involuntary muscle",
+     "b": "Voluntary: skeletal only. Involuntary: cardiac and smooth",
+     "s": "L13, slides 9, 12, 16",
+     "u": "L13"
+    },
+    {
+     "topic": 2,
+     "f": "Unique to cardiac muscle",
+     "b": "Intercalated discs (desmosomes + gap junctions)",
+     "s": "L13, slide 13",
+     "u": "L13"
+    },
+    {
+     "topic": 3,
+     "f": "Shape of cardiac muscle cells",
+     "b": "BRANCHED (Y-shaped), short and thick; 1 (sometimes 2) nuclei",
+     "s": "L13, slide 12",
+     "u": "L13"
+    },
+    {
+     "topic": 3,
+     "f": "Desmosomes vs. gap junctions (intercalated discs)",
+     "b": "Desmosomes resist mechanical stress; gap junctions pass ions cell to cell",
+     "s": "L13, slide 13",
+     "u": "L13"
+    },
+    {
+     "topic": 4,
+     "f": "Skeletal muscle (5 traits)",
+     "b": "Voluntary · long cylinders (12 in.+) · multinucleated · striated · amitotic",
+     "s": "L13, slide 9",
+     "u": "L13"
+    },
+    {
+     "topic": 4,
+     "f": "Cardiac muscle (5 traits)",
+     "b": "Involuntary · branched · uni/binucleate · striated · amitotic · heart ONLY",
+     "s": "L13, slide 12",
+     "u": "L13"
+    },
+    {
+     "topic": 4,
+     "f": "Smooth muscle (5 traits)",
+     "b": "Involuntary · fusiform · uninucleate · NON-striated · MITOTIC · hollow organ walls",
+     "s": "L13, slide 16",
+     "u": "L13"
+    },
+    {
+     "topic": 5,
+     "f": "Which organs have a 3rd smooth muscle layer? What is it?",
+     "b": "Stomach and uterus: the OBLIQUE layer (runs at an angle)",
+     "s": "L13, slide 18",
+     "u": "L13"
+    },
+    {
+     "topic": 5,
+     "f": "Usual 2 layers of visceral smooth muscle",
+     "b": "Inner circular + outer longitudinal",
+     "s": "L13, slide 18",
+     "u": "L13"
+    },
+    {
+     "topic": 5,
+     "f": "Visceral vs. multi-unit smooth muscle",
+     "b": "Visceral (single-unit): common, hollow organs. Multi-unit: rare, iris + arrector pili, no gap junctions",
+     "s": "L13, slides 18–19",
+     "u": "L13"
+    },
+    {
+     "topic": 6,
+     "f": "What inside a skeletal fiber makes it contract?",
+     "b": "MYOFIBRILS: ribbon-like organelles, 80% of the fiber, made of myofilaments",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 7,
+     "f": "Sarcolemma",
+     "b": "Plasma membrane of a muscle fiber",
+     "s": "L13, slide 22",
+     "u": "L13"
+    },
+    {
+     "topic": 7,
+     "f": "Sarcoplasm",
+     "b": "Cytoplasm of a muscle fiber",
+     "s": "L13, slide 22",
+     "u": "L13"
+    },
+    {
+     "topic": 7,
+     "f": "Sarcoplasmic reticulum (SR)",
+     "b": "Smooth ER of a muscle cell",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 7,
+     "f": "Terminal cisternae",
+     "b": "SR sacs next to the T-tubules; calcium reservoirs",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 8,
+     "f": "Transverse (T) tubules",
+     "b": "Deep invaginations of the sarcolemma down to the SR; voltage-gated channels carry the impulse inside",
+     "s": "L13, slide 22",
+     "u": "L13"
+    },
+    {
+     "topic": 9,
+     "f": "Purpose of the SR",
+     "b": "STORE calcium and RELEASE it on demand",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 10,
+     "f": "Role of tropomyosin",
+     "b": "Short, thin, twisted strand that COVERS the myosin-binding sites on actin",
+     "s": "L13, slide 27",
+     "u": "L13"
+    },
+    {
+     "topic": 10,
+     "f": "Regulatory proteins of the thin filament",
+     "b": "Tropomyosin (cover) + troponin (calcium switch)",
+     "s": "L13, slides 26–27",
+     "u": "L13"
+    },
+    {
+     "topic": 11,
+     "f": "A band",
+     "b": "DARK band. Full length of THICK (myosin) + overlapping thin. Does NOT change length",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 12,
+     "f": "I band",
+     "b": "LIGHT band. THIN (actin) ONLY. Shrinks, disappears at max contraction",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 13,
+     "f": "H zone",
+     "b": "Center of the A band. THICK (myosin) ONLY. Shrinks, disappears at max contraction",
+     "s": "L13, slide 35",
+     "u": "L13"
+    },
+    {
+     "topic": 13,
+     "f": "M line",
+     "b": "Center of the H zone; anchors thick filaments and keeps them aligned",
+     "s": "L13, slide 35",
+     "u": "L13"
+    },
+    {
+     "topic": 14,
+     "f": "Which part of the sarcomere binds calcium?",
+     "b": "TROPONIN (ball-like, on tropomyosin, part of the thin filament)",
+     "s": "L13, slide 27",
+     "u": "L13"
+    },
+    {
+     "topic": 15,
+     "f": "As a muscle contracts, what gets SHORTER?",
+     "b": "I band, H zone, and the sarcomere (Z discs move closer)",
+     "s": "L13, slides 33, 35, 37",
+     "u": "L13"
+    },
+    {
+     "topic": 16,
+     "f": "As a muscle contracts, what stays the same? What gets longer?",
+     "b": "A band stays the same. No band lengthens; the OVERLAP of thick + thin increases",
+     "s": "L13, slides 33, 37",
+     "u": "L13"
+    },
+    {
+     "topic": 17,
+     "f": "Thick vs. thin filament",
+     "b": "Thick = MYOSIN (2 heads + tail). Thin = ACTIN (+ tropomyosin + troponin)",
+     "s": "L13, slides 25–28",
+     "u": "L13"
+    },
+    {
+     "topic": 17,
+     "f": "Where are filaments anchored?",
+     "b": "Thin at the Z disc; thick at the M line",
+     "s": "L13, slides 33, 35",
+     "u": "L13"
+    },
+    {
+     "topic": 18,
+     "f": "Endomysium",
+     "b": "Around ONE muscle fiber. Areolar CT. Insulates each fiber. 'Paper around a straw'",
+     "s": "L13, slide 41",
+     "u": "L13"
+    },
+    {
+     "topic": 18,
+     "f": "Perimysium",
+     "b": "Around a FASCICLE. Dense irregular CT. 'Cardboard box of straws'",
+     "s": "L13, slide 43",
+     "u": "L13"
+    },
+    {
+     "topic": 19,
+     "f": "Epimysium",
+     "b": "Around the WHOLE muscle. Dense irregular CT. 'Shipping box of boxes'",
+     "s": "L13, slide 45",
+     "u": "L13"
+    },
+    {
+     "topic": 19,
+     "f": "Endo- / peri- / epi-",
+     "b": "Within / around / on top of",
+     "s": "L13, slides 41, 43, 45",
+     "u": "L13"
+    },
+    {
+     "topic": 20,
+     "f": "Tendon",
+     "b": "Thick CORD: muscle → bone. Dense regular CT",
+     "s": "L13, slide 47",
+     "u": "L13"
+    },
+    {
+     "topic": 20,
+     "f": "Ligament",
+     "b": "Bone → bone. Dense regular CT",
+     "s": "L13, slide 47; L5, slide 52",
+     "u": "L13"
+    },
+    {
+     "topic": 21,
+     "f": "Aponeurosis",
+     "b": "Thin broad FLAT SHEET: muscle → muscle or muscle → bone. Dense regular CT",
+     "s": "L13, slide 47",
+     "u": "L13"
+    },
+    {
+     "topic": 22,
+     "f": "Fascia",
+     "b": "External to the epimysium. Separates muscles and binds muscles of similar function. Dense regular CT",
+     "s": "L13, slide 48",
+     "u": "L13"
+    },
+    {
+     "topic": 23,
+     "f": "Size order, small → large",
+     "b": "Myofilament → myofibril → muscle fiber → fascicle → muscle",
+     "s": "L13, slides 29, 43",
+     "u": "L13"
+    },
+    {
+     "topic": 24,
+     "f": "Basic structural & functional unit of skeletal muscle",
+     "b": "SARCOMERE: Z line to Z line; smallest part that can contract",
+     "s": "L13, slides 31, 33",
+     "u": "L13"
+    },
+    {
+     "topic": 24,
+     "f": "Sliding filament theory",
+     "b": "Myosin heads use ATP to 'walk' along actin, pulling it to the center; continues while calcium is present",
+     "s": "L13, slide 37",
+     "u": "L13"
+    },
+    {
+     "topic": 25,
+     "f": "Origin vs. insertion",
+     "b": "Origin: doesn't move (proximal). Insertion: moves (distal), pulled toward the origin",
+     "s": "L13, slide 8",
+     "u": "L13"
+    },
+    {
+     "topic": 6,
+     "f": "Myofibril vs. myofilament",
+     "b": "Myofibril = organelle (bundle). Myofilament = the proteins inside it (actin, myosin)",
+     "s": "L13, slides 23, 25",
+     "u": "L13"
+    },
+    {
+     "topic": 8,
+     "f": "T-tubule → ? → calcium released",
+     "b": "Impulse runs down the T-tubule to the SR (terminal cisternae), which releases Ca2+",
+     "s": "L13, slides 22–23",
+     "u": "L13"
+    },
+    {
+     "topic": 9,
+     "f": "Where is the calcium for contraction stored?",
+     "b": "Sarcoplasmic reticulum, especially the terminal cisternae",
+     "s": "L13, slide 23",
+     "u": "L13"
+    },
+    {
+     "topic": 11,
+     "f": "Which band does NOT change length during contraction?",
+     "b": "A band (= length of the thick filament)",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 12,
+     "f": "Light band vs. dark band",
+     "b": "Light = I band (thin only). Dark = A band (thick + overlap)",
+     "s": "L13, slide 33",
+     "u": "L13"
+    },
+    {
+     "topic": 14,
+     "f": "Calcium chain of events",
+     "b": "SR releases Ca2+ → binds troponin → tropomyosin moves → myosin heads grab actin",
+     "s": "L13, slides 23, 26–27",
+     "u": "L13"
+    },
+    {
+     "topic": 15,
+     "f": "Which 2 regions DISAPPEAR at maximum contraction?",
+     "b": "I band and H zone",
+     "s": "L13, slides 33, 35",
+     "u": "L13"
+    },
+    {
+     "topic": 16,
+     "f": "Do the filaments themselves shorten?",
+     "b": "NO. Actin and myosin keep their length; they slide past each other",
+     "s": "L13, slide 37",
+     "u": "L13"
+    },
+    {
+     "topic": 21,
+     "f": "Tendon vs. aponeurosis",
+     "b": "Tendon = cord. Aponeurosis = flat sheet. Both dense regular CT",
+     "s": "L13, slide 47",
+     "u": "L13"
+    },
+    {
+     "topic": 22,
+     "f": "Order from the muscle outward",
+     "b": "Endomysium → perimysium → epimysium → fascia",
+     "s": "L13, slides 41–48",
+     "u": "L13"
+    },
+    {
+     "topic": 23,
+     "f": "Fascicle",
+     "b": "A bundle of muscle fibers, wrapped in perimysium",
+     "s": "L13, slide 43",
+     "u": "L13"
+    },
+    {
+     "topic": 25,
+     "f": "Functions of skeletal muscle",
+     "b": "Movement, posture, stabilize joints, generate heat, sphincters",
+     "s": "L13, slide 10",
+     "u": "L13"
+    }
+   ]
   }
  ]
 }

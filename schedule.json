@@ -20,7 +20,7 @@
   {"n": 33, "date": "2027-01-18", "title": "Final Exam Review"}
  ],
  "quizzes": [
-  {"n": 5, "id": "q5", "date": "2026-12-08", "lectures": "Lectures 17–19"},
+  {"n": 5, "id": "q5", "date": "2026-12-07", "lectures": "Lecture 13: Muscle Tissue"},
   {"n": 6, "id": "q6", "date": "2026-12-15", "lectures": "Lectures 20–22"},
   {"n": 7, "id": "q7", "date": "2026-12-22", "lectures": "Lectures 23–25"},
   {"n": 8, "id": "q8", "date": "2027-01-12", "lectures": "Lectures 26–29"},

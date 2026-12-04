@@ -328,7 +328,7 @@ function chooser(){
   render(`
     <h1>Practice</h1>
     <p class="muted">Every practice quiz is a new random set, one question per study-guide topic.</p>
-    ${current.length ? current.map((z,i)=>btn(z,i===0)).join("") : `<div class="card small muted">Quiz #5 practice (Lectures 17–19) opens once the study guide is out.</div>`}
+    ${current.length ? current.map((z,i)=>btn(z,i===0)).join("") : `<div class="card small muted">The next practice quiz opens once its study guide is out.</div>`}
     ${EXAM_MODE?`<button class="btn" data-q="exam">Cumulative exam practice<span class="sub">Final review · ${DATA.quizzes.length} quizzes, ${totalTopics} topics</span></button>`:""}
     <details class="arch"${current.length?"":" open"}><summary>First half · Lectures 1–15</summary>
       ${earlier.map(z=>btn(z,false)).join("")}
