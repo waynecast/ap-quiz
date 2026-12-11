@@ -75,6 +75,10 @@ button{font:inherit;color:inherit;cursor:pointer}
 .feedback.bad{border-color:var(--bad);background:var(--bad-soft)}
 .feedback b{display:block;margin-bottom:4px}
 .src{font-size:.85rem;color:var(--muted);margin-top:6px}
+.guide h2{margin:0 0 6px}.guide ul{margin:6px 0 0;padding-left:20px}.guide li{margin:4px 0;line-height:1.4}
+.guide .gn{color:var(--muted);font-weight:600;margin-right:6px}
+.gtbl{width:100%;border-collapse:collapse;margin-top:8px;font-size:.9rem}.gtbl th,.gtbl td{border:1px solid var(--line);padding:6px;text-align:left;vertical-align:top}
+.gtbl th{background:var(--line)}.gwrap{overflow-x:auto}
 .score{font-size:3rem;font-weight:800;line-height:1;margin:8px 0}
 .list{list-style:none;padding:0;margin:0}
 .list li{padding:10px 0;border-top:1px solid var(--line)}
@@ -245,7 +249,23 @@ function genQ2T5(){
   return Object.assign(base,{q: rna ? `During transcription, a DNA base ${b} is matched by which RNA base?` : `In a DNA double helix, which base pairs with ${b}?`,
     a, w: all.filter(x=>x!==a), e: rna ? `DNA → RNA: A→U, T→A, G→C, C→G.` : `DNA: A pairs with T; G pairs with C.`, s:"L4, slide 39"});
 }
-const GENERATORS = {"q1:4":genQ1T4, "q1:21":genQ1T21, "q2:5":genQ2T5};
+/* Quiz #6 topic 16: cardiac output math (CO = HR x SV) with units */
+function genQ6T16(){
+  const base = {quiz:"q6",topic:16,u:"L20",gen:true}, src = "L20, slides 4–5";
+  const hr = pick([60,64,70,72,75,80,84,90,96,100,110,120]), sv = pick([50,55,60,65,70,75,80,90]);
+  const co = hr*sv, L = x => (x/1000).toLocaleString("en-US",{maximumFractionDigits:3})+" L/min";
+  const type = rand(3);
+  if(type===0) return Object.assign(base,{q:`Heart rate = ${hr} beats/min and stroke volume = ${sv} mL/beat. What is the cardiac output?`,
+    a:L(co), w:[`${hr+sv} mL/min`, L(co*10), L(Math.round(co/10))].filter((x,i,a)=>x!==L(co)&&a.indexOf(x)===i).concat([`${co} L/min`]).slice(0,3),
+    e:`CO = HR × SV = ${hr} × ${sv} = ${co.toLocaleString("en-US")} mL/min = ${L(co)}.`, s:src});
+  if(type===1) return Object.assign(base,{q:`Cardiac output = ${co.toLocaleString("en-US")} mL/min and heart rate = ${hr} beats/min. What is the stroke volume?`,
+    a:`${sv} mL/beat`, w:numDistractors(sv,[hr,sv*10,Math.round(sv/2),sv+10]).map(x=>`${x} mL/beat`),
+    e:`SV = CO ÷ HR = ${co.toLocaleString("en-US")} ÷ ${hr} = ${sv} mL/beat.`, s:src});
+  return Object.assign(base,{q:`Cardiac output = ${co.toLocaleString("en-US")} mL/min and stroke volume = ${sv} mL/beat. What is the heart rate?`,
+    a:`${hr} beats/min`, w:numDistractors(hr,[sv,hr+10,hr-10,hr*2]).map(x=>`${x} beats/min`),
+    e:`HR = CO ÷ SV = ${co.toLocaleString("en-US")} ÷ ${sv} = ${hr} beats/min.`, s:src});
+}
+const GENERATORS = {"q1:4":genQ1T4, "q1:21":genQ1T21, "q2:5":genQ2T5, "q6:16":genQ6T16};
 const gen = (qz,t) => GENERATORS[qz+":"+t];
 
 /* ---------- Question selection ---------- */
@@ -394,6 +414,7 @@ async function today(){
     const z = QZ[q.id];
     cards.push(`<div class="today soft"><div class="kick">Quiz #${q.n} · ${esc(dayName(q.date))}</div><p><b>${esc(q.lectures)}</b></p>
       ${z ? `<button class="btn primary" data-q="${q.id}">Practice quiz<span class="sub">New random set every time</span></button>
+             ${(z.guide||[]).length?`<a class="btn" style="text-decoration:none" href="#${q.id}-guide">Study guide<span class="sub">Every review topic with the answer</span></a>`:""}
              ${(z.cards||[]).length?`<a class="btn" style="text-decoration:none" href="#${q.id}-cards">Flashcards<span class="sub">${z.cards.length} cards</span></a>`:""}`
           : `<p class="small muted">The practice quiz opens once the study guide is out.</p>`}</div>`);
   }
@@ -434,6 +455,7 @@ function quizHome(qz){
     <p class="muted">${esc(z.lectures)}. One question per study-guide topic, in order (1 → ${n}).</p>
     ${z.note?`<p class="small muted">${esc(z.note)}</p>`:""}
     <button class="btn primary" id="go">Start practice quiz<span class="sub">${n} questions · new random set every time</span></button>
+    ${(z.guide||[]).length?`<button class="btn" id="guide">Study guide<span class="sub">The ${n} review topics with answers and slide sources</span></button>`:""}
     ${(z.cards||[]).length?`<button class="btn" id="cards">Flashcards<span class="sub">${z.cards.length} cards · tap to flip, mark Got it or Again</span></button>`:""}
     <h2 style="margin-top:22px">Practice by subject</h2>
     ${units}
@@ -448,6 +470,7 @@ function quizHome(qz){
   app.querySelectorAll("[data-u]").forEach(b=> b.onclick = ()=> start({mode:"unit", scope:qz, unit:b.dataset.u}, buildUnit(qz,b.dataset.u,20)));
   $("drill").onclick = ()=>topicPicker(qz);
   if($("cards")) $("cards").onclick = ()=>deckHome(qz);
+  if($("guide")) $("guide").onclick = ()=>guideView(qz);
   $("missed").onclick = ()=>start({mode:"missed", scope:qz}, buildMissed(qz));
 }
 
@@ -475,6 +498,26 @@ function examHome(){
   app.querySelectorAll("[data-u]").forEach(b=> b.onclick = ()=> start({mode:"unit", scope:"exam", quiz:b.dataset.z, unit:b.dataset.u}, buildUnit(b.dataset.z,b.dataset.u,20)));
 }
 
+const md = t => esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");
+function guideView(qz){
+  ctx=qz; setHash(qz+"-guide");
+  const z=QZ[qz];
+  const secs = z.guide.map(g=>{
+    const tbl = g.tbl ? `<div class="gwrap"><table class="gtbl"><tr>${g.tbl[0].map(c=>`<th>${md(c)}</th>`).join("")}</tr>${
+      g.tbl.slice(1).map(r=>`<tr>${r.map(c=>`<td>${md(c)}</td>`).join("")}</tr>`).join("")}</table></div>` : "";
+    const ul = (g.b||[]).length ? `<ul>${g.b.map(b=>`<li>${md(b)}</li>`).join("")}</ul>` : "";
+    return `<div class="card guide"><h2><span class="gn">#${esc(g.n)}</span>${esc(g.h)}</h2>${tbl}${ul}<div class="src">${esc(g.s)}</div></div>`;
+  }).join("");
+  render(`
+    <div class="topbar"><button class="linkbtn" id="back">‹ ${esc(z.title)}</button></div>
+    <h1>${esc(z.title)} Study Guide</h1>
+    <p class="muted">${esc(z.lectures)}. Numbers match the review hints. Sources give the slide's position in each deck.</p>
+    ${secs}
+    <button class="btn primary" id="go">Start practice quiz<span class="sub">${topicNums(qz).length} questions · one per topic</span></button>
+  `);
+  $("back").onclick = ()=>quizHome(qz);
+  $("go").onclick = ()=>start({mode:"practice", scope:qz}, buildPractice(qz));
+}
 function topicPicker(qz){
   const items = Object.entries(QZ[qz].topics).map(([n,name])=>
     `<button class="btn" data-t="${n}"><span class="num">${n}.</span> ${esc(name)}</button>`).join("");
@@ -710,10 +753,10 @@ document.addEventListener("keydown", e=>{
 /* ---------- Boot ---------- */
 function route(){
   const h = location.hash.replace("#","");
-  const mc = h.match(/^(.+)-cards$/);
-  if(h==="exam" && EXAM_MODE) examHome(); else if(mc && QZ[mc[1]] && (QZ[mc[1]].cards||[]).length) deckHome(mc[1]); else if(QZ[h]) quizHome(h); else if(h==="practice") chooser(); else today();
+  const mc = h.match(/^(.+)-cards$/), mg = h.match(/^(.+)-guide$/);
+  if(h==="exam" && EXAM_MODE) examHome(); else if(mc && QZ[mc[1]] && (QZ[mc[1]].cards||[]).length) deckHome(mc[1]); else if(mg && QZ[mg[1]] && (QZ[mg[1]].guide||[]).length) guideView(mg[1]); else if(QZ[h]) quizHome(h); else if(h==="practice") chooser(); else today();
 }
-window.addEventListener("hashchange", ()=>{ const h=location.hash.slice(1); if(h==="today"||h==="practice"||h==="") route(); });
+window.addEventListener("hashchange", ()=>{ const h=location.hash.slice(1); if(h==="today"||h==="practice"||h===""||/-(cards|guide)$/.test(h)) route(); });
 fetch("questions.json", {cache:"no-cache"})
   .then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); })
   .then(data=>{

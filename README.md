@@ -3,11 +3,12 @@
 Mobile-friendly practice quizzes for NYIM A&P.
 
 **Use it:** https://waynecast.github.io/ap-quiz/
-Direct links: [Quiz #5](https://waynecast.github.io/ap-quiz/#q5) · [Midterm](https://waynecast.github.io/ap-quiz/#mid) · [Quiz #4](https://waynecast.github.io/ap-quiz/#q4) · [Quiz #3](https://waynecast.github.io/ap-quiz/#q3) · [Quiz #2](https://waynecast.github.io/ap-quiz/#q2) · [Quiz #1](https://waynecast.github.io/ap-quiz/#q1)
+Direct links: [Quiz #6](https://waynecast.github.io/ap-quiz/#q6) · [Quiz #6 study guide](https://waynecast.github.io/ap-quiz/#q6-guide) · [Quiz #5](https://waynecast.github.io/ap-quiz/#q5) · [Midterm](https://waynecast.github.io/ap-quiz/#mid) · [Quiz #4](https://waynecast.github.io/ap-quiz/#q4) · [Quiz #3](https://waynecast.github.io/ap-quiz/#q3) · [Quiz #2](https://waynecast.github.io/ap-quiz/#q2) · [Quiz #1](https://waynecast.github.io/ap-quiz/#q1)
 
 | Quiz | Lectures | Subjects |
 |---|---|---|
-| **Quiz #5** | 13 | Muscle Tissue (quiz moved to Mon 12/7 and set to the Muscle Tissue lecture by the study guide) |
+| **Quiz #6** | 18–21 | Heart, Conduction & Cardiac Cycle, Heart Function (CO, BP, hormones), Blood Vessels. 25 topics from the instructor's review hints, an in-app study guide, flashcards, and generated cardiac-output math |
+| Quiz #5 | 13 | Muscle Tissue (quiz moved to Mon 12/7 and set to the Muscle Tissue lecture by the study guide) |
 | Midterm | 1–15 | 50-question practice midterm: 40 written questions across every lecture (extra weight on Muscle Tissue and Endocrine, which had no quiz), then 10 diagram questions on 2 of 4 diagrams (pelvis, scapula, tibia/fibula, humerus), a new pair each time |
 | Quiz #1 | 1–3 | Intro to A&P, Atoms & Molecules, Biochemistry & Cells |
 | Quiz #2 | 4–6 | Cells, Tissues, Skin & Body Membranes |
@@ -18,6 +19,7 @@ Direct links: [Quiz #5](https://waynecast.github.io/ap-quiz/#q5) · [Midterm](ht
 - **Practice by subject:** 20 random questions from one lecture (e.g. just Tissues).
 - **Drill one topic:** every question for a single study-guide topic.
 - **Flashcards:** every quiz has a deck (all cards, by lecture, or by topic). Tap to flip, then Got it or Again; "Again" cards come back at the end. Shuffle, reverse, and "only cards I haven't gotten yet" options. The skull and spine cards show the handout diagram.
+- **Study guide** (Quiz #6 on): every review topic with the answer, tables and slide source, in the app.
 - **Review missed:** retry the questions you got wrong in each quiz. Progress is stored only in your own browser.
 - Each answer shows a short explanation and the lecture/slide it comes from.
 - **Home tabs**: *Today* (what's relevant right now: the next lecture's pre-brief, the after-class quick check, the next quiz, built from `schedule.json`), *Practice* (quizzes; first-half quizzes are folded away), *Listen* (`story.html`), *Lab* (`diagrams.html`). The tab bar and episode unlock logic live in `tabs.js`.
@@ -27,7 +29,7 @@ Direct links: [Quiz #5](https://waynecast.github.io/ap-quiz/#q5) · [Midterm](ht
 
 ## Editing questions
 
-Each quiz has its own bank in `banks/` (`quiz1.py` … `quiz5.py`). Diagram topics (Quiz #3 topics 12–25, Quiz #4 topics 11–25) are generated from the label keys in each bank and show the class handout image from `img/`. Quiz #4's keys match the completed class diagrams. Each question is one `add(...)` call:
+Each quiz has its own bank in `banks/` (`quiz1.py` … `quiz6.py`). Quiz #6's in-app study guide lives in `banks/guide_q6.py`. Diagram topics (Quiz #3 topics 12–25, Quiz #4 topics 11–25) are generated from the label keys in each bank and show the class handout image from `img/`. Quiz #4's keys match the completed class diagrams. Each question is one `add(...)` call:
 
 ```python
 add(TOPIC_NUMBER, "Question?", "Correct answer",
@@ -42,7 +44,7 @@ The midterm bank is `banks/midterm.py`. It reuses questions from the quiz banks 
 
 The older cumulative exam mode is built in but switched off. Set `EXAM_MODE = true` in `index.html` to turn it on before an exam.
 
-Generated questions (in `index.html`): Quiz #1 topics 4 (atomic mass/number) and 21 (pH); Quiz #2 topic 5 (DNA/RNA base pairing with random sequences).
+Generated questions (in `index.html`): Quiz #1 topics 4 (atomic mass/number) and 21 (pH); Quiz #2 topic 5 (DNA/RNA base pairing with random sequences); Quiz #6 topic 16 (cardiac output = HR × SV, solving for CO, SV or HR).
 
 Unofficial study aid made by a student. Not affiliated with or reviewed by NYIM.
 

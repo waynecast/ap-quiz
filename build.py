@@ -2,9 +2,9 @@
 # To add a quiz: create banks/quizN.py (copy quiz2.py's layout) and banks/cards_qN.py, then add both below.
 import json, re
 from collections import Counter
-from banks import quiz1, quiz2, quiz3, quiz4, quiz5, midterm, cards_q1, cards_q2, cards_q3, cards_q4, cards_q5
+from banks import quiz1, quiz2, quiz3, quiz4, quiz5, quiz6, midterm, cards_q1, cards_q2, cards_q3, cards_q4, cards_q5, cards_q6
 
-QUIZZES = [(quiz1.QUIZ, cards_q1.CARDS), (quiz2.QUIZ, cards_q2.CARDS), (quiz3.QUIZ, cards_q3.CARDS), (quiz4.QUIZ, cards_q4.CARDS), (midterm.QUIZ, []), (quiz5.QUIZ, cards_q5.CARDS)]
+QUIZZES = [(quiz1.QUIZ, cards_q1.CARDS), (quiz2.QUIZ, cards_q2.CARDS), (quiz3.QUIZ, cards_q3.CARDS), (quiz4.QUIZ, cards_q4.CARDS), (midterm.QUIZ, []), (quiz5.QUIZ, cards_q5.CARDS), (quiz6.QUIZ, cards_q6.CARDS)]
 
 def diagram_cards(key, topic, img, label):
     tag = lambda n: f"#{n}" if isinstance(n, int) else n

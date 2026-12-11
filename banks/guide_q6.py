@@ -1,0 +1,105 @@
+# Study guide for A&P Quiz #6, shown in the app (quiz home → Study guide).
+# One section per review hint (some hints share a section). "b" = bullets (**bold** allowed), "tbl" = optional table rows
+# (first row is the header), "s" = source (slide POSITION in the deck).
+GUIDE = [
+    {"n": "1 & 24", "h": "Left- vs. right-sided heart failure", "b": [
+        "**Right-sided**: the right side (pulmonary circuit) doesn't pump well, so blood backs up into the **body**. Sign: **bilateral swollen ankles / pitting (pedal) edema**.",
+        "**Left-sided**: the left side (systemic circuit) doesn't pump well, so blood backs up into the **lungs**. Sign: **pulmonary congestion**.",
+        "Memory trick: **Left = Lungs.** Right = legs."], "s": "L18, slides 44, 46"},
+    {"n": "2", "h": "Bicuspid vs. tricuspid; which is the mitral", "b": [
+        "**Tricuspid** = **right** AV valve (right atrium → right ventricle).",
+        "**Bicuspid** = **left** AV valve (left atrium → left ventricle). Its other name is the **mitral** valve.",
+        "Memory trick: **LAB RAT** = Left AV is Bicuspid, Right AV is Tricuspid.",
+        "Chordae tendineae (anchored by papillary muscles) keep the AV valves from flipping into the atria."], "s": "L18, slides 21–23"},
+    {"n": "3", "h": "Which way arteries and veins carry blood", "b": [
+        "**Arteries** carry blood **AWAY from the heart** (pulmonary arteries: heart → lungs).",
+        "**Veins** carry blood **TO the heart** (pulmonary veins: lungs → heart).",
+        "Memory trick: **A**rteries go **A**way; **V**eins **V**isit the heart."], "s": "L21, slides 12, 17; L18, slides 30, 37"},
+    {"n": "4", "h": "The pericardial cavity", "b": [
+        "The space **between the parietal and visceral layers of the serous pericardium**, holding **serous fluid** that cuts friction.",
+        "**Cardiac tamponade**: too much fluid (blood) in the cavity **compresses the heart**.",
+        "**Pericarditis**: too little fluid, so the layers rub or stick → inflammation.",
+        "Layers, outside in: fibrous pericardium → parietal serous → visceral serous (= epicardium)."], "s": "L18, slides 8–9, 12"},
+    {"n": "5 & 6", "h": "When each valve is open or closed, in order", "b": [
+        "AV valves move together; semilunar valves move together; the two sets are **never open at the same time**.",
+        "A valve opens when the pressure behind it is higher (blood flows high → low)."],
+     "tbl": [["Phase", "AV valves", "Semilunar", "Sound"],
+             ["1. Atrial contraction (filling)", "Open", "Closed", ""],
+             ["2. Isovolumetric contraction", "**Close**", "Closed", "**LUB**"],
+             ["3. Ventricular ejection", "Closed", "**Open**", ""],
+             ["4. Isovolumetric relaxation", "Closed", "**Close**", "**DUB**"],
+             ["5. Atrial relaxation (passive filling)", "**Open**", "Closed", ""]], "s": "L19, slides 25–38"},
+    {"n": "7", "h": "What makes the 1st and 2nd heart sounds", "b": [
+        "Heart sounds come from valves **closing**.",
+        "**LUB (1st)** = **AV valves** closing, at the start of ventricular contraction.",
+        "**DUB (2nd)** = **semilunar valves** closing, as the ventricles relax.",
+        "**Murmur** = a valve that doesn't close properly."], "s": "L18, slide 26; L19, slides 29, 33"},
+    {"n": "8, 9 & 11", "h": "The conduction system", "b": [
+        "Order: **SA node → AV node → bundle of His → bundle branches → Purkinje fibers**.",
+        "Memory trick: **SA Starts, AV Awaits**, His connects, Purkinje squeezes both ventricles together."],
+     "tbl": [["Part", "Where", "Job"],
+             ["**SA node**", "**Posterior wall of the right atrium, by the SVC**", "**Pacemaker**: starts each beat, 60–100/min"],
+             ["**AV node**", "Floor of the right atrium", "**Delay station**: atria finish filling the ventricles"],
+             ["**Bundle of His**", "AV node → interventricular septum", "Electrical link between atria and ventricles"],
+             ["**Purkinje fibers**", "Apex and ventricle walls", "**Both ventricles contract at the same time**"]], "s": "L19, slides 5–16"},
+    {"n": "10", "h": "Heart rate terms", "tbl": [["Term", "Meaning"],
+             ["**Tachycardia**", "Fast: **> 100 bpm** at rest"],
+             ["**Bradycardia**", "Slow: **< 60 bpm** at rest (Tom Brady)"],
+             ["**Flutter**", "Very, very fast: **150–200+ bpm** (bird wings)"],
+             ["**Arrhythmia**", "Any irregular electrical activity"],
+             ["**Fibrillation**", "Rapid, uncoordinated quivering. V-fib = immediately deadly; A-fib = not necessarily"]], "b": [], "s": "L19, slides 20–22"},
+    {"n": "12 & 13", "h": "Stroke volume, heart rate, cardiac output", "b": [
+        "**Heart rate (HR)**: beats per minute (average 75).",
+        "**Stroke volume (SV)**: blood ejected by a ventricle **each beat** (average 70 mL).",
+        "**Cardiac output (CO)**: blood pumped by the heart in **1 minute**.",
+        "**CO = HR × SV**"], "s": "L20, slides 4–6"},
+    {"n": "14", "h": "What affects blood pressure: the DEViL", "b": [
+        "**BP = CO × PR**, and BP also follows **blood volume**. Raise any of the three → BP goes up.",
+        "**Peripheral resistance** = friction blood meets in vessels. Its factors spell **DEViL**:",
+        "**D**iameter: vasoconstriction ↑ PR ↑ BP (the **MAJOR** control)",
+        "**E**lasticity: stiffer vessels ↑ PR ↑ BP",
+        "**V**iscosity: thicker blood ↑ PR ↑ BP",
+        "**L**ength: longer vessels ↑ PR ↑ BP"], "s": "L20, slides 22–27"},
+    {"n": "15", "h": "Hormones that change blood pressure", "tbl": [["Hormone", "From", "Does", "BP"],
+             ["**Epinephrine**", "Adrenal medulla", "Vasoconstriction + faster HR", "**↑**"],
+             ["**ADH**", "Hypothalamus → posterior pituitary", "Kidneys keep water", "**↑**"],
+             ["**Aldosterone**", "Adrenal cortex", "Kidneys keep sodium", "**↑**"],
+             ["**ANF**", "Atria of the heart", "Vasodilation + more urine", "**↓**"]],
+     "b": ["Memory trick: **ANF is the only one that lowers BP**."], "s": "L20, slides 35–40"},
+    {"n": "16", "h": "Calculating cardiac output (units)", "b": [
+        "**CO = HR × SV**. HR in **beats/min** × SV in **mL/beat** = CO in **mL/min**. ÷ 1,000 = **L/min**.",
+        "Example: 75 × 70 = 5,250 mL/min = **5.25 L/min**.",
+        "Rearranged: **SV = CO ÷ HR**, **HR = CO ÷ SV**."], "s": "L20, slides 4–5"},
+    {"n": "17", "h": "Systole vs. diastole", "b": [
+        "**Systole** = **contraction**. Systolic pressure = top number (120), arteries at peak ventricular contraction.",
+        "**Diastole** = **relaxation**. Diastolic pressure = bottom number (80), ventricles relax and fill.",
+        "Memory trick: **Saints Over Devils** = Systolic over Diastolic. Unspecified = the ventricles.",
+        "Hypertension > 140/90; hypotension < 90/60."], "s": "L20, slides 19–20; L19, slide 24"},
+    {"n": "18", "h": "Pressure: arteries vs. capillaries vs. veins", "b": [
+        "**Arteries = HIGHEST → capillaries → veins = LOWEST.**",
+        "The pressure gradient pushes blood forward. Low-pressure veins need valves (and squeezing skeletal muscles)."], "s": "L20, slide 18; L21, slides 12, 17"},
+    {"n": "19", "h": "Branches off the aorta", "tbl": [["Part", "Branches"],
+             ["**Ascending aorta**", "Right and left **coronary arteries** (first and only branches)"],
+             ["**Aortic arch**", "1. **Brachiocephalic trunk** (→ R common carotid + R subclavian) 2. **L common carotid** 3. **L subclavian**"],
+             ["**Thoracic aorta**", "Chest wall and organs (above the diaphragm)"],
+             ["**Abdominal aorta**", "Celiac, superior mesenteric, renal, gonadal, inferior mesenteric, lumbar, common iliacs"]],
+     "b": ["Abdominal order: **Can Some Rats Get Into Large Cages?**"], "s": "L18, slide 49; L21, slides 27, 29, 72, 77–80"},
+    {"n": "20 & 21", "h": "Arteries vs. capillaries vs. veins", "tbl": [["", "Arteries", "Capillaries", "Veins"],
+             ["Direction", "Away from heart", "Arterioles → venules", "To heart"],
+             ["Blood", "Oxygenated*", "Exchange site", "Deoxygenated*"],
+             ["Wall", "Thick; most = tunica media", "Tunica intima only", "Thin; most = tunica externa"],
+             ["Valves", "No", "No", "**Yes**"],
+             ["Pressure", "High", "Middle", "Low"]],
+     "b": ["Layers from the lumen out: **intima → media → externa** (\"I Must Exit\").", "*Pulmonary vessels are the exception (#22)."], "s": "L21, slides 4–7, 12, 17, 20–21"},
+    {"n": "22", "h": "Oxygenated vs. deoxygenated + the exception", "b": [
+        "Usually **arteries = oxygenated**, **veins = deoxygenated**.",
+        "**Exception: the pulmonary vessels.** Pulmonary **arteries** carry **deoxygenated** blood (heart → lungs). Pulmonary **veins** carry **oxygenated** blood (lungs → left atrium).",
+        "Vessels are named by **direction**, not oxygen."], "s": "L18, slides 30, 37; L21, slide 20"},
+    {"n": "23", "h": "Longest vein", "b": [
+        "**Great saphenous vein**: superficial, medial, starts at the medial ankle, joins the femoral vein.",
+        "Don't mix it up with the **largest** vein: the **inferior vena cava**."], "s": "L21, slide 103; L18, slide 28"},
+    {"n": "25", "h": "Circle of Willis", "b": [
+        "An **arterial ring (anastomosis) at the base of the brain**, formed by the basilar artery and internal carotids.",
+        "Job: **backup (collateral) blood flow** if one vessel is blocked; evens out brain blood pressure.",
+        "You don't need to name all of its arteries."], "s": "L21, slides 38–39"},
+]

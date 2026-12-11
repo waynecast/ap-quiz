@@ -8362,7 +8362,7 @@
      "a": "External auditory meatus",
      "w": [
       "Styloid process",
-      "Temporal bone",
+      "Mastoid process",
       "Occipital condyle"
      ],
      "e": "#11 = External auditory meatus. The ear hole.",
@@ -8418,7 +8418,7 @@
      "a": "Occipital condyle",
      "w": [
       "Foramen magnum",
-      "Occipital bone",
+      "External occipital protuberance",
       "Mandible"
      ],
      "e": "#20 = Occipital condyle. Smooth knobs beside the foramen magnum; joint with C1.",
@@ -8431,8 +8431,8 @@
      "q": "Skull handout: which number is the foramen magnum?",
      "a": "#16",
      "w": [
+      "#20",
       "#4",
-      "#12",
       "#3"
      ],
      "e": "#16 = Foramen magnum. The 'great hole' for the spinal cord.",
@@ -8459,7 +8459,7 @@
      "q": "Skull handout: which number is the external auditory meatus?",
      "a": "#11",
      "w": [
-      "#10",
+      "#2",
       "#17",
       "#13"
      ],
@@ -8599,8 +8599,8 @@
      "q": "Skull handout: what does #17 point to?",
      "a": "Styloid process",
      "w": [
+      "External auditory meatus",
       "Mastoid process",
-      "Temporal bone",
       "Parietal bone"
      ],
      "e": "#17 = Styloid process. Thin spike in front of the mastoid.",
@@ -8613,8 +8613,8 @@
      "q": "Skull handout: which number is the styloid process?",
      "a": "#17",
      "w": [
+      "#11",
       "#10",
-      "#2",
       "#14"
      ],
      "e": "#17 = Styloid process. Thin spike in front of the mastoid.",
@@ -8795,8 +8795,8 @@
      "q": "Skull handout: what does #16 point to?",
      "a": "Foramen magnum",
      "w": [
+      "Occipital condyle",
       "Occipital bone",
-      "External occipital protuberance",
       "Zygomatic bone"
      ],
      "e": "#16 = Foramen magnum. The 'great hole' for the spinal cord.",
@@ -8851,7 +8851,7 @@
      "q": "Skull handout: which number is the occipital condyle?",
      "a": "#20",
      "w": [
-      "#4",
+      "#12",
       "#16",
       "#9"
      ],
@@ -9006,7 +9006,7 @@
      "a": "Transverse costal facet (rib facet)",
      "w": [
       "Inferior costal facet (rib facet)",
-      "Transverse process",
+      "Superior costal facet (rib facet)",
       "Body (centrum)"
      ],
      "e": "#10 = Transverse costal facet (rib facet). Rib facet on a thoracic transverse process.",
@@ -9090,7 +9090,7 @@
      "a": "#12",
      "w": [
       "#10",
-      "#3",
+      "#11",
       "#7"
      ],
      "e": "#12 = Inferior costal facet (rib facet). Rib facet on the bottom edge of a thoracic body.",
@@ -9313,7 +9313,7 @@
      "q": "Spine handout: which number is the transverse costal facet (rib facet)?",
      "a": "#10",
      "w": [
-      "#3",
+      "#11",
       "#12",
       "#5"
      ],
@@ -9356,7 +9356,7 @@
      "a": "Inferior costal facet (rib facet)",
      "w": [
       "Transverse costal facet (rib facet)",
-      "Superior costal facet (rib facet)",
+      "Transverse process",
       "Transverse foramen"
      ],
      "e": "#12 = Inferior costal facet (rib facet). Rib facet on the bottom edge of a thoracic body.",
@@ -13258,8 +13258,8 @@
      "q": "Hand handout: which label is the proximal phalanx of the thumb?",
      "a": "#17",
      "w": [
-      "#2",
       "#18",
+      "#2",
       "#10"
      ],
      "e": "#17 = Proximal phalanx of the thumb. Thumb has only proximal and distal phalanges.",
@@ -13328,8 +13328,8 @@
      "q": "Hand handout: what does #17 point to?",
      "a": "Proximal phalanx of the thumb",
      "w": [
-      "Middle phalanx",
       "Distal phalanx of the thumb",
+      "Middle phalanx",
       "Pisiform"
      ],
      "e": "#17 = Proximal phalanx of the thumb. Thumb has only proximal and distal phalanges.",
@@ -14560,8 +14560,8 @@
      "q": "Pelvis handout: what does C point to?",
      "a": "Pubis",
      "w": [
-      "Ilium",
       "Ischium",
+      "Ilium",
       "AIIS (anterior inferior iliac spine)"
      ],
      "e": "C = Pubis. Anterior part; meets its partner at the symphysis.",
@@ -14630,8 +14630,8 @@
      "q": "Pelvis handout: which label is the ischium?",
      "a": "B",
      "w": [
-      "C",
       "A",
+      "C",
       "E"
      ],
      "e": "B = Ischium. Lower posterior part of the coxal bone.",
@@ -14644,8 +14644,8 @@
      "q": "Pelvis handout: which label is the pubis?",
      "a": "C",
      "w": [
-      "A",
       "B",
+      "A",
       "#14"
      ],
      "e": "C = Pubis. Anterior part; meets its partner at the symphysis.",
@@ -14672,8 +14672,8 @@
      "q": "Pelvis handout: what does B point to?",
      "a": "Ischium",
      "w": [
-      "Ilium",
       "Pubis",
+      "Ilium",
       "Obturator foramen"
      ],
      "e": "B = Ischium. Lower posterior part of the coxal bone.",
@@ -25496,8 +25496,8 @@
      "q": "Pelvis handout: what does B point to?",
      "a": "Ischium",
      "w": [
-      "Ilium",
       "Pubis",
+      "Ilium",
       "ASIS (anterior superior iliac spine)"
      ],
      "e": "B = Ischium. Lower posterior part of the coxal bone.",
@@ -25511,8 +25511,8 @@
      "q": "Pelvis handout: which label is the ischium?",
      "a": "B",
      "w": [
-      "A",
       "C",
+      "A",
       "#1"
      ],
      "e": "B = Ischium. Lower posterior part of the coxal bone.",
@@ -25526,8 +25526,8 @@
      "q": "Pelvis handout: what does C point to?",
      "a": "Pubis",
      "w": [
-      "Ilium",
       "Ischium",
+      "Ilium",
       "PIIS (posterior inferior iliac spine)"
      ],
      "e": "C = Pubis. Anterior part; meets its partner at the symphysis.",
@@ -25541,8 +25541,8 @@
      "q": "Pelvis handout: which label is the pubis?",
      "a": "C",
      "w": [
-      "A",
       "B",
+      "A",
       "#3"
      ],
      "e": "C = Pubis. Anterior part; meets its partner at the symphysis.",
@@ -30100,6 +30100,2928 @@
      "b": "Movement, posture, stabilize joints, generate heat, sphincters",
      "s": "L13, slide 10",
      "u": "L13"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "title": "A&P Quiz #6",
+   "lectures": "Lectures 18–21",
+   "units": {
+    "L18": "Heart",
+    "L19": "Conduction & Cardiac Cycle",
+    "L20": "Heart Function",
+    "L21": "Blood Vessels"
+   },
+   "note": "Quiz date: Tue 12/15. Topics follow the instructor's 25 review hints.",
+   "topics": {
+    "1": "Left- vs. right-sided heart failure",
+    "2": "Bicuspid vs. tricuspid; which is the mitral",
+    "3": "Which way arteries and veins carry blood",
+    "4": "The pericardial cavity (and cardiac tamponade)",
+    "5": "Heart sounds + when each valve is open/closed",
+    "6": "Order the valves open and close (cardiac cycle)",
+    "7": "What creates the 1st and 2nd heart sounds",
+    "8": "Conduction system: SA node, AV node, bundle of His, Purkinje",
+    "9": "Location of the SA node",
+    "10": "Heart rate terms: tachycardia, bradycardia, flutter",
+    "11": "What each conduction part does",
+    "12": "Stroke volume, heart rate, cardiac output",
+    "13": "The cardiac output formula",
+    "14": "What affects blood pressure (the DEViL)",
+    "15": "Hormones that raise or lower BP",
+    "16": "Calculating cardiac output (with units)",
+    "17": "Systole vs. diastole",
+    "18": "Pressure: arteries vs. capillaries vs. veins",
+    "19": "Branches off the aorta",
+    "20": "Arteries vs. veins",
+    "21": "Arteries vs. capillaries vs. veins",
+    "22": "Oxygenated vs. deoxygenated vessels + the exception",
+    "23": "Longest vein in the body",
+    "24": "Heart failure (again)",
+    "25": "Circle of Willis"
+   },
+   "questions": [
+    {
+     "topic": 1,
+     "q": "A client has bilateral swollen ankles with pitting edema of the legs. Which condition does this point to?",
+     "a": "Right-sided heart failure",
+     "w": [
+      "Left-sided heart failure",
+      "Cardiac tamponade",
+      "Pericarditis"
+     ],
+     "e": "Right side fails → blood backs up into the body → pedal (pitting) edema in the legs.",
+     "s": "L18, slide 46",
+     "u": "L18"
+    },
+    {
+     "topic": 1,
+     "q": "What is the main sign of LEFT-sided heart failure?",
+     "a": "Pulmonary congestion (lungs fill with blood)",
+     "w": [
+      "Bilateral pitting edema of the ankles",
+      "A heart murmur",
+      "Bradycardia"
+     ],
+     "e": "Left = Lungs. The left side receives blood from the lungs, so when it fails blood backs up there.",
+     "s": "L18, slide 46",
+     "u": "L18"
+    },
+    {
+     "topic": 1,
+     "q": "The slide sums up right-sided heart failure in two words as:",
+     "a": "Pedal edema",
+     "w": [
+      "Pulmonary congestion",
+      "Cardiac tamponade",
+      "Coronary occlusion"
+     ],
+     "e": "Right sided heart failure = pedal edema; left sided = pulmonary congestion.",
+     "s": "L18, slide 44",
+     "u": "L18"
+    },
+    {
+     "topic": 1,
+     "q": "Right-sided heart failure means which part of the heart is not pumping properly?",
+     "a": "The side that pumps blood to the lungs (pulmonary circuit)",
+     "w": [
+      "The side that pumps blood to the body (systemic circuit)",
+      "The coronary arteries",
+      "The SA node"
+     ],
+     "e": "The right side is the pulmonary circuit: it receives deoxygenated blood from the body and pumps it to the lungs.",
+     "s": "L18, slides 44, 46",
+     "u": "L18"
+    },
+    {
+     "topic": 1,
+     "q": "Left-sided heart failure affects which circuit?",
+     "a": "Systemic circuit",
+     "w": [
+      "Pulmonary circuit",
+      "Coronary circuit",
+      "Hepatic portal circuit"
+     ],
+     "e": "The left side receives oxygenated blood from the lungs and pumps it to the body: the systemic circuit.",
+     "s": "L18, slide 44",
+     "u": "L18"
+    },
+    {
+     "topic": 1,
+     "q": "Which memory trick matches heart failure to its sign?",
+     "a": "Left = Lungs; Right = legs (swollen ankles)",
+     "w": [
+      "Left = legs; Right = lungs",
+      "Left = liver; Right = lungs",
+      "Both sides = swollen ankles"
+     ],
+     "e": "Left failure → pulmonary congestion. Right failure → pitting edema of the legs.",
+     "s": "L18, slide 46",
+     "u": "L18"
+    },
+    {
+     "topic": 2,
+     "q": "Which valve is also called the mitral valve?",
+     "a": "Bicuspid (left AV) valve",
+     "w": [
+      "Tricuspid (right AV) valve",
+      "Aortic semilunar valve",
+      "Pulmonary semilunar valve"
+     ],
+     "e": "LAB RAT: Left AV = Bicuspid (mitral). Right AV = Tricuspid.",
+     "s": "L18, slide 21",
+     "u": "L18"
+    },
+    {
+     "topic": 2,
+     "q": "The tricuspid valve sits between:",
+     "a": "Right atrium and right ventricle",
+     "w": [
+      "Left atrium and left ventricle",
+      "Right ventricle and pulmonary trunk",
+      "Left ventricle and aorta"
+     ],
+     "e": "Right AV valve = tricuspid.",
+     "s": "L18, slide 21",
+     "u": "L18"
+    },
+    {
+     "topic": 2,
+     "q": "The bicuspid valve sits between:",
+     "a": "Left atrium and left ventricle",
+     "w": [
+      "Right atrium and right ventricle",
+      "Left ventricle and aorta",
+      "Right ventricle and pulmonary trunk"
+     ],
+     "e": "Left AV valve = bicuspid = mitral.",
+     "s": "L18, slide 21",
+     "u": "L18"
+    },
+    {
+     "topic": 2,
+     "q": "What does the memory trick \"LAB RAT\" stand for?",
+     "a": "Left AV = Bicuspid; Right AV = Tricuspid",
+     "w": [
+      "Left Atrium Beats; Right Atrium Talks",
+      "Left Aorta = Bicuspid; Right Aorta = Tricuspid",
+      "Left AV = Tricuspid; Right AV = Bicuspid"
+     ],
+     "e": "L-A-B: Left Atrioventricular is Bicuspid. R-A-T: Right Atrioventricular is Tricuspid.",
+     "s": "L18, slide 21",
+     "u": "L18"
+    },
+    {
+     "topic": 2,
+     "q": "The bicuspid and tricuspid valves are both what type of valve?",
+     "a": "Atrioventricular (AV) valves",
+     "w": [
+      "Semilunar valves",
+      "Venous valves",
+      "Coronary valves"
+     ],
+     "e": "Both sit between an atrium and a ventricle. Semilunar valves sit between a ventricle and a great artery.",
+     "s": "L18, slide 21",
+     "u": "L18"
+    },
+    {
+     "topic": 2,
+     "q": "Blood from the lungs passes through which valve to reach the left ventricle?",
+     "a": "Bicuspid (mitral)",
+     "w": [
+      "Tricuspid",
+      "Pulmonary semilunar",
+      "Aortic semilunar"
+     ],
+     "e": "Pulmonary veins → left atrium → bicuspid (mitral) → left ventricle.",
+     "s": "L18, slide 37",
+     "u": "L18"
+    },
+    {
+     "topic": 2,
+     "q": "What keeps the AV valves from flipping back into the atria when the ventricles contract?",
+     "a": "Chordae tendineae (pulled by papillary muscles)",
+     "w": [
+      "Trabeculae carneae",
+      "The interatrial septum",
+      "The coronary sinus"
+     ],
+     "e": "Chordae tendineae are collagen strands attached to the AV valve flaps; papillary muscles anchor them.",
+     "s": "L18, slide 22",
+     "u": "L18"
+    },
+    {
+     "topic": 3,
+     "q": "Arteries always carry blood:",
+     "a": "Away from the heart",
+     "w": [
+      "Toward the heart",
+      "Only to the lungs",
+      "Only from the lungs"
+     ],
+     "e": "Arteries go Away. Direction is the rule; oxygen level has an exception.",
+     "s": "L21, slide 12",
+     "u": "L21"
+    },
+    {
+     "topic": 3,
+     "q": "Veins always carry blood:",
+     "a": "Toward the heart",
+     "w": [
+      "Away from the heart",
+      "Only to the lungs",
+      "Only to the body"
+     ],
+     "e": "Veins Visit the heart: they carry blood back to the heart from the capillaries.",
+     "s": "L21, slide 17",
+     "u": "L21"
+    },
+    {
+     "topic": 3,
+     "q": "The pulmonary arteries carry blood from:",
+     "a": "The heart to the lungs",
+     "w": [
+      "The lungs to the heart",
+      "The heart to the body",
+      "The body to the heart"
+     ],
+     "e": "Still arteries, still away from the heart. They go right ventricle → pulmonary trunk → lungs.",
+     "s": "L18, slide 30",
+     "u": "L18"
+    },
+    {
+     "topic": 3,
+     "q": "The pulmonary veins carry blood from:",
+     "a": "The lungs to the heart",
+     "w": [
+      "The heart to the lungs",
+      "The body to the heart",
+      "The heart to the body"
+     ],
+     "e": "Veins carry blood to the heart: lungs → pulmonary veins → left atrium.",
+     "s": "L18, slide 37",
+     "u": "L18"
+    },
+    {
+     "topic": 3,
+     "q": "Arteries carry blood from the heart to the:",
+     "a": "Capillaries",
+     "w": [
+      "Venules",
+      "Veins",
+      "Atria"
+     ],
+     "e": "Heart → arteries → arterioles → capillaries → venules → veins → heart.",
+     "s": "L21, slide 12",
+     "u": "L21"
+    },
+    {
+     "topic": 3,
+     "q": "Why are vessels named 'artery' or 'vein'?",
+     "a": "By the direction blood flows relative to the heart",
+     "w": [
+      "By whether the blood is oxygenated",
+      "By the size of the vessel",
+      "By how many tunics the wall has"
+     ],
+     "e": "Away from heart = artery; to heart = vein. That's why the pulmonary vessels break the oxygen rule.",
+     "s": "L21, slides 10, 20",
+     "u": "L21"
+    },
+    {
+     "topic": 4,
+     "q": "Where is the pericardial cavity?",
+     "a": "Between the parietal and visceral layers of the serous pericardium",
+     "w": [
+      "Between the fibrous pericardium and the diaphragm",
+      "Inside the ventricles",
+      "Between the myocardium and endocardium"
+     ],
+     "e": "The two serous layers enclose a thin space holding serous fluid.",
+     "s": "L18, slide 9",
+     "u": "L18"
+    },
+    {
+     "topic": 4,
+     "q": "What normally fills the pericardial cavity?",
+     "a": "Serous fluid that lubricates the heart",
+     "w": [
+      "Blood",
+      "Air",
+      "Lymph"
+     ],
+     "e": "A small amount of serous fluid reduces friction with every heartbeat.",
+     "s": "L18, slide 9",
+     "u": "L18"
+    },
+    {
+     "topic": 4,
+     "q": "Too much fluid (blood) in the pericardial cavity compresses the heart. This is:",
+     "a": "Cardiac tamponade",
+     "w": [
+      "Pericarditis",
+      "Heart murmur",
+      "Atrial fibrillation"
+     ],
+     "e": "Tamponade = compression of the heart by fluid in the pericardial cavity.",
+     "s": "L18, slide 12",
+     "u": "L18"
+    },
+    {
+     "topic": 4,
+     "q": "Pericarditis is linked to which change in the pericardial cavity?",
+     "a": "Too little serous fluid, so the layers rub or stick",
+     "w": [
+      "Too much blood in the cavity",
+      "Air in the cavity",
+      "A blocked coronary artery"
+     ],
+     "e": "Decreased serous fluid → layers stick together or rub as the heart beats → inflammation.",
+     "s": "L18, slide 12",
+     "u": "L18"
+    },
+    {
+     "topic": 4,
+     "q": "The visceral layer of the serous pericardium is also called the:",
+     "a": "Epicardium",
+     "w": [
+      "Myocardium",
+      "Endocardium",
+      "Fibrous pericardium"
+     ],
+     "e": "Visceral serous pericardium = epicardium, attached to the heart itself.",
+     "s": "L18, slides 9, 11",
+     "u": "L18"
+    },
+    {
+     "topic": 4,
+     "q": "Which pericardium layer is outermost?",
+     "a": "Fibrous pericardium",
+     "w": [
+      "Parietal serous pericardium",
+      "Visceral serous pericardium",
+      "Epicardium"
+     ],
+     "e": "Fibrous (dense irregular CT) → parietal serous → visceral serous (epicardium).",
+     "s": "L18, slide 8",
+     "u": "L18"
+    },
+    {
+     "topic": 5,
+     "q": "During ventricular ejection, which valves are open?",
+     "a": "Semilunar valves open; AV valves closed",
+     "w": [
+      "AV valves open; semilunar valves closed",
+      "All four valves open",
+      "All four valves closed"
+     ],
+     "e": "Ventricles push blood into the arteries, so the semilunar valves open and the AV valves stay shut.",
+     "s": "L19, slide 31",
+     "u": "L19"
+    },
+    {
+     "topic": 5,
+     "q": "During atrial contraction (ventricles filling), which valves are open?",
+     "a": "AV valves open; semilunar valves closed",
+     "w": [
+      "Semilunar valves open; AV valves closed",
+      "All four valves open",
+      "All four valves closed"
+     ],
+     "e": "Blood moves atria → ventricles through the open AV valves.",
+     "s": "L19, slide 27",
+     "u": "L19"
+    },
+    {
+     "topic": 5,
+     "q": "During isovolumetric contraction, the valves are:",
+     "a": "All closed (AV valves just closed)",
+     "w": [
+      "AV open, semilunar closed",
+      "AV closed, semilunar open",
+      "All open"
+     ],
+     "e": "The ventricles start squeezing a sealed chamber: no blood moves yet.",
+     "s": "L19, slide 29",
+     "u": "L19"
+    },
+    {
+     "topic": 5,
+     "q": "During isovolumetric relaxation, the valves are:",
+     "a": "All closed (semilunar valves just closed)",
+     "w": [
+      "AV open, semilunar closed",
+      "AV closed, semilunar open",
+      "All open"
+     ],
+     "e": "The semilunar valves snap shut as the ventricles relax; the AV valves haven't opened yet.",
+     "s": "L19, slide 33",
+     "u": "L19"
+    },
+    {
+     "topic": 5,
+     "q": "An AV valve opens when:",
+     "a": "Atrial pressure is greater than ventricular pressure",
+     "w": [
+      "Ventricular pressure is greater than atrial pressure",
+      "Arterial pressure is greater than ventricular pressure",
+      "The SA node fires"
+     ],
+     "e": "Blood flows from higher to lower pressure.",
+     "s": "L19, slide 25",
+     "u": "L19"
+    },
+    {
+     "topic": 5,
+     "q": "A semilunar valve opens when:",
+     "a": "Ventricular pressure is greater than arterial pressure",
+     "w": [
+      "Arterial pressure is greater than ventricular pressure",
+      "Atrial pressure is greater than ventricular pressure",
+      "The atria contract"
+     ],
+     "e": "Ventricle pressure has to beat the pressure in the aorta or pulmonary trunk.",
+     "s": "L19, slide 25",
+     "u": "L19"
+    },
+    {
+     "topic": 5,
+     "q": "Which statement is ALWAYS true in the cardiac cycle?",
+     "a": "The AV valves and semilunar valves are never open at the same time",
+     "w": [
+      "The atria and ventricles contract together",
+      "All four valves open together during ejection",
+      "The tricuspid opens before the bicuspid"
+     ],
+     "e": "AV valves move together, semilunar valves move together, and the two sets are never open at once.",
+     "s": "L19, slide 38",
+     "u": "L19"
+    },
+    {
+     "topic": 6,
+     "q": "Which phase comes right after isovolumetric contraction?",
+     "a": "Ventricular ejection",
+     "w": [
+      "Atrial contraction",
+      "Isovolumetric relaxation",
+      "Passive ventricular filling"
+     ],
+     "e": "Atrial contraction → isovolumetric contraction → ejection → isovolumetric relaxation → passive filling.",
+     "s": "L19, slide 26",
+     "u": "L19"
+    },
+    {
+     "topic": 6,
+     "q": "Which phase comes right after ventricular ejection?",
+     "a": "Isovolumetric relaxation",
+     "w": [
+      "Isovolumetric contraction",
+      "Atrial contraction",
+      "Passive ventricular filling"
+     ],
+     "e": "Once blood is ejected, the ventricles relax and the semilunar valves close.",
+     "s": "L19, slide 26",
+     "u": "L19"
+    },
+    {
+     "topic": 6,
+     "q": "What is the first phase of the cardiac cycle as taught?",
+     "a": "Atrial contraction (ventricles filling)",
+     "w": [
+      "Ventricular ejection",
+      "Isovolumetric relaxation",
+      "Isovolumetric contraction"
+     ],
+     "e": "The atria 'top off' the ventricles first.",
+     "s": "L19, slide 26",
+     "u": "L19"
+    },
+    {
+     "topic": 6,
+     "q": "Which valves close FIRST once the ventricles begin to contract?",
+     "a": "AV valves (tricuspid and bicuspid)",
+     "w": [
+      "Semilunar valves",
+      "Aortic valve only",
+      "Pulmonary valve only"
+     ],
+     "e": "Ventricular pressure rises above atrial pressure → AV valves shut (LUB).",
+     "s": "L19, slide 29",
+     "u": "L19"
+    },
+    {
+     "topic": 6,
+     "q": "Which valves open right after isovolumetric relaxation ends?",
+     "a": "AV valves",
+     "w": [
+      "Semilunar valves",
+      "All four valves",
+      "None; the cycle stops"
+     ],
+     "e": "Ventricles relax until their pressure drops below the atria, then the AV valves open for filling.",
+     "s": "L19, slide 35",
+     "u": "L19"
+    },
+    {
+     "topic": 6,
+     "q": "In which phase does blood move passively from the atria to the ventricles thanks to gravity?",
+     "a": "Atrial relaxation & ventricular filling",
+     "w": [
+      "Atrial contraction",
+      "Isovolumetric contraction",
+      "Ventricular ejection"
+     ],
+     "e": "Both chambers relax; AV valves open; blood flows down.",
+     "s": "L19, slide 35",
+     "u": "L19"
+    },
+    {
+     "topic": 7,
+     "q": "The first heart sound, \"LUB,\" is made by:",
+     "a": "The AV valves closing",
+     "w": [
+      "The semilunar valves closing",
+      "The AV valves opening",
+      "The atria contracting"
+     ],
+     "e": "Heart sounds come from valves CLOSING. LUB = AV valves at the start of ventricular contraction.",
+     "s": "L18, slide 26",
+     "u": "L18"
+    },
+    {
+     "topic": 7,
+     "q": "The second heart sound, \"DUB,\" is made by:",
+     "a": "The semilunar valves closing",
+     "w": [
+      "The AV valves closing",
+      "The semilunar valves opening",
+      "The ventricles contracting"
+     ],
+     "e": "DUB = aortic and pulmonary semilunar valves shutting as the ventricles relax.",
+     "s": "L18, slide 26",
+     "u": "L18"
+    },
+    {
+     "topic": 7,
+     "q": "Heart sounds are produced by:",
+     "a": "Heart valves closing",
+     "w": [
+      "Heart valves opening",
+      "Blood hitting the pericardium",
+      "The SA node firing"
+     ],
+     "e": "Both sounds are closures: LUB (AV) and DUB (semilunar).",
+     "s": "L18, slide 26",
+     "u": "L18"
+    },
+    {
+     "topic": 7,
+     "q": "A heart murmur is:",
+     "a": "A sound made by a valve closing improperly",
+     "w": [
+      "The normal second heart sound",
+      "An irregular heart rhythm",
+      "Fluid in the pericardial cavity"
+     ],
+     "e": "Improper closing lets blood leak back, making an extra sound.",
+     "s": "L18, slide 26",
+     "u": "L18"
+    },
+    {
+     "topic": 7,
+     "q": "In which phase is the first heart sound heard?",
+     "a": "Isovolumetric contraction",
+     "w": [
+      "Isovolumetric relaxation",
+      "Ventricular ejection",
+      "Atrial contraction"
+     ],
+     "e": "LUB marks the very start of ventricular contraction, when the AV valves close.",
+     "s": "L19, slide 29",
+     "u": "L19"
+    },
+    {
+     "topic": 7,
+     "q": "In which phase is the second heart sound heard?",
+     "a": "Isovolumetric relaxation",
+     "w": [
+      "Isovolumetric contraction",
+      "Ventricular ejection",
+      "Passive ventricular filling"
+     ],
+     "e": "DUB marks the semilunar valves closing as the ventricles relax.",
+     "s": "L19, slide 33",
+     "u": "L19"
+    },
+    {
+     "topic": 8,
+     "q": "What is the correct order of the heart's conduction pathway?",
+     "a": "SA node → AV node → bundle of His → bundle branches → Purkinje fibers",
+     "w": [
+      "AV node → SA node → bundle of His → Purkinje fibers",
+      "SA node → bundle of His → AV node → Purkinje fibers",
+      "Purkinje fibers → bundle of His → AV node → SA node"
+     ],
+     "e": "Starts at the pacemaker (SA), pauses at the AV node, runs down the septum, spreads through the ventricles.",
+     "s": "L19, slide 5",
+     "u": "L19"
+    },
+    {
+     "topic": 8,
+     "q": "Which structure is the pacemaker of the heart?",
+     "a": "SA node",
+     "w": [
+      "AV node",
+      "Bundle of His",
+      "Purkinje fibers"
+     ],
+     "e": "The SA node sets the heartbeat at 60–100 impulses per minute.",
+     "s": "L19, slide 6",
+     "u": "L19"
+    },
+    {
+     "topic": 8,
+     "q": "Which structure is the heart's 'delay station'?",
+     "a": "AV node",
+     "w": [
+      "SA node",
+      "Bundle of His",
+      "Purkinje fibers"
+     ],
+     "e": "Smaller fibers and fewer gap junctions slow the signal.",
+     "s": "L19, slide 10",
+     "u": "L19"
+    },
+    {
+     "topic": 8,
+     "q": "The bundle of His is also called the:",
+     "a": "Atrioventricular (AV) bundle",
+     "w": [
+      "Sinoatrial bundle",
+      "Internodal pathway",
+      "Papillary bundle"
+     ],
+     "e": "It runs from the AV node into the interventricular septum.",
+     "s": "L19, slide 12",
+     "u": "L19"
+    },
+    {
+     "topic": 8,
+     "q": "Why can the heart beat without nerve input?",
+     "a": "It has its own built-in (intrinsic) conduction system",
+     "w": [
+      "The vagus nerve fires constantly",
+      "The Purkinje fibers are skeletal muscle",
+      "Blood pressure triggers each beat"
+     ],
+     "e": "Specialized cardiac cells start and conduct their own electrical signals.",
+     "s": "L19, slide 5",
+     "u": "L19"
+    },
+    {
+     "topic": 8,
+     "q": "Where are the Purkinje fibers?",
+     "a": "Apex and walls of the ventricles",
+     "w": [
+      "Posterior wall of the right atrium",
+      "Floor of the right atrium",
+      "Interatrial septum"
+     ],
+     "e": "They carry the signal through the ventricle walls, apex toward base.",
+     "s": "L19, slide 16",
+     "u": "L19"
+    },
+    {
+     "topic": 9,
+     "q": "Where is the SA node located?",
+     "a": "Posterior wall of the right atrium, next to the SVC entrance",
+     "w": [
+      "Floor of the right atrium",
+      "Interventricular septum",
+      "Apex of the left ventricle"
+     ],
+     "e": "SA node = posterior right atrial wall by the superior vena cava.",
+     "s": "L19, slide 6",
+     "u": "L19"
+    },
+    {
+     "topic": 9,
+     "q": "The SA node is in which chamber?",
+     "a": "Right atrium",
+     "w": [
+      "Left atrium",
+      "Right ventricle",
+      "Left ventricle"
+     ],
+     "e": "Both nodes (SA and AV) are in the right atrium.",
+     "s": "L19, slide 6",
+     "u": "L19"
+    },
+    {
+     "topic": 9,
+     "q": "The SA node sits next to the entrance of which vessel?",
+     "a": "Superior vena cava",
+     "w": [
+      "Inferior vena cava",
+      "Pulmonary trunk",
+      "Coronary sinus"
+     ],
+     "e": "Adjacent to the SVC entrance.",
+     "s": "L19, slide 6",
+     "u": "L19"
+    },
+    {
+     "topic": 9,
+     "q": "What is located on the FLOOR of the right atrium, between the right AV valve and the coronary sinus?",
+     "a": "AV node",
+     "w": [
+      "SA node",
+      "Bundle of His",
+      "Purkinje fibers"
+     ],
+     "e": "Don't mix the two: SA = posterior wall near the SVC; AV = floor.",
+     "s": "L19, slide 10",
+     "u": "L19"
+    },
+    {
+     "topic": 9,
+     "q": "The SA node is on which wall of the right atrium?",
+     "a": "Posterior wall",
+     "w": [
+      "Anterior wall",
+      "Floor",
+      "Interatrial septum"
+     ],
+     "e": "Posterior wall, beside the superior vena cava.",
+     "s": "L19, slide 6",
+     "u": "L19"
+    },
+    {
+     "topic": 10,
+     "q": "A resting heart rate of 50 bpm is called:",
+     "a": "Bradycardia",
+     "w": [
+      "Tachycardia",
+      "Flutter",
+      "Fibrillation"
+     ],
+     "e": "Bradycardia = slow, under 60 bpm at rest (\"Brady\" like Tom Brady).",
+     "s": "L19, slide 20",
+     "u": "L19"
+    },
+    {
+     "topic": 10,
+     "q": "A resting heart rate of 115 bpm is called:",
+     "a": "Tachycardia",
+     "w": [
+      "Bradycardia",
+      "Flutter",
+      "Normal sinus rhythm"
+     ],
+     "e": "Tachycardia = rapid, over 100 bpm at rest.",
+     "s": "L19, slide 20",
+     "u": "L19"
+    },
+    {
+     "topic": 10,
+     "q": "A very, very rapid heart rate of more than 150–200 bpm (like a bird flapping its wings) is:",
+     "a": "Flutter",
+     "w": [
+      "Tachycardia",
+      "Bradycardia",
+      "Murmur"
+     ],
+     "e": "Flutter is faster than tachycardia.",
+     "s": "L19, slide 20",
+     "u": "L19"
+    },
+    {
+     "topic": 10,
+     "q": "Any abnormality in the heart's electrical activity, or irregular heartbeat, is called:",
+     "a": "Arrhythmia",
+     "w": [
+      "Murmur",
+      "Tamponade",
+      "Hypertension"
+     ],
+     "e": "Tachycardia, bradycardia, flutter and fibrillation are all types of arrhythmia.",
+     "s": "L19, slide 20",
+     "u": "L19"
+    },
+    {
+     "topic": 10,
+     "q": "Rapid, uncoordinated quivering of a heart chamber is called:",
+     "a": "Fibrillation",
+     "w": [
+      "Flutter",
+      "Bradycardia",
+      "Tachycardia"
+     ],
+     "e": "V-fib is immediately deadly; A-fib is not necessarily life-threatening.",
+     "s": "L19, slide 22",
+     "u": "L19"
+    },
+    {
+     "topic": 10,
+     "q": "Which arrhythmia is immediately deadly?",
+     "a": "Ventricular fibrillation (V-fib)",
+     "w": [
+      "Atrial fibrillation (A-fib)",
+      "Bradycardia",
+      "Regular irregular arrhythmia"
+     ],
+     "e": "The ventricles are the major pumps; if they quiver, no blood is pumped.",
+     "s": "L19, slide 22",
+     "u": "L19"
+    },
+    {
+     "topic": 10,
+     "q": "Tachycardia is defined as a resting heart rate above:",
+     "a": "100 bpm",
+     "w": [
+      "60 bpm",
+      "80 bpm",
+      "150 bpm"
+     ],
+     "e": "Over 100 = tachycardia; under 60 = bradycardia.",
+     "s": "L19, slide 20",
+     "u": "L19"
+    },
+    {
+     "topic": 11,
+     "q": "Which part STARTS each heartbeat?",
+     "a": "SA node",
+     "w": [
+      "AV node",
+      "Bundle of His",
+      "Purkinje fibers"
+     ],
+     "e": "The SA node is autorhythmic: it fires on its own 60–100 times a minute.",
+     "s": "L19, slide 6",
+     "u": "L19"
+    },
+    {
+     "topic": 11,
+     "q": "What is the job of the AV node's delay?",
+     "a": "Lets the atria finish contracting and fill the ventricles before they contract",
+     "w": [
+      "Makes both ventricles contract at the same time",
+      "Starts the heartbeat",
+      "Pulls the chordae tendineae taut"
+     ],
+     "e": "The pause keeps atria and ventricles from contracting together.",
+     "s": "L19, slide 10",
+     "u": "L19"
+    },
+    {
+     "topic": 11,
+     "q": "Which structure makes both ventricles contract at the same time?",
+     "a": "Purkinje fibers",
+     "w": [
+      "SA node",
+      "AV node",
+      "Internodal pathway"
+     ],
+     "e": "Purkinje fibers spread the signal through both ventricle walls at once, apex toward base.",
+     "s": "L19, slide 16",
+     "u": "L19"
+    },
+    {
+     "topic": 11,
+     "q": "Which structure is the electrical connection between the atria and the ventricles?",
+     "a": "Bundle of His",
+     "w": [
+      "SA node",
+      "Purkinje fibers",
+      "Coronary sinus"
+     ],
+     "e": "From the AV node it passes into the interventricular septum, then splits into bundle branches.",
+     "s": "L19, slide 12",
+     "u": "L19"
+    },
+    {
+     "topic": 11,
+     "q": "Autorhythmicity means:",
+     "a": "Starting an action potential on its own, with no outside signal",
+     "w": [
+      "Delaying a signal",
+      "Contracting both ventricles at once",
+      "Responding only to nerve impulses"
+     ],
+     "e": "The SA node's cells fire spontaneously.",
+     "s": "L19, slide 6",
+     "u": "L19"
+    },
+    {
+     "topic": 11,
+     "q": "Which pathway spreads the signal through both atria and relays it to the AV node?",
+     "a": "Internodal pathway",
+     "w": [
+      "Bundle branches",
+      "Purkinje fibers",
+      "Chordae tendineae"
+     ],
+     "e": "It distributes the action potential top-down across the atria via gap junctions.",
+     "s": "L19, slide 8",
+     "u": "L19"
+    },
+    {
+     "topic": 11,
+     "q": "The bundle branches carry the impulse to the:",
+     "a": "Apex of the heart",
+     "w": [
+      "Base of the heart",
+      "SA node",
+      "Right atrium"
+     ],
+     "e": "Right branch → right ventricle; left branch (bigger) → left ventricle, down to the apex.",
+     "s": "L19, slide 14",
+     "u": "L19"
+    },
+    {
+     "topic": 12,
+     "q": "Stroke volume is:",
+     "a": "The amount of blood ejected by a ventricle with each beat",
+     "w": [
+      "The amount of blood pumped by the heart in one minute",
+      "The number of beats per minute",
+      "The pressure in the arteries during contraction"
+     ],
+     "e": "SV = per beat. Average 70 mL/beat.",
+     "s": "L20, slide 5",
+     "u": "L20"
+    },
+    {
+     "topic": 12,
+     "q": "Cardiac output is:",
+     "a": "The amount of blood pumped by the heart in 1 minute",
+     "w": [
+      "The amount of blood ejected with one beat",
+      "The number of beats per minute",
+      "The friction blood meets in vessels"
+     ],
+     "e": "CO is measured in liters per minute.",
+     "s": "L20, slide 4",
+     "u": "L20"
+    },
+    {
+     "topic": 12,
+     "q": "Heart rate is:",
+     "a": "The number of beats per minute",
+     "w": [
+      "The blood ejected per beat",
+      "The blood pumped per minute",
+      "The pressure in the ventricles"
+     ],
+     "e": "Average resting HR = 75 beats/min.",
+     "s": "L20, slide 5",
+     "u": "L20"
+    },
+    {
+     "topic": 12,
+     "q": "What is the average resting stroke volume?",
+     "a": "70 mL per beat",
+     "w": [
+      "7 mL per beat",
+      "700 mL per beat",
+      "5 L per beat"
+     ],
+     "e": "HR ~75 beats/min × SV ~70 mL/beat ≈ 5 L/min.",
+     "s": "L20, slide 5",
+     "u": "L20"
+    },
+    {
+     "topic": 12,
+     "q": "What is the average resting heart rate given in lecture?",
+     "a": "75 beats/min",
+     "w": [
+      "50 beats/min",
+      "100 beats/min",
+      "120 beats/min"
+     ],
+     "e": "Normal pulse is about 70–75 beats per minute.",
+     "s": "L20, slides 5, 16",
+     "u": "L20"
+    },
+    {
+     "topic": 12,
+     "q": "Cardiac output measures:",
+     "a": "How effective the cardiovascular system is at moving blood through the body",
+     "w": [
+      "How strong each heart valve is",
+      "How much oxygen the lungs absorb",
+      "How fast the SA node fires"
+     ],
+     "e": "It's the heart's pumping output per minute.",
+     "s": "L20, slide 4",
+     "u": "L20"
+    },
+    {
+     "topic": 13,
+     "q": "Which formula is correct?",
+     "a": "CO = HR × SV",
+     "w": [
+      "CO = HR ÷ SV",
+      "SV = HR × CO",
+      "HR = CO × SV"
+     ],
+     "e": "Cardiac output = heart rate × stroke volume.",
+     "s": "L20, slide 5",
+     "u": "L20"
+    },
+    {
+     "topic": 13,
+     "q": "If heart rate goes UP and stroke volume stays the same, cardiac output:",
+     "a": "Goes up",
+     "w": [
+      "Goes down",
+      "Stays the same",
+      "Drops to zero"
+     ],
+     "e": "CO = HR × SV, so raising either factor raises CO.",
+     "s": "L20, slide 6",
+     "u": "L20"
+    },
+    {
+     "topic": 13,
+     "q": "If stroke volume drops and heart rate stays the same, cardiac output:",
+     "a": "Goes down",
+     "w": [
+      "Goes up",
+      "Stays the same",
+      "Doubles"
+     ],
+     "e": "Less blood per beat × same beats = less blood per minute.",
+     "s": "L20, slide 6",
+     "u": "L20"
+    },
+    {
+     "topic": 13,
+     "q": "The body changes cardiac output by changing:",
+     "a": "Heart rate and/or stroke volume",
+     "w": [
+      "Blood viscosity and vessel length",
+      "Only blood pressure",
+      "Only the number of red blood cells"
+     ],
+     "e": "Those are the two factors in CO = HR × SV.",
+     "s": "L20, slide 6",
+     "u": "L20"
+    },
+    {
+     "topic": 13,
+     "q": "To find stroke volume when you know cardiac output and heart rate:",
+     "a": "SV = CO ÷ HR",
+     "w": [
+      "SV = CO × HR",
+      "SV = HR ÷ CO",
+      "SV = CO − HR"
+     ],
+     "e": "Rearranging CO = HR × SV.",
+     "s": "L20, slide 5",
+     "u": "L20"
+    },
+    {
+     "topic": 13,
+     "q": "In CO = HR × SV, \"SV\" stands for:",
+     "a": "Stroke volume",
+     "w": [
+      "Systolic value",
+      "Systemic vessels",
+      "Stroke velocity"
+     ],
+     "e": "Blood ejected per beat.",
+     "s": "L20, slide 5",
+     "u": "L20"
+    },
+    {
+     "topic": 14,
+     "q": "What does \"the DEViL\" stand for?",
+     "a": "Diameter, Elasticity, Viscosity, Length",
+     "w": [
+      "Diastole, Ejection, Volume, Lumen",
+      "Diameter, Epinephrine, Volume, Lungs",
+      "Density, Elasticity, Velocity, Length"
+     ],
+     "e": "The four factors that change peripheral resistance.",
+     "s": "L20, slide 25",
+     "u": "L20"
+    },
+    {
+     "topic": 14,
+     "q": "What is the MAJOR way the body regulates peripheral resistance?",
+     "a": "Changing vessel diameter",
+     "w": [
+      "Changing vessel length",
+      "Changing blood viscosity",
+      "Changing the number of valves"
+     ],
+     "e": "Vasoconstriction and vasodilation change diameter quickly.",
+     "s": "L20, slide 27",
+     "u": "L20"
+    },
+    {
+     "topic": 14,
+     "q": "Vasoconstriction does what to blood pressure?",
+     "a": "Raises it (smaller diameter → more resistance)",
+     "w": [
+      "Lowers it",
+      "No change",
+      "Stops blood flow completely"
+     ],
+     "e": "Decreased diameter → increased PR → increased BP.",
+     "s": "L20, slide 27",
+     "u": "L20"
+    },
+    {
+     "topic": 14,
+     "q": "Thicker (more viscous) blood does what to blood pressure?",
+     "a": "Raises it",
+     "w": [
+      "Lowers it",
+      "No change",
+      "Only changes diastolic pressure"
+     ],
+     "e": "Increased viscosity → increased PR → increased BP.",
+     "s": "L20, slide 26",
+     "u": "L20"
+    },
+    {
+     "topic": 14,
+     "q": "Less elastic (stiffer) vessels do what to blood pressure?",
+     "a": "Raise it",
+     "w": [
+      "Lower it",
+      "No change",
+      "Make it 120/80"
+     ],
+     "e": "Decreased elasticity → increased PR → increased BP.",
+     "s": "L20, slide 26",
+     "u": "L20"
+    },
+    {
+     "topic": 14,
+     "q": "Which formula links blood pressure to cardiac output?",
+     "a": "BP = CO × PR",
+     "w": [
+      "BP = CO ÷ PR",
+      "BP = HR × SV",
+      "BP = CO + BV"
+     ],
+     "e": "Blood pressure = cardiac output × peripheral resistance (and blood volume also changes BP).",
+     "s": "L20, slide 22",
+     "u": "L20"
+    },
+    {
+     "topic": 14,
+     "q": "Which THREE things can the body change to change blood pressure?",
+     "a": "Cardiac output, peripheral resistance, blood volume",
+     "w": [
+      "Heart sounds, valves, pulse points",
+      "Diameter, pulse, temperature",
+      "Atria, ventricles, valves"
+     ],
+     "e": "Raise any of them → BP goes up.",
+     "s": "L20, slide 22",
+     "u": "L20"
+    },
+    {
+     "topic": 14,
+     "q": "Losing a lot of blood (hemorrhage) does what to blood pressure?",
+     "a": "Lowers it (less blood volume)",
+     "w": [
+      "Raises it",
+      "No change",
+      "Only raises systolic pressure"
+     ],
+     "e": "Blood volume has a direct relationship with BP.",
+     "s": "L20, slide 23",
+     "u": "L20"
+    },
+    {
+     "topic": 15,
+     "q": "Which hormone LOWERS blood pressure?",
+     "a": "Atrial natriuretic factor (ANF)",
+     "w": [
+      "Aldosterone",
+      "Antidiuretic hormone (ADH)",
+      "Epinephrine"
+     ],
+     "e": "ANF causes vasodilation and more urine, lowering blood volume. The other three raise BP.",
+     "s": "L20, slide 39",
+     "u": "L20"
+    },
+    {
+     "topic": 15,
+     "q": "Epinephrine raises blood pressure by:",
+     "a": "Body-wide vasoconstriction and a faster heart rate",
+     "w": [
+      "Making the kidneys release water",
+      "Vasodilation",
+      "Lowering blood volume"
+     ],
+     "e": "From the adrenal medulla: ↑ PR and ↑ HR → ↑ BP.",
+     "s": "L20, slide 36",
+     "u": "L20"
+    },
+    {
+     "topic": 15,
+     "q": "ADH (antidiuretic hormone) raises blood pressure by:",
+     "a": "Making the kidneys retain water",
+     "w": [
+      "Making the kidneys release sodium",
+      "Dilating vessels",
+      "Slowing the heart"
+     ],
+     "e": "More water kept → more blood volume → higher BP.",
+     "s": "L20, slide 37",
+     "u": "L20"
+    },
+    {
+     "topic": 15,
+     "q": "Aldosterone raises blood pressure by:",
+     "a": "Making the kidneys retain sodium (Na+)",
+     "w": [
+      "Increasing urine output",
+      "Dilating vessels",
+      "Slowing the heart rate"
+     ],
+     "e": "Water follows sodium → more blood volume → higher BP.",
+     "s": "L20, slide 38",
+     "u": "L20"
+    },
+    {
+     "topic": 15,
+     "q": "Where does atrial natriuretic factor (ANF) come from?",
+     "a": "The atria of the heart",
+     "w": [
+      "The adrenal cortex",
+      "The posterior pituitary",
+      "The adrenal medulla"
+     ],
+     "e": "It's the heart's own signal that blood volume is too high.",
+     "s": "L20, slide 39",
+     "u": "L20"
+    },
+    {
+     "topic": 15,
+     "q": "Which hormone comes from the adrenal cortex and targets the kidneys to raise BP?",
+     "a": "Aldosterone",
+     "w": [
+      "Epinephrine",
+      "ANF",
+      "ADH"
+     ],
+     "e": "Adrenal cortex → aldosterone → sodium retention.",
+     "s": "L20, slide 38",
+     "u": "L20"
+    },
+    {
+     "topic": 15,
+     "q": "ADH is made by the hypothalamus and released by the:",
+     "a": "Posterior pituitary",
+     "w": [
+      "Anterior pituitary",
+      "Adrenal medulla",
+      "Atria"
+     ],
+     "e": "In high amounts it's called vasopressin and also causes vasoconstriction.",
+     "s": "L20, slide 37",
+     "u": "L20"
+    },
+    {
+     "topic": 15,
+     "q": "Which hormone comes from the adrenal medulla?",
+     "a": "Epinephrine",
+     "w": [
+      "Aldosterone",
+      "ADH",
+      "ANF"
+     ],
+     "e": "Fight-or-flight hormone: vasoconstriction + faster heart rate.",
+     "s": "L20, slide 36",
+     "u": "L20"
+    },
+    {
+     "topic": 16,
+     "q": "HR = 80 beats/min and SV = 70 mL/beat. What is the cardiac output?",
+     "a": "5.6 L/min",
+     "w": [
+      "150 mL/min",
+      "1.14 L/min",
+      "56 L/min"
+     ],
+     "e": "80 × 70 = 5,600 mL/min = 5.6 L/min.",
+     "s": "L20, slide 5",
+     "u": "L20"
+    },
+    {
+     "topic": 16,
+     "q": "HR = 75 beats/min and SV = 70 mL/beat. What is the cardiac output?",
+     "a": "5.25 L/min",
+     "w": [
+      "145 mL/min",
+      "52.5 L/min",
+      "0.93 L/min"
+     ],
+     "e": "75 × 70 = 5,250 mL/min = 5.25 L/min.",
+     "s": "L20, slide 5",
+     "u": "L20"
+    },
+    {
+     "topic": 16,
+     "q": "Cardiac output is usually expressed in:",
+     "a": "Liters per minute (L/min)",
+     "w": [
+      "Beats per minute",
+      "Millimeters of mercury (mmHg)",
+      "Milliliters per beat"
+     ],
+     "e": "Blood (L) pumped per minute. HR is beats/min; SV is mL/beat; BP is mmHg.",
+     "s": "L20, slide 4",
+     "u": "L20"
+    },
+    {
+     "topic": 16,
+     "q": "Stroke volume is measured in:",
+     "a": "mL per beat",
+     "w": [
+      "Beats per minute",
+      "Liters per minute",
+      "mmHg"
+     ],
+     "e": "Average SV = 70 mL/beat.",
+     "s": "L20, slide 5",
+     "u": "L20"
+    },
+    {
+     "topic": 16,
+     "q": "CO = 6,000 mL/min and HR = 100 beats/min. What is the stroke volume?",
+     "a": "60 mL/beat",
+     "w": [
+      "600 mL/beat",
+      "6 mL/beat",
+      "16 mL/beat"
+     ],
+     "e": "SV = CO ÷ HR = 6,000 ÷ 100 = 60 mL/beat.",
+     "s": "L20, slide 5",
+     "u": "L20"
+    },
+    {
+     "topic": 16,
+     "q": "How do you convert 4,200 mL/min to liters per minute?",
+     "a": "Divide by 1,000: 4.2 L/min",
+     "w": [
+      "Multiply by 1,000: 4,200,000 L/min",
+      "Divide by 100: 42 L/min",
+      "Divide by 60: 70 L/min"
+     ],
+     "e": "1 L = 1,000 mL.",
+     "s": "L20, slide 4",
+     "u": "L20"
+    },
+    {
+     "topic": 17,
+     "q": "In a blood pressure of 120/80, the 120 is the:",
+     "a": "Systolic pressure, during ventricular contraction",
+     "w": [
+      "Diastolic pressure, during ventricular relaxation",
+      "Systolic pressure, during ventricular relaxation",
+      "Diastolic pressure, during atrial contraction"
+     ],
+     "e": "Saints Over Devils: systolic (top, contraction) over diastolic (bottom, relaxation).",
+     "s": "L20, slide 19",
+     "u": "L20"
+    },
+    {
+     "topic": 17,
+     "q": "Diastolic pressure is the pressure in the arteries when:",
+     "a": "The ventricles relax and fill",
+     "w": [
+      "The ventricles contract",
+      "The atria contract",
+      "The AV valves close"
+     ],
+     "e": "Bottom number, normal ~80.",
+     "s": "L20, slide 19",
+     "u": "L20"
+    },
+    {
+     "topic": 17,
+     "q": "Systole means:",
+     "a": "Contraction",
+     "w": [
+      "Relaxation",
+      "Filling",
+      "Valve closing"
+     ],
+     "e": "Systole = contraction; diastole = relaxation.",
+     "s": "L19, slide 24",
+     "u": "L19"
+    },
+    {
+     "topic": 17,
+     "q": "Diastole means:",
+     "a": "Relaxation",
+     "w": [
+      "Contraction",
+      "Ejection",
+      "Valve opening"
+     ],
+     "e": "When not specified, systole and diastole refer to the ventricles.",
+     "s": "L19, slide 24",
+     "u": "L19"
+    },
+    {
+     "topic": 17,
+     "q": "\"Saints Over Devils\" helps you remember:",
+     "a": "Systolic over diastolic (top number over bottom number)",
+     "w": [
+      "Stroke volume over heart rate",
+      "SA node over AV node",
+      "Superior vena cava over descending aorta"
+     ],
+     "e": "BP is written systolic/diastolic, e.g. 120/80.",
+     "s": "L20, slide 19",
+     "u": "L20"
+    },
+    {
+     "topic": 17,
+     "q": "When systole and diastole aren't specified, they refer to the:",
+     "a": "Ventricles",
+     "w": [
+      "Atria",
+      "Arteries",
+      "Valves"
+     ],
+     "e": "The ventricles are the main pumping chambers.",
+     "s": "L19, slide 24",
+     "u": "L19"
+    },
+    {
+     "topic": 17,
+     "q": "Hypertension is chronic blood pressure above:",
+     "a": "140/90",
+     "w": [
+      "120/80",
+      "90/60",
+      "100/70"
+     ],
+     "e": "Systolic > 140, diastolic > 90. Hypotension is below 90/60.",
+     "s": "L20, slide 20",
+     "u": "L20"
+    },
+    {
+     "topic": 18,
+     "q": "Which vessels have the HIGHEST blood pressure?",
+     "a": "Arteries",
+     "w": [
+      "Veins",
+      "Capillaries",
+      "Venules"
+     ],
+     "e": "Arteries = high pressure, thick walls.",
+     "s": "L20, slide 18",
+     "u": "L20"
+    },
+    {
+     "topic": 18,
+     "q": "Which vessels have the LOWEST blood pressure?",
+     "a": "Veins",
+     "w": [
+      "Arteries",
+      "Capillaries",
+      "Arterioles"
+     ],
+     "e": "Veins = low pressure, which is why they need valves.",
+     "s": "L20, slide 18",
+     "u": "L20"
+    },
+    {
+     "topic": 18,
+     "q": "Order the vessels from highest to lowest blood pressure:",
+     "a": "Arteries → capillaries → veins",
+     "w": [
+      "Veins → capillaries → arteries",
+      "Capillaries → arteries → veins",
+      "Arteries → veins → capillaries"
+     ],
+     "e": "Pressure drops as blood moves away from the heart; the gradient pushes blood forward.",
+     "s": "L20, slide 18",
+     "u": "L20"
+    },
+    {
+     "topic": 18,
+     "q": "Why do veins have valves?",
+     "a": "Their pressure is low, so valves keep blood from flowing backward",
+     "w": [
+      "Their pressure is high",
+      "To create the heart sounds",
+      "To exchange gases"
+     ],
+     "e": "Low pressure + valves + skeletal muscle squeezing help venous return.",
+     "s": "L21, slide 17",
+     "u": "L21"
+    },
+    {
+     "topic": 18,
+     "q": "What moves blood through the blood vessels?",
+     "a": "The blood pressure gradient (high to low)",
+     "w": [
+      "Gravity alone",
+      "The valves pumping",
+      "The capillaries contracting"
+     ],
+     "e": "Blood flows from higher to lower pressure.",
+     "s": "L20, slide 18",
+     "u": "L20"
+    },
+    {
+     "topic": 18,
+     "q": "Which artery characteristic goes with their high pressure?",
+     "a": "Thick walls with lots of tunica media",
+     "w": [
+      "Thin walls with valves",
+      "One layer of endothelium",
+      "Almost no tunica media"
+     ],
+     "e": "Arteries: high pressure, thick wall, lots of smooth muscle, no valves.",
+     "s": "L21, slide 12",
+     "u": "L21"
+    },
+    {
+     "topic": 19,
+     "q": "What are the first and only branches of the ascending aorta?",
+     "a": "Right and left coronary arteries",
+     "w": [
+      "Brachiocephalic trunk and left subclavian",
+      "Common carotid arteries",
+      "Celiac trunk and renal arteries"
+     ],
+     "e": "They supply the heart wall itself.",
+     "s": "L18, slide 49",
+     "u": "L18"
+    },
+    {
+     "topic": 19,
+     "q": "Which artery is the first branch of the aortic arch?",
+     "a": "Brachiocephalic trunk",
+     "w": [
+      "Left common carotid",
+      "Left subclavian",
+      "Right coronary artery"
+     ],
+     "e": "Arch order: brachiocephalic trunk, left common carotid, left subclavian.",
+     "s": "L21, slide 29",
+     "u": "L21"
+    },
+    {
+     "topic": 19,
+     "q": "What are the three branches of the aortic arch, in order?",
+     "a": "Brachiocephalic trunk, left common carotid, left subclavian",
+     "w": [
+      "Right subclavian, right common carotid, left subclavian",
+      "Left coronary, right coronary, brachiocephalic",
+      "Celiac trunk, superior mesenteric, renal"
+     ],
+     "e": "The brachiocephalic trunk then splits into the right common carotid and right subclavian.",
+     "s": "L21, slide 29",
+     "u": "L21"
+    },
+    {
+     "topic": 19,
+     "q": "The brachiocephalic trunk splits into:",
+     "a": "Right common carotid and right subclavian arteries",
+     "w": [
+      "Left common carotid and left subclavian",
+      "Right and left coronary arteries",
+      "Vertebral and basilar arteries"
+     ],
+     "e": "Brachio (arm) + cephalic (head), on the right side.",
+     "s": "L21, slide 29",
+     "u": "L21"
+    },
+    {
+     "topic": 19,
+     "q": "Which is the first branch of the abdominal aorta?",
+     "a": "Celiac trunk",
+     "w": [
+      "Superior mesenteric artery",
+      "Renal arteries",
+      "Common iliac arteries"
+     ],
+     "e": "\"Can Some Rats Get Into Large Cages?\" Celiac, Superior mesenteric, Renal, Gonadal, Inferior mesenteric, Lumbar, Common iliacs.",
+     "s": "L21, slide 77",
+     "u": "L21"
+    },
+    {
+     "topic": 19,
+     "q": "The abdominal aorta ends by splitting into the:",
+     "a": "Common iliac arteries",
+     "w": [
+      "Femoral arteries",
+      "Renal arteries",
+      "Lumbar arteries"
+     ],
+     "e": "The common iliacs are its terminal branches.",
+     "s": "L21, slide 87",
+     "u": "L21"
+    },
+    {
+     "topic": 19,
+     "q": "Which part of the aorta is ABOVE the diaphragm and supplies the chest wall and organs?",
+     "a": "Thoracic (descending) aorta",
+     "w": [
+      "Abdominal aorta",
+      "Ascending aorta",
+      "Aortic arch"
+     ],
+     "e": "Below the diaphragm it becomes the abdominal aorta.",
+     "s": "L21, slide 72",
+     "u": "L21"
+    },
+    {
+     "topic": 20,
+     "q": "Which feature belongs to veins and NOT arteries?",
+     "a": "Valves",
+     "w": [
+      "Thick tunica media",
+      "High pressure",
+      "Carrying blood away from the heart"
+     ],
+     "e": "Veins have valves similar to the heart's semilunar valves.",
+     "s": "L21, slide 20",
+     "u": "L21"
+    },
+    {
+     "topic": 20,
+     "q": "The thickest layer in an ARTERY wall is the:",
+     "a": "Tunica media",
+     "w": [
+      "Tunica externa",
+      "Tunica intima",
+      "Endocardium"
+     ],
+     "e": "Lots of smooth muscle for vasoconstriction and vasodilation.",
+     "s": "L21, slide 20",
+     "u": "L21"
+    },
+    {
+     "topic": 20,
+     "q": "The thickest layer in a VEIN wall is the:",
+     "a": "Tunica externa",
+     "w": [
+      "Tunica media",
+      "Tunica intima",
+      "Myocardium"
+     ],
+     "e": "Veins have almost no tunica media and a lot of tunica externa.",
+     "s": "L21, slides 17, 20",
+     "u": "L21"
+    },
+    {
+     "topic": 20,
+     "q": "Compared to arteries, veins have:",
+     "a": "Thinner walls and lower pressure",
+     "w": [
+      "Thicker walls and higher pressure",
+      "No tunica externa",
+      "No valves"
+     ],
+     "e": "Artery: thick, high pressure. Vein: thin, low pressure.",
+     "s": "L21, slide 20",
+     "u": "L21"
+    },
+    {
+     "topic": 20,
+     "q": "Which type of artery is responsible for the pulse?",
+     "a": "Elastic (conducting) arteries",
+     "w": [
+      "Muscular arteries",
+      "Arterioles",
+      "Venules"
+     ],
+     "e": "The biggest arteries, full of elastic tissue, stretch and recoil with each beat.",
+     "s": "L21, slide 13",
+     "u": "L21"
+    },
+    {
+     "topic": 20,
+     "q": "The smallest veins that drain capillaries (and have no valves) are:",
+     "a": "Venules",
+     "w": [
+      "Arterioles",
+      "Sinusoids",
+      "Capillary beds"
+     ],
+     "e": "Venules merge to form veins.",
+     "s": "L21, slide 18",
+     "u": "L21"
+    },
+    {
+     "topic": 21,
+     "q": "Where does exchange of gases and nutrients between blood and tissue happen?",
+     "a": "Capillaries",
+     "w": [
+      "Arteries",
+      "Veins",
+      "Venules"
+     ],
+     "e": "Capillary walls are one cell thick: perfect for exchange.",
+     "s": "L21, slide 21",
+     "u": "L21"
+    },
+    {
+     "topic": 21,
+     "q": "Capillary walls are made of:",
+     "a": "Tunica intima only (one layer of simple squamous endothelium)",
+     "w": [
+      "All three tunics",
+      "Tunica media only",
+      "Tunica externa only"
+     ],
+     "e": "Arteries and veins have three tunics; capillaries keep only the innermost.",
+     "s": "L21, slide 21",
+     "u": "L21"
+    },
+    {
+     "topic": 21,
+     "q": "Capillaries connect:",
+     "a": "Arterioles to venules",
+     "w": [
+      "Arteries to the heart",
+      "Veins to the atria",
+      "Venules to arteries"
+     ],
+     "e": "Artery → arteriole → capillary → venule → vein.",
+     "s": "L21, slide 21",
+     "u": "L21"
+    },
+    {
+     "topic": 21,
+     "q": "Which are the SMALLEST blood vessels?",
+     "a": "Capillaries",
+     "w": [
+      "Arterioles",
+      "Venules",
+      "Muscular arteries"
+     ],
+     "e": "Smallest vessels, built for exchange.",
+     "s": "L21, slide 21",
+     "u": "L21"
+    },
+    {
+     "topic": 21,
+     "q": "Which list gives the three vessel types and their jobs correctly?",
+     "a": "Arteries carry blood away; capillaries exchange; veins return blood",
+     "w": [
+      "Arteries exchange; capillaries return blood; veins carry blood away",
+      "Arteries return blood; capillaries carry blood away; veins exchange",
+      "All three exchange gases"
+     ],
+     "e": "Three types based on function.",
+     "s": "L21, slide 10",
+     "u": "L21"
+    },
+    {
+     "topic": 21,
+     "q": "Which capillary type has pores (fenestrations) and is found in the kidneys and small intestine?",
+     "a": "Fenestrated",
+     "w": [
+      "Continuous",
+      "Sinusoidal",
+      "Elastic"
+     ],
+     "e": "Fenestra = window.",
+     "s": "L21, slides 21–22",
+     "u": "L21"
+    },
+    {
+     "topic": 21,
+     "q": "Which vessel type has valves?",
+     "a": "Veins",
+     "w": [
+      "Arteries",
+      "Capillaries",
+      "Arterioles"
+     ],
+     "e": "Arteries and capillaries have none.",
+     "s": "L21, slides 12, 17",
+     "u": "L21"
+    },
+    {
+     "topic": 22,
+     "q": "Which vessels are the exception that carry OXYGENATED blood even though they are veins?",
+     "a": "Pulmonary veins",
+     "w": [
+      "Venae cavae",
+      "Coronary veins",
+      "Jugular veins"
+     ],
+     "e": "Lungs → pulmonary veins → left atrium. The ONLY veins with oxygenated blood.",
+     "s": "L18, slide 37",
+     "u": "L18"
+    },
+    {
+     "topic": 22,
+     "q": "Which arteries are the exception that carry DEOXYGENATED blood?",
+     "a": "Pulmonary arteries",
+     "w": [
+      "Coronary arteries",
+      "Carotid arteries",
+      "Renal arteries"
+     ],
+     "e": "Right ventricle → pulmonary trunk → pulmonary arteries → lungs. The ONLY arteries with deoxygenated blood.",
+     "s": "L18, slide 30",
+     "u": "L18"
+    },
+    {
+     "topic": 22,
+     "q": "In general, arteries carry ____ blood and veins carry ____ blood.",
+     "a": "Oxygenated; deoxygenated",
+     "w": [
+      "Deoxygenated; oxygenated",
+      "Oxygenated; oxygenated",
+      "Deoxygenated; deoxygenated"
+     ],
+     "e": "True everywhere except the pulmonary vessels.",
+     "s": "L21, slide 20",
+     "u": "L21"
+    },
+    {
+     "topic": 22,
+     "q": "Which vessel carries deoxygenated blood?",
+     "a": "Superior vena cava",
+     "w": [
+      "Pulmonary vein",
+      "Aorta",
+      "Coronary artery"
+     ],
+     "e": "The SVC returns deoxygenated blood from the upper body to the right atrium.",
+     "s": "L18, slide 28",
+     "u": "L18"
+    },
+    {
+     "topic": 22,
+     "q": "Which vessel carries oxygenated blood?",
+     "a": "Aorta",
+     "w": [
+      "Pulmonary artery",
+      "Inferior vena cava",
+      "Pulmonary trunk"
+     ],
+     "e": "Left ventricle → aorta → body.",
+     "s": "L18, slide 37",
+     "u": "L18"
+    },
+    {
+     "topic": 22,
+     "q": "How many pulmonary veins bring oxygenated blood into the left atrium?",
+     "a": "4 (two right, two left)",
+     "w": [
+      "2",
+      "1",
+      "6"
+     ],
+     "e": "Two right and two left pulmonary veins.",
+     "s": "L18, slide 37",
+     "u": "L18"
+    },
+    {
+     "topic": 22,
+     "q": "Why can a pulmonary artery carry deoxygenated blood and still be an artery?",
+     "a": "Arteries are defined by carrying blood AWAY from the heart",
+     "w": [
+      "It has valves",
+      "It's actually a vein",
+      "It is part of the systemic circuit"
+     ],
+     "e": "Direction defines the vessel, not oxygen.",
+     "s": "L21, slides 12, 20",
+     "u": "L21"
+    },
+    {
+     "topic": 23,
+     "q": "What is the longest vein in the body?",
+     "a": "Great saphenous vein",
+     "w": [
+      "Inferior vena cava",
+      "Femoral vein",
+      "Azygos vein"
+     ],
+     "e": "Great saphenous = longest. Inferior vena cava = largest.",
+     "s": "L21, slide 103",
+     "u": "L21"
+    },
+    {
+     "topic": 23,
+     "q": "What is the LARGEST vein in the body?",
+     "a": "Inferior vena cava",
+     "w": [
+      "Great saphenous vein",
+      "Superior vena cava",
+      "Femoral vein"
+     ],
+     "e": "Don't mix 'largest' (IVC) with 'longest' (great saphenous).",
+     "s": "L18, slide 28",
+     "u": "L18"
+    },
+    {
+     "topic": 23,
+     "q": "Where does the great saphenous vein begin?",
+     "a": "Medial ankle",
+     "w": [
+      "Lateral ankle",
+      "Popliteal fossa",
+      "Inguinal ligament"
+     ],
+     "e": "It runs up the medial leg and thigh.",
+     "s": "L21, slide 103",
+     "u": "L21"
+    },
+    {
+     "topic": 23,
+     "q": "The great saphenous vein is:",
+     "a": "Superficial, medial, and not paired with an artery",
+     "w": [
+      "Deep, lateral, and paired with the femoral artery",
+      "In the arm",
+      "A branch of the aorta"
+     ],
+     "e": "One of the 'special' superficial veins of the lower limb.",
+     "s": "L21, slide 103",
+     "u": "L21"
+    },
+    {
+     "topic": 23,
+     "q": "The great saphenous vein drains into the:",
+     "a": "Femoral vein",
+     "w": [
+      "Popliteal vein",
+      "Inferior vena cava directly",
+      "Posterior tibial vein"
+     ],
+     "e": "Great saphenous → femoral → external iliac → common iliac → IVC.",
+     "s": "L21, slide 103",
+     "u": "L21"
+    },
+    {
+     "topic": 24,
+     "q": "Pulmonary congestion is the main sign of:",
+     "a": "Left-sided heart failure",
+     "w": [
+      "Right-sided heart failure",
+      "Bradycardia",
+      "Hypotension"
+     ],
+     "e": "Left = Lungs. When the left side fails, blood backs up into the lungs.",
+     "s": "L18, slide 46",
+     "u": "L18"
+    },
+    {
+     "topic": 24,
+     "q": "Pitting edema of the legs is the main sign of:",
+     "a": "Right-sided heart failure",
+     "w": [
+      "Left-sided heart failure",
+      "Cardiac tamponade",
+      "Pericarditis"
+     ],
+     "e": "Right side fails → blood backs up into the body.",
+     "s": "L18, slide 46",
+     "u": "L18"
+    },
+    {
+     "topic": 24,
+     "q": "A client's lungs are filling with blood. Which side of the heart is likely not pumping properly?",
+     "a": "Left side",
+     "w": [
+      "Right side",
+      "Both sides equally",
+      "Neither; it's a valve murmur"
+     ],
+     "e": "The left side receives blood from the lungs; if it fails, blood backs up there.",
+     "s": "L18, slide 46",
+     "u": "L18"
+    },
+    {
+     "topic": 24,
+     "q": "Bilateral swollen ankles point to failure of the side that:",
+     "a": "Receives blood from the body and pumps it to the lungs",
+     "w": [
+      "Receives blood from the lungs and pumps it to the body",
+      "Supplies the heart wall",
+      "Sets the heartbeat"
+     ],
+     "e": "That's the right side (pulmonary circuit).",
+     "s": "L18, slide 44",
+     "u": "L18"
+    },
+    {
+     "topic": 24,
+     "q": "Which pairing is correct?",
+     "a": "Right failure = pedal edema; left failure = pulmonary congestion",
+     "w": [
+      "Right failure = pulmonary congestion; left failure = pedal edema",
+      "Both = pulmonary congestion",
+      "Both = pedal edema"
+     ],
+     "e": "Straight from the Circuits slide.",
+     "s": "L18, slide 44",
+     "u": "L18"
+    },
+    {
+     "topic": 25,
+     "q": "What is the Circle of Willis?",
+     "a": "An arterial ring (anastomosis) at the base of the brain",
+     "w": [
+      "A group of veins draining the heart wall",
+      "The conduction pathway between the atria",
+      "A capillary bed in the kidneys"
+     ],
+     "e": "Formed by the basilar artery and the internal carotid arteries.",
+     "s": "L21, slide 38",
+     "u": "L21"
+    },
+    {
+     "topic": 25,
+     "q": "What is the main function of the Circle of Willis?",
+     "a": "Backup (collateral) blood flow to the brain if one vessel is blocked",
+     "w": [
+      "Draining blood from the brain",
+      "Starting the heartbeat",
+      "Filtering blood before it reaches the liver"
+     ],
+     "e": "It also evens out blood pressure to the brain.",
+     "s": "L21, slide 38",
+     "u": "L21"
+    },
+    {
+     "topic": 25,
+     "q": "The Circle of Willis is formed by the fusion of the:",
+     "a": "Basilar artery and internal carotid arteries",
+     "w": [
+      "External carotid and jugular veins",
+      "Coronary arteries",
+      "Subclavian and axillary arteries"
+     ],
+     "e": "Fed by the internal carotids and the vertebral arteries (which join into the basilar).",
+     "s": "L21, slide 38",
+     "u": "L21"
+    },
+    {
+     "topic": 25,
+     "q": "Which arteries feed the Circle of Willis?",
+     "a": "Internal carotid and vertebral arteries",
+     "w": [
+      "External carotid and facial arteries",
+      "Coronary arteries",
+      "Subclavian and brachial arteries"
+     ],
+     "e": "The vertebrals fuse into the basilar artery.",
+     "s": "L21, slide 38",
+     "u": "L21"
+    },
+    {
+     "topic": 25,
+     "q": "An arterial anastomosis is:",
+     "a": "A connection between arteries that gives an alternate route for blood",
+     "w": [
+      "A blocked artery",
+      "A vein with valves",
+      "A type of capillary"
+     ],
+     "e": "The Circle of Willis is the classic example, supplying the brain.",
+     "s": "L21, slide 38",
+     "u": "L21"
+    }
+   ],
+   "guide": [
+    {
+     "n": "1 & 24",
+     "h": "Left- vs. right-sided heart failure",
+     "b": [
+      "**Right-sided**: the right side (pulmonary circuit) doesn't pump well, so blood backs up into the **body**. Sign: **bilateral swollen ankles / pitting (pedal) edema**.",
+      "**Left-sided**: the left side (systemic circuit) doesn't pump well, so blood backs up into the **lungs**. Sign: **pulmonary congestion**.",
+      "Memory trick: **Left = Lungs.** Right = legs."
+     ],
+     "s": "L18, slides 44, 46"
+    },
+    {
+     "n": "2",
+     "h": "Bicuspid vs. tricuspid; which is the mitral",
+     "b": [
+      "**Tricuspid** = **right** AV valve (right atrium → right ventricle).",
+      "**Bicuspid** = **left** AV valve (left atrium → left ventricle). Its other name is the **mitral** valve.",
+      "Memory trick: **LAB RAT** = Left AV is Bicuspid, Right AV is Tricuspid.",
+      "Chordae tendineae (anchored by papillary muscles) keep the AV valves from flipping into the atria."
+     ],
+     "s": "L18, slides 21–23"
+    },
+    {
+     "n": "3",
+     "h": "Which way arteries and veins carry blood",
+     "b": [
+      "**Arteries** carry blood **AWAY from the heart** (pulmonary arteries: heart → lungs).",
+      "**Veins** carry blood **TO the heart** (pulmonary veins: lungs → heart).",
+      "Memory trick: **A**rteries go **A**way; **V**eins **V**isit the heart."
+     ],
+     "s": "L21, slides 12, 17; L18, slides 30, 37"
+    },
+    {
+     "n": "4",
+     "h": "The pericardial cavity",
+     "b": [
+      "The space **between the parietal and visceral layers of the serous pericardium**, holding **serous fluid** that cuts friction.",
+      "**Cardiac tamponade**: too much fluid (blood) in the cavity **compresses the heart**.",
+      "**Pericarditis**: too little fluid, so the layers rub or stick → inflammation.",
+      "Layers, outside in: fibrous pericardium → parietal serous → visceral serous (= epicardium)."
+     ],
+     "s": "L18, slides 8–9, 12"
+    },
+    {
+     "n": "5 & 6",
+     "h": "When each valve is open or closed, in order",
+     "b": [
+      "AV valves move together; semilunar valves move together; the two sets are **never open at the same time**.",
+      "A valve opens when the pressure behind it is higher (blood flows high → low)."
+     ],
+     "tbl": [
+      [
+       "Phase",
+       "AV valves",
+       "Semilunar",
+       "Sound"
+      ],
+      [
+       "1. Atrial contraction (filling)",
+       "Open",
+       "Closed",
+       ""
+      ],
+      [
+       "2. Isovolumetric contraction",
+       "**Close**",
+       "Closed",
+       "**LUB**"
+      ],
+      [
+       "3. Ventricular ejection",
+       "Closed",
+       "**Open**",
+       ""
+      ],
+      [
+       "4. Isovolumetric relaxation",
+       "Closed",
+       "**Close**",
+       "**DUB**"
+      ],
+      [
+       "5. Atrial relaxation (passive filling)",
+       "**Open**",
+       "Closed",
+       ""
+      ]
+     ],
+     "s": "L19, slides 25–38"
+    },
+    {
+     "n": "7",
+     "h": "What makes the 1st and 2nd heart sounds",
+     "b": [
+      "Heart sounds come from valves **closing**.",
+      "**LUB (1st)** = **AV valves** closing, at the start of ventricular contraction.",
+      "**DUB (2nd)** = **semilunar valves** closing, as the ventricles relax.",
+      "**Murmur** = a valve that doesn't close properly."
+     ],
+     "s": "L18, slide 26; L19, slides 29, 33"
+    },
+    {
+     "n": "8, 9 & 11",
+     "h": "The conduction system",
+     "b": [
+      "Order: **SA node → AV node → bundle of His → bundle branches → Purkinje fibers**.",
+      "Memory trick: **SA Starts, AV Awaits**, His connects, Purkinje squeezes both ventricles together."
+     ],
+     "tbl": [
+      [
+       "Part",
+       "Where",
+       "Job"
+      ],
+      [
+       "**SA node**",
+       "**Posterior wall of the right atrium, by the SVC**",
+       "**Pacemaker**: starts each beat, 60–100/min"
+      ],
+      [
+       "**AV node**",
+       "Floor of the right atrium",
+       "**Delay station**: atria finish filling the ventricles"
+      ],
+      [
+       "**Bundle of His**",
+       "AV node → interventricular septum",
+       "Electrical link between atria and ventricles"
+      ],
+      [
+       "**Purkinje fibers**",
+       "Apex and ventricle walls",
+       "**Both ventricles contract at the same time**"
+      ]
+     ],
+     "s": "L19, slides 5–16"
+    },
+    {
+     "n": "10",
+     "h": "Heart rate terms",
+     "tbl": [
+      [
+       "Term",
+       "Meaning"
+      ],
+      [
+       "**Tachycardia**",
+       "Fast: **> 100 bpm** at rest"
+      ],
+      [
+       "**Bradycardia**",
+       "Slow: **< 60 bpm** at rest (Tom Brady)"
+      ],
+      [
+       "**Flutter**",
+       "Very, very fast: **150–200+ bpm** (bird wings)"
+      ],
+      [
+       "**Arrhythmia**",
+       "Any irregular electrical activity"
+      ],
+      [
+       "**Fibrillation**",
+       "Rapid, uncoordinated quivering. V-fib = immediately deadly; A-fib = not necessarily"
+      ]
+     ],
+     "b": [],
+     "s": "L19, slides 20–22"
+    },
+    {
+     "n": "12 & 13",
+     "h": "Stroke volume, heart rate, cardiac output",
+     "b": [
+      "**Heart rate (HR)**: beats per minute (average 75).",
+      "**Stroke volume (SV)**: blood ejected by a ventricle **each beat** (average 70 mL).",
+      "**Cardiac output (CO)**: blood pumped by the heart in **1 minute**.",
+      "**CO = HR × SV**"
+     ],
+     "s": "L20, slides 4–6"
+    },
+    {
+     "n": "14",
+     "h": "What affects blood pressure: the DEViL",
+     "b": [
+      "**BP = CO × PR**, and BP also follows **blood volume**. Raise any of the three → BP goes up.",
+      "**Peripheral resistance** = friction blood meets in vessels. Its factors spell **DEViL**:",
+      "**D**iameter: vasoconstriction ↑ PR ↑ BP (the **MAJOR** control)",
+      "**E**lasticity: stiffer vessels ↑ PR ↑ BP",
+      "**V**iscosity: thicker blood ↑ PR ↑ BP",
+      "**L**ength: longer vessels ↑ PR ↑ BP"
+     ],
+     "s": "L20, slides 22–27"
+    },
+    {
+     "n": "15",
+     "h": "Hormones that change blood pressure",
+     "tbl": [
+      [
+       "Hormone",
+       "From",
+       "Does",
+       "BP"
+      ],
+      [
+       "**Epinephrine**",
+       "Adrenal medulla",
+       "Vasoconstriction + faster HR",
+       "**↑**"
+      ],
+      [
+       "**ADH**",
+       "Hypothalamus → posterior pituitary",
+       "Kidneys keep water",
+       "**↑**"
+      ],
+      [
+       "**Aldosterone**",
+       "Adrenal cortex",
+       "Kidneys keep sodium",
+       "**↑**"
+      ],
+      [
+       "**ANF**",
+       "Atria of the heart",
+       "Vasodilation + more urine",
+       "**↓**"
+      ]
+     ],
+     "b": [
+      "Memory trick: **ANF is the only one that lowers BP**."
+     ],
+     "s": "L20, slides 35–40"
+    },
+    {
+     "n": "16",
+     "h": "Calculating cardiac output (units)",
+     "b": [
+      "**CO = HR × SV**. HR in **beats/min** × SV in **mL/beat** = CO in **mL/min**. ÷ 1,000 = **L/min**.",
+      "Example: 75 × 70 = 5,250 mL/min = **5.25 L/min**.",
+      "Rearranged: **SV = CO ÷ HR**, **HR = CO ÷ SV**."
+     ],
+     "s": "L20, slides 4–5"
+    },
+    {
+     "n": "17",
+     "h": "Systole vs. diastole",
+     "b": [
+      "**Systole** = **contraction**. Systolic pressure = top number (120), arteries at peak ventricular contraction.",
+      "**Diastole** = **relaxation**. Diastolic pressure = bottom number (80), ventricles relax and fill.",
+      "Memory trick: **Saints Over Devils** = Systolic over Diastolic. Unspecified = the ventricles.",
+      "Hypertension > 140/90; hypotension < 90/60."
+     ],
+     "s": "L20, slides 19–20; L19, slide 24"
+    },
+    {
+     "n": "18",
+     "h": "Pressure: arteries vs. capillaries vs. veins",
+     "b": [
+      "**Arteries = HIGHEST → capillaries → veins = LOWEST.**",
+      "The pressure gradient pushes blood forward. Low-pressure veins need valves (and squeezing skeletal muscles)."
+     ],
+     "s": "L20, slide 18; L21, slides 12, 17"
+    },
+    {
+     "n": "19",
+     "h": "Branches off the aorta",
+     "tbl": [
+      [
+       "Part",
+       "Branches"
+      ],
+      [
+       "**Ascending aorta**",
+       "Right and left **coronary arteries** (first and only branches)"
+      ],
+      [
+       "**Aortic arch**",
+       "1. **Brachiocephalic trunk** (→ R common carotid + R subclavian) 2. **L common carotid** 3. **L subclavian**"
+      ],
+      [
+       "**Thoracic aorta**",
+       "Chest wall and organs (above the diaphragm)"
+      ],
+      [
+       "**Abdominal aorta**",
+       "Celiac, superior mesenteric, renal, gonadal, inferior mesenteric, lumbar, common iliacs"
+      ]
+     ],
+     "b": [
+      "Abdominal order: **Can Some Rats Get Into Large Cages?**"
+     ],
+     "s": "L18, slide 49; L21, slides 27, 29, 72, 77–80"
+    },
+    {
+     "n": "20 & 21",
+     "h": "Arteries vs. capillaries vs. veins",
+     "tbl": [
+      [
+       "",
+       "Arteries",
+       "Capillaries",
+       "Veins"
+      ],
+      [
+       "Direction",
+       "Away from heart",
+       "Arterioles → venules",
+       "To heart"
+      ],
+      [
+       "Blood",
+       "Oxygenated*",
+       "Exchange site",
+       "Deoxygenated*"
+      ],
+      [
+       "Wall",
+       "Thick; most = tunica media",
+       "Tunica intima only",
+       "Thin; most = tunica externa"
+      ],
+      [
+       "Valves",
+       "No",
+       "No",
+       "**Yes**"
+      ],
+      [
+       "Pressure",
+       "High",
+       "Middle",
+       "Low"
+      ]
+     ],
+     "b": [
+      "Layers from the lumen out: **intima → media → externa** (\"I Must Exit\").",
+      "*Pulmonary vessels are the exception (#22)."
+     ],
+     "s": "L21, slides 4–7, 12, 17, 20–21"
+    },
+    {
+     "n": "22",
+     "h": "Oxygenated vs. deoxygenated + the exception",
+     "b": [
+      "Usually **arteries = oxygenated**, **veins = deoxygenated**.",
+      "**Exception: the pulmonary vessels.** Pulmonary **arteries** carry **deoxygenated** blood (heart → lungs). Pulmonary **veins** carry **oxygenated** blood (lungs → left atrium).",
+      "Vessels are named by **direction**, not oxygen."
+     ],
+     "s": "L18, slides 30, 37; L21, slide 20"
+    },
+    {
+     "n": "23",
+     "h": "Longest vein",
+     "b": [
+      "**Great saphenous vein**: superficial, medial, starts at the medial ankle, joins the femoral vein.",
+      "Don't mix it up with the **largest** vein: the **inferior vena cava**."
+     ],
+     "s": "L21, slide 103; L18, slide 28"
+    },
+    {
+     "n": "25",
+     "h": "Circle of Willis",
+     "b": [
+      "An **arterial ring (anastomosis) at the base of the brain**, formed by the basilar artery and internal carotids.",
+      "Job: **backup (collateral) blood flow** if one vessel is blocked; evens out brain blood pressure.",
+      "You don't need to name all of its arteries."
+     ],
+     "s": "L21, slides 38–39"
+    }
+   ],
+   "cards": [
+    {
+     "topic": 1,
+     "f": "Right-sided heart failure: sign",
+     "b": "Bilateral swollen ankles / pitting (pedal) edema of the legs",
+     "s": "L18, slide 46",
+     "u": "L18"
+    },
+    {
+     "topic": 1,
+     "f": "Left-sided heart failure: sign",
+     "b": "Pulmonary congestion: lungs fill with blood (Left = Lungs)",
+     "s": "L18, slide 46",
+     "u": "L18"
+    },
+    {
+     "topic": 1,
+     "f": "Right side of the heart = which circuit?",
+     "b": "Pulmonary circuit: body → right heart → lungs",
+     "s": "L18, slide 44",
+     "u": "L18"
+    },
+    {
+     "topic": 2,
+     "f": "Tricuspid valve",
+     "b": "RIGHT AV valve: right atrium → right ventricle",
+     "s": "L18, slide 21",
+     "u": "L18"
+    },
+    {
+     "topic": 2,
+     "f": "Bicuspid valve",
+     "b": "LEFT AV valve: left atrium → left ventricle. Also called the MITRAL valve",
+     "s": "L18, slide 21",
+     "u": "L18"
+    },
+    {
+     "topic": 2,
+     "f": "LAB RAT",
+     "b": "Left AV = Bicuspid; Right AV = Tricuspid",
+     "s": "L18, slide 21",
+     "u": "L18"
+    },
+    {
+     "topic": 3,
+     "f": "Arteries carry blood…",
+     "b": "AWAY from the heart (Arteries go Away)",
+     "s": "L21, slide 12",
+     "u": "L21"
+    },
+    {
+     "topic": 3,
+     "f": "Veins carry blood…",
+     "b": "TO the heart (Veins Visit)",
+     "s": "L21, slide 17",
+     "u": "L21"
+    },
+    {
+     "topic": 4,
+     "f": "Pericardial cavity",
+     "b": "Space between parietal and visceral serous pericardium; holds lubricating serous fluid",
+     "s": "L18, slide 9",
+     "u": "L18"
+    },
+    {
+     "topic": 4,
+     "f": "Cardiac tamponade",
+     "b": "Too much fluid (blood) in the pericardial cavity compresses the heart",
+     "s": "L18, slide 12",
+     "u": "L18"
+    },
+    {
+     "topic": 4,
+     "f": "Pericarditis",
+     "b": "Inflammation of the pericardium; too little serous fluid so layers rub/stick",
+     "s": "L18, slide 12",
+     "u": "L18"
+    },
+    {
+     "topic": 5,
+     "f": "Ventricular ejection: valves",
+     "b": "Semilunar OPEN, AV closed",
+     "s": "L19, slide 31",
+     "u": "L19"
+    },
+    {
+     "topic": 5,
+     "f": "Atrial contraction: valves",
+     "b": "AV OPEN, semilunar closed",
+     "s": "L19, slide 27",
+     "u": "L19"
+    },
+    {
+     "topic": 5,
+     "f": "Rule for AV vs. semilunar valves",
+     "b": "Never open at the same time",
+     "s": "L19, slide 38",
+     "u": "L19"
+    },
+    {
+     "topic": 6,
+     "f": "Cardiac cycle: 5 phases in order",
+     "b": "Atrial contraction → isovolumetric contraction → ventricular ejection → isovolumetric relaxation → passive filling",
+     "s": "L19, slide 26",
+     "u": "L19"
+    },
+    {
+     "topic": 6,
+     "f": "Isovolumetric contraction",
+     "b": "Ventricles contract, ALL valves closed (AV just closed) → LUB",
+     "s": "L19, slide 29",
+     "u": "L19"
+    },
+    {
+     "topic": 6,
+     "f": "Isovolumetric relaxation",
+     "b": "Ventricles relax, ALL valves closed (semilunar just closed) → DUB",
+     "s": "L19, slide 33",
+     "u": "L19"
+    },
+    {
+     "topic": 7,
+     "f": "1st heart sound: LUB",
+     "b": "AV valves (tricuspid + bicuspid) closing",
+     "s": "L18, slide 26",
+     "u": "L18"
+    },
+    {
+     "topic": 7,
+     "f": "2nd heart sound: DUB",
+     "b": "Semilunar valves (pulmonary + aortic) closing",
+     "s": "L18, slide 26",
+     "u": "L18"
+    },
+    {
+     "topic": 7,
+     "f": "Heart murmur",
+     "b": "Sound of a valve closing improperly",
+     "s": "L18, slide 26",
+     "u": "L18"
+    },
+    {
+     "topic": 8,
+     "f": "Conduction pathway order",
+     "b": "SA node → AV node → bundle of His → bundle branches → Purkinje fibers",
+     "s": "L19, slide 5",
+     "u": "L19"
+    },
+    {
+     "topic": 8,
+     "f": "Bundle of His (AV bundle)",
+     "b": "AV node → interventricular septum; electrical link between atria and ventricles",
+     "s": "L19, slide 12",
+     "u": "L19"
+    },
+    {
+     "topic": 9,
+     "f": "SA node: location",
+     "b": "Posterior wall of the RIGHT atrium, next to the SVC entrance",
+     "s": "L19, slide 6",
+     "u": "L19"
+    },
+    {
+     "topic": 9,
+     "f": "AV node: location",
+     "b": "Floor of the right atrium, between the right AV valve and the coronary sinus",
+     "s": "L19, slide 10",
+     "u": "L19"
+    },
+    {
+     "topic": 10,
+     "f": "Tachycardia",
+     "b": "Fast: > 100 bpm at rest",
+     "s": "L19, slide 20",
+     "u": "L19"
+    },
+    {
+     "topic": 10,
+     "f": "Bradycardia",
+     "b": "Slow: < 60 bpm at rest",
+     "s": "L19, slide 20",
+     "u": "L19"
+    },
+    {
+     "topic": 10,
+     "f": "Flutter",
+     "b": "Very, very fast: 150–200+ bpm",
+     "s": "L19, slide 20",
+     "u": "L19"
+    },
+    {
+     "topic": 10,
+     "f": "Fibrillation",
+     "b": "Rapid uncoordinated quivering. V-fib = deadly; A-fib = not necessarily",
+     "s": "L19, slide 22",
+     "u": "L19"
+    },
+    {
+     "topic": 11,
+     "f": "SA node: job",
+     "b": "PACEMAKER: starts each beat, 60–100/min (autorhythmic)",
+     "s": "L19, slide 6",
+     "u": "L19"
+    },
+    {
+     "topic": 11,
+     "f": "AV node: job",
+     "b": "DELAY STATION: atria finish filling the ventricles",
+     "s": "L19, slide 10",
+     "u": "L19"
+    },
+    {
+     "topic": 11,
+     "f": "Purkinje fibers: job",
+     "b": "Both ventricles contract at the same time (apex → base)",
+     "s": "L19, slide 16",
+     "u": "L19"
+    },
+    {
+     "topic": 12,
+     "f": "Stroke volume (SV)",
+     "b": "Blood ejected by a ventricle each beat (avg 70 mL)",
+     "s": "L20, slide 5",
+     "u": "L20"
+    },
+    {
+     "topic": 12,
+     "f": "Heart rate (HR)",
+     "b": "Beats per minute (avg 75)",
+     "s": "L20, slide 5",
+     "u": "L20"
+    },
+    {
+     "topic": 12,
+     "f": "Cardiac output (CO)",
+     "b": "Blood pumped by the heart in 1 minute",
+     "s": "L20, slide 4",
+     "u": "L20"
+    },
+    {
+     "topic": 13,
+     "f": "Cardiac output formula",
+     "b": "CO = HR × SV",
+     "s": "L20, slide 5",
+     "u": "L20"
+    },
+    {
+     "topic": 13,
+     "f": "To raise cardiac output, the body…",
+     "b": "Raises heart rate and/or stroke volume",
+     "s": "L20, slide 6",
+     "u": "L20"
+    },
+    {
+     "topic": 14,
+     "f": "The DEViL",
+     "b": "Diameter, Elasticity, Viscosity, Length: the factors of peripheral resistance",
+     "s": "L20, slide 25",
+     "u": "L20"
+    },
+    {
+     "topic": 14,
+     "f": "Blood pressure formula",
+     "b": "BP = CO × PR (blood volume also changes BP)",
+     "s": "L20, slide 22",
+     "u": "L20"
+    },
+    {
+     "topic": 14,
+     "f": "Major way to change peripheral resistance",
+     "b": "Vessel DIAMETER (vasoconstriction ↑ BP; vasodilation ↓ BP)",
+     "s": "L20, slide 27",
+     "u": "L20"
+    },
+    {
+     "topic": 15,
+     "f": "Epinephrine and BP",
+     "b": "↑ BP: vasoconstriction + faster HR (adrenal medulla)",
+     "s": "L20, slide 36",
+     "u": "L20"
+    },
+    {
+     "topic": 15,
+     "f": "ADH and BP",
+     "b": "↑ BP: kidneys keep water (hypothalamus → posterior pituitary)",
+     "s": "L20, slide 37",
+     "u": "L20"
+    },
+    {
+     "topic": 15,
+     "f": "Aldosterone and BP",
+     "b": "↑ BP: kidneys keep sodium (adrenal cortex)",
+     "s": "L20, slide 38",
+     "u": "L20"
+    },
+    {
+     "topic": 15,
+     "f": "ANF and BP",
+     "b": "↓ BP: vasodilation + more urine (atria). The only one that lowers BP",
+     "s": "L20, slide 39",
+     "u": "L20"
+    },
+    {
+     "topic": 16,
+     "f": "CO units",
+     "b": "beats/min × mL/beat = mL/min; ÷ 1,000 = L/min",
+     "s": "L20, slides 4–5",
+     "u": "L20"
+    },
+    {
+     "topic": 16,
+     "f": "75 beats/min × 70 mL/beat",
+     "b": "5,250 mL/min = 5.25 L/min",
+     "s": "L20, slide 5",
+     "u": "L20"
+    },
+    {
+     "topic": 17,
+     "f": "Systole / systolic pressure",
+     "b": "Contraction; top number (120)",
+     "s": "L20, slide 19",
+     "u": "L20"
+    },
+    {
+     "topic": 17,
+     "f": "Diastole / diastolic pressure",
+     "b": "Relaxation; bottom number (80)",
+     "s": "L20, slide 19",
+     "u": "L20"
+    },
+    {
+     "topic": 17,
+     "f": "Saints Over Devils",
+     "b": "Systolic over Diastolic",
+     "s": "L20, slide 19",
+     "u": "L20"
+    },
+    {
+     "topic": 18,
+     "f": "Vessel pressure, high to low",
+     "b": "Arteries → capillaries → veins",
+     "s": "L20, slide 18",
+     "u": "L20"
+    },
+    {
+     "topic": 18,
+     "f": "Why veins have valves",
+     "b": "Low pressure: valves stop backflow",
+     "s": "L21, slide 17",
+     "u": "L21"
+    },
+    {
+     "topic": 19,
+     "f": "Ascending aorta branches",
+     "b": "Right and left coronary arteries (first and only)",
+     "s": "L18, slide 49",
+     "u": "L18"
+    },
+    {
+     "topic": 19,
+     "f": "Aortic arch branches",
+     "b": "Brachiocephalic trunk, left common carotid, left subclavian",
+     "s": "L21, slide 29",
+     "u": "L21"
+    },
+    {
+     "topic": 19,
+     "f": "Abdominal aorta branches (Can Some Rats Get Into Large Cages)",
+     "b": "Celiac, superior mesenteric, renal, gonadal, inferior mesenteric, lumbar, common iliacs",
+     "s": "L21, slides 77–80",
+     "u": "L21"
+    },
+    {
+     "topic": 20,
+     "f": "Artery wall",
+     "b": "Thick; thickest = tunica media; no valves; high pressure",
+     "s": "L21, slide 20",
+     "u": "L21"
+    },
+    {
+     "topic": 20,
+     "f": "Vein wall",
+     "b": "Thin; thickest = tunica externa; valves; low pressure",
+     "s": "L21, slide 20",
+     "u": "L21"
+    },
+    {
+     "topic": 21,
+     "f": "Capillaries",
+     "b": "Smallest; tunica intima only; EXCHANGE gases and nutrients; arterioles → venules",
+     "s": "L21, slide 21",
+     "u": "L21"
+    },
+    {
+     "topic": 21,
+     "f": "Vessel layers from the lumen out",
+     "b": "Tunica intima → media → externa (I Must Exit)",
+     "s": "L21, slide 4",
+     "u": "L21"
+    },
+    {
+     "topic": 22,
+     "f": "Pulmonary arteries",
+     "b": "The ONLY arteries with deoxygenated blood (heart → lungs)",
+     "s": "L18, slide 30",
+     "u": "L18"
+    },
+    {
+     "topic": 22,
+     "f": "Pulmonary veins",
+     "b": "The ONLY veins with oxygenated blood (lungs → left atrium); 4 of them",
+     "s": "L18, slide 37",
+     "u": "L18"
+    },
+    {
+     "topic": 23,
+     "f": "Longest vein",
+     "b": "Great saphenous vein (medial ankle → femoral vein)",
+     "s": "L21, slide 103",
+     "u": "L21"
+    },
+    {
+     "topic": 23,
+     "f": "Largest vein",
+     "b": "Inferior vena cava",
+     "s": "L18, slide 28",
+     "u": "L18"
+    },
+    {
+     "topic": 24,
+     "f": "Heart failure: Left vs. Right",
+     "b": "Left = Lungs (pulmonary congestion); Right = legs (pedal edema)",
+     "s": "L18, slides 44, 46",
+     "u": "L18"
+    },
+    {
+     "topic": 24,
+     "f": "Pedal edema means failure of which side?",
+     "b": "Right side",
+     "s": "L18, slide 44",
+     "u": "L18"
+    },
+    {
+     "topic": 25,
+     "f": "Circle of Willis",
+     "b": "Arterial ring at the base of the brain (basilar + internal carotids)",
+     "s": "L21, slide 38",
+     "u": "L21"
+    },
+    {
+     "topic": 25,
+     "f": "Circle of Willis: job",
+     "b": "Backup (collateral) blood flow if a vessel is blocked; evens out brain BP",
+     "s": "L21, slide 38",
+     "u": "L21"
     }
    ]
   }
