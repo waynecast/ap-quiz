@@ -1,0 +1,1479 @@
+{
+ "id": "r6",
+ "group": "review",
+ "num": 6,
+ "title": "Quiz #6 Review",
+ "subtitle": "The 25 review hints: memory tricks, then recall drills",
+ "lectures": "Lectures 18–21 · Quiz Tue 12/15",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "lec": "Quiz #6 · Tue 12/15",
+   "title": "How this review works",
+   "img": null,
+   "terms": [
+    "25 hints",
+    "Memory tricks",
+    "Say it out loud"
+   ],
+   "seg": "map",
+   "start": 0.4,
+   "tstart": 0.4,
+   "tend": 1.64,
+   "lines": [
+    {
+     "text": "This is your review for A&P Quiz 6: the heart, the conduction system, heart function, and blood vessels.",
+     "start": 2.34,
+     "end": 9.14
+    },
+    {
+     "text": "It follows the instructor's **25 hints**, in order.",
+     "start": 9.59,
+     "end": 12.44
+    },
+    {
+     "text": "Each section gives you one **memory trick**, then asks you to recall it.",
+     "start": 12.89,
+     "end": 16.62
+    },
+    {
+     "text": "When you hear a question, **say the answer out loud** before it plays. Pulling an answer out of memory is what makes it stick.",
+     "start": 17.07,
+     "end": 23.99
+    }
+   ],
+   "end": 25.09
+  },
+  {
+   "lec": "Hints 1 & 24 · L18",
+   "title": "Heart failure: left lungs, right legs",
+   "img": "L18_45.jpg",
+   "terms": [
+    "Left = Lungs",
+    "Pulmonary congestion",
+    "Right = legs",
+    "Pedal edema"
+   ],
+   "start": 25.09,
+   "tstart": 25.09,
+   "tend": 27.67,
+   "lines": [
+    {
+     "text": "Heart failure shows up twice on this quiz, so lock it in first.",
+     "start": 28.37,
+     "end": 31.96
+    },
+    {
+     "text": "The left side of the heart receives blood from the lungs. If it fails, blood backs up into the lungs. **Left = Lungs**: **pulmonary congestion**.",
+     "start": 32.41,
+     "end": 41.65
+    },
+    {
+     "text": "The right side receives blood from the body. If it fails, blood backs up into the body, and gravity pulls it to the feet. **Right = legs**: bilateral swollen ankles, **pitting edema**.",
+     "start": 42.1,
+     "end": 53.79
+    },
+    {
+     "text": "The slide sums it up: right-sided failure equals **pedal edema**. Left-sided failure equals pulmonary congestion.",
+     "start": 54.24,
+     "end": 61.87
+    },
+    {
+     "text": "Your turn. A client's ankles are swollen on both sides. Which side is failing?",
+     "start": 62.32,
+     "end": 67.14
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 67.59,
+     "end": 71.59
+    },
+    {
+     "text": "**The right side.** And lungs filling with blood?",
+     "start": 71.59,
+     "end": 74.06
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 74.51,
+     "end": 77.51
+    },
+    {
+     "text": "**The left side.** Left equals lungs.",
+     "start": 77.51,
+     "end": 79.78
+    }
+   ],
+   "end": 80.88
+  },
+  {
+   "lec": "Hint 2 · L18",
+   "title": "LAB RAT",
+   "img": "L18_23.jpg",
+   "terms": [
+    "LAB RAT",
+    "Bicuspid = mitral",
+    "Tricuspid = right"
+   ],
+   "start": 80.88,
+   "tstart": 80.88,
+   "tend": 82.14,
+   "lines": [
+    {
+     "text": "The AV valves sit between each atrium and its ventricle.",
+     "start": 82.84,
+     "end": 86.49
+    },
+    {
+     "text": "Remember **LAB RAT**. L, A, B: the Left AV valve is the **Bicuspid**. R, A, T: the Right AV valve is the **Tricuspid**.",
+     "start": 86.94,
+     "end": 96.84,
+     "pron": [
+      [
+       "bicuspid",
+       "by-KUS-pid"
+      ],
+      [
+       "tricuspid",
+       "try-KUS-pid"
+      ]
+     ]
+    },
+    {
+     "text": "The bicuspid has a nickname: the **mitral** valve. A bishop's mitre hat has two points, like two cusps.",
+     "start": 97.29,
+     "end": 103.45,
+     "pron": [
+      [
+       "mitral",
+       "MY-trul"
+      ]
+     ]
+    },
+    {
+     "text": "Which valve is the mitral?",
+     "start": 103.9,
+     "end": 105.36
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 105.81,
+     "end": 108.81
+    },
+    {
+     "text": "**The bicuspid, on the left.** Which valve is between the right atrium and right ventricle?",
+     "start": 108.81,
+     "end": 114.23
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 114.68,
+     "end": 117.68
+    },
+    {
+     "text": "**The tricuspid.**",
+     "start": 117.68,
+     "end": 118.67
+    }
+   ],
+   "end": 119.77
+  },
+  {
+   "lec": "Hints 3 & 22 · L18 + L21",
+   "title": "Arteries go Away",
+   "img": "L21_016.jpg",
+   "terms": [
+    "Arteries go Away",
+    "Veins Visit",
+    "Pulmonary exception"
+   ],
+   "start": 119.77,
+   "tstart": 119.77,
+   "tend": 120.9,
+   "lines": [
+    {
+     "text": "**Arteries go Away** from the heart. **Veins Visit** the heart. That's the rule, every time.",
+     "start": 121.6,
+     "end": 126.64
+    },
+    {
+     "text": "Oxygen is the usual pattern, not the rule. Most arteries carry oxygenated blood; most veins carry deoxygenated blood.",
+     "start": 127.09,
+     "end": 135.82
+    },
+    {
+     "text": "The exception is the **pulmonary** vessels. Pulmonary arteries leave the heart for the lungs, so they carry blood that still needs oxygen.",
+     "start": 136.27,
+     "end": 144.52
+    },
+    {
+     "text": "Pulmonary veins come back from the lungs to the left atrium, full of oxygen. They're the only veins with oxygenated blood.",
+     "start": 144.97,
+     "end": 153.1
+    },
+    {
+     "text": "Which arteries carry deoxygenated blood?",
+     "start": 153.55,
+     "end": 156.02
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 156.47,
+     "end": 159.47
+    },
+    {
+     "text": "**The pulmonary arteries.** And which veins carry oxygenated blood?",
+     "start": 159.47,
+     "end": 163.42
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 163.87,
+     "end": 166.87
+    },
+    {
+     "text": "**The pulmonary veins.** Vessels are named by direction, not by oxygen.",
+     "start": 166.87,
+     "end": 171.54
+    }
+   ],
+   "end": 172.64
+  },
+  {
+   "lec": "Hint 4 · L18",
+   "title": "The pericardial cavity",
+   "img": "L18_10.jpg",
+   "terms": [
+    "Parietal + visceral",
+    "Serous fluid",
+    "Tamponade",
+    "Pericarditis"
+   ],
+   "start": 172.64,
+   "tstart": 172.64,
+   "tend": 174.0,
+   "lines": [
+    {
+     "text": "The pericardial cavity is the thin space between the parietal and visceral layers of the serous pericardium.",
+     "start": 174.7,
+     "end": 181.52,
+     "pron": [
+      [
+       "pericardium",
+       "pair-ih-KAR-dee-um"
+      ]
+     ]
+    },
+    {
+     "text": "It holds a little **serous fluid**, so the heart can beat without friction.",
+     "start": 181.97,
+     "end": 185.67
+    },
+    {
+     "text": "Too much fluid, usually blood, squeezes the heart. That's cardiac **tamponade**. Think of a tampon soaking up too much: too full.",
+     "start": 186.12,
+     "end": 194.02,
+     "pron": [
+      [
+       "tamponade",
+       "tam-puh-NAYD"
+      ]
+     ]
+    },
+    {
+     "text": "Too little fluid, and the layers rub and get inflamed. That's **pericarditis**.",
+     "start": 194.47,
+     "end": 199.14,
+     "pron": [
+      [
+       "pericarditis",
+       "pair-ih-kar-DY-tis"
+      ]
+     ]
+    },
+    {
+     "text": "Blood fills the pericardial cavity and compresses the heart. What's it called?",
+     "start": 199.59,
+     "end": 204.07
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 204.52,
+     "end": 207.52
+    },
+    {
+     "text": "**Cardiac tamponade.**",
+     "start": 207.52,
+     "end": 208.78
+    }
+   ],
+   "end": 209.88
+  },
+  {
+   "lec": "Hints 5, 6 & 7 · L19",
+   "title": "The valve dance",
+   "img": "L19_37.jpg",
+   "terms": [
+    "AV together",
+    "Semilunar together",
+    "Never both open"
+   ],
+   "start": 209.88,
+   "tstart": 209.88,
+   "tend": 210.84,
+   "lines": [
+    {
+     "text": "Hints 5, 6 and 7 are one idea, so learn it as one dance.",
+     "start": 211.54,
+     "end": 215.57
+    },
+    {
+     "text": "Two rules. The two AV valves move together. The two semilunar valves move together. And the two sets are **never open at the same time**.",
+     "start": 216.02,
+     "end": 224.57,
+     "pron": [
+      [
+       "semilunar",
+       "sem-ee-LOO-ner"
+      ]
+     ]
+    },
+    {
+     "text": "Blood always flows from high pressure to low pressure. A valve opens when the pressure behind it is higher.",
+     "start": 225.02,
+     "end": 231.44
+    },
+    {
+     "text": "Now the five steps.",
+     "start": 231.89,
+     "end": 233.09
+    },
+    {
+     "text": "One. The atria contract and top off the ventricles. AV valves open, semilunar closed.",
+     "start": 233.54,
+     "end": 239.33
+    },
+    {
+     "text": "Two. The ventricles start to squeeze. Their pressure beats the atria, so the AV valves slam shut. That's the first sound, **LUB**. Every valve is closed for a moment: isovolumetric contraction.",
+     "start": 239.78,
+     "end": 253.05,
+     "pron": [
+      [
+       "isovolumetric",
+       "eye-soh-vol-yoo-MET-rik"
+      ]
+     ]
+    },
+    {
+     "text": "Three. Ventricle pressure beats the arteries. The semilunar valves open, and blood is ejected.",
+     "start": 253.5,
+     "end": 259.47
+    },
+    {
+     "text": "Four. The ventricles relax. Pressure drops below the arteries, so the semilunar valves snap shut. That's the second sound, **DUB**. Again every valve is closed: isovolumetric relaxation.",
+     "start": 259.92,
+     "end": 273.06
+    },
+    {
+     "text": "Five. The AV valves open, and blood falls from the atria into the ventricles. Then it all starts over.",
+     "start": 273.51,
+     "end": 280.21
+    }
+   ],
+   "end": 281.31
+  },
+  {
+   "lec": "Hints 5, 6 & 7 · L18 + L19",
+   "title": "Lub dub drill",
+   "img": null,
+   "terms": [
+    "LUB = AV close",
+    "DUB = semilunar close"
+   ],
+   "start": 281.31,
+   "tstart": 281.31,
+   "tend": 282.28,
+   "lines": [
+    {
+     "text": "Heart sounds come from valves **closing**, never opening.",
+     "start": 282.98,
+     "end": 286.03
+    },
+    {
+     "text": "A trick: A comes before S in the alphabet, and **AV** closes before **Semilunar**. Lub, then dub.",
+     "start": 286.48,
+     "end": 292.81
+    },
+    {
+     "text": "What makes the first heart sound?",
+     "start": 293.26,
+     "end": 294.85
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 295.3,
+     "end": 298.3
+    },
+    {
+     "text": "**The AV valves closing.** The second sound?",
+     "start": 298.3,
+     "end": 300.99
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 301.44,
+     "end": 304.44
+    },
+    {
+     "text": "**The semilunar valves closing.** During ejection, which valves are open?",
+     "start": 304.44,
+     "end": 308.7
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 309.15,
+     "end": 313.15
+    },
+    {
+     "text": "**The semilunar valves.** The AV valves are shut. What phase comes right after isovolumetric contraction?",
+     "start": 313.15,
+     "end": 320.18
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 320.63,
+     "end": 324.63
+    },
+    {
+     "text": "**Ventricular ejection.**",
+     "start": 324.63,
+     "end": 325.94
+    }
+   ],
+   "end": 327.04
+  },
+  {
+   "lec": "Hints 8, 9 & 11 · L19",
+   "title": "SA Starts, AV Awaits",
+   "img": "L19_17.jpg",
+   "terms": [
+    "SA node",
+    "AV node",
+    "Bundle of His",
+    "Purkinje fibers"
+   ],
+   "start": 327.04,
+   "tstart": 327.04,
+   "tend": 328.7,
+   "lines": [
+    {
+     "text": "The conduction system has four parts, in order: SA node, AV node, bundle of His, Purkinje fibers.",
+     "start": 329.4,
+     "end": 336.26,
+     "pron": [
+      [
+       "Purkinje",
+       "pur-KIN-jee"
+      ]
+     ]
+    },
+    {
+     "text": "Picture a relay race. The **SA node Starts** it. It's the pacemaker, firing 60 to 100 times a minute on its own.",
+     "start": 336.71,
+     "end": 344.69
+    },
+    {
+     "text": "The **AV node Awaits**. It's the delay station, holding the signal so the atria can finish filling the ventricles.",
+     "start": 345.14,
+     "end": 352.22
+    },
+    {
+     "text": "The **bundle of His** is the bridge. It carries the signal from the atria down into the wall between the ventricles. Bundle of His: the handoff is his.",
+     "start": 352.67,
+     "end": 361.95
+    },
+    {
+     "text": "The **Purkinje fibers** finish the race. They spread through both ventricle walls so **both ventricles contract at the same time**.",
+     "start": 362.4,
+     "end": 369.72
+    },
+    {
+     "text": "For the location question: the SA node sits in the **posterior wall of the right atrium**, right next to where the superior vena cava comes in. The pacemaker lives by the door the blood walks in through.",
+     "start": 370.17,
+     "end": 382.88,
+     "pron": [
+      [
+       "vena cava",
+       "VEE-nuh KAY-vuh"
+      ]
+     ]
+    },
+    {
+     "text": "The AV node is lower, on the floor of the right atrium.",
+     "start": 383.33,
+     "end": 386.71
+    }
+   ],
+   "end": 387.81
+  },
+  {
+   "lec": "Hints 8, 9 & 11 · L19",
+   "title": "Conduction drill",
+   "img": null,
+   "terms": [
+    "Starts",
+    "Delays",
+    "Both ventricles"
+   ],
+   "start": 387.81,
+   "tstart": 387.81,
+   "tend": 388.8,
+   "lines": [
+    {
+     "text": "Which part starts the heartbeat?",
+     "start": 389.5,
+     "end": 391.08
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 391.53,
+     "end": 394.53
+    },
+    {
+     "text": "**The SA node.** Which part is the delay station?",
+     "start": 394.53,
+     "end": 397.59
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 398.04,
+     "end": 401.04
+    },
+    {
+     "text": "**The AV node.** Which part makes both ventricles contract together?",
+     "start": 401.04,
+     "end": 405.07
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 405.52,
+     "end": 408.52
+    },
+    {
+     "text": "**The Purkinje fibers.** Where is the SA node?",
+     "start": 408.52,
+     "end": 411.19
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 411.64,
+     "end": 415.64
+    },
+    {
+     "text": "**The posterior wall of the right atrium, next to the superior vena cava.**",
+     "start": 415.64,
+     "end": 419.97
+    }
+   ],
+   "end": 421.07
+  },
+  {
+   "lec": "Hint 10 · L19",
+   "title": "Fast, slow, flutter",
+   "img": null,
+   "terms": [
+    "Tachycardia > 100",
+    "Bradycardia < 60",
+    "Flutter 150–200+"
+   ],
+   "start": 421.07,
+   "tstart": 421.07,
+   "tend": 422.41,
+   "lines": [
+    {
+     "text": "**Tachycardia** is fast: over 100 beats a minute at rest. Tachy, like a tachometer redlining.",
+     "start": 423.11,
+     "end": 429.4,
+     "pron": [
+      [
+       "tachycardia",
+       "tak-ih-KAR-dee-uh"
+      ]
+     ]
+    },
+    {
+     "text": "**Bradycardia** is slow: under 60. Brady, like Tom Brady taking his time in the pocket.",
+     "start": 429.85,
+     "end": 435.63,
+     "pron": [
+      [
+       "bradycardia",
+       "brad-ih-KAR-dee-uh"
+      ]
+     ]
+    },
+    {
+     "text": "**Flutter** is very, very fast: 150 to 200 or more. A bird flapping its wings.",
+     "start": 436.08,
+     "end": 442.34
+    },
+    {
+     "text": "Any irregular electrical activity is an **arrhythmia**. Fibrillation is chaotic quivering. V-fib is deadly; A-fib is not necessarily.",
+     "start": 442.79,
+     "end": 452.24,
+     "pron": [
+      [
+       "arrhythmia",
+       "uh-RITH-mee-uh"
+      ],
+      [
+       "fibrillation",
+       "fib-rih-LAY-shun"
+      ]
+     ]
+    },
+    {
+     "text": "A resting heart rate of 50?",
+     "start": 452.69,
+     "end": 454.31
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 454.76,
+     "end": 457.76
+    },
+    {
+     "text": "**Bradycardia.** A resting heart rate of 120?",
+     "start": 457.76,
+     "end": 461.08
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 461.53,
+     "end": 464.53
+    },
+    {
+     "text": "**Tachycardia.**",
+     "start": 464.53,
+     "end": 465.42
+    }
+   ],
+   "end": 466.52
+  },
+  {
+   "lec": "Hints 12, 13 & 16 · L20",
+   "title": "Cardiac output",
+   "img": null,
+   "terms": [
+    "CO = HR × SV",
+    "70 mL/beat",
+    "L/min"
+   ],
+   "start": 466.52,
+   "tstart": 466.52,
+   "tend": 467.67,
+   "lines": [
+    {
+     "text": "**Heart rate** is beats per minute. **Stroke volume** is the blood one ventricle pushes out per beat. **Cardiac output** is the blood pumped per minute.",
+     "start": 468.37,
+     "end": 477.19
+    },
+    {
+     "text": "The formula: **CO = HR × SV**. Cardiac output equals heart rate times stroke volume.",
+     "start": 477.64,
+     "end": 482.0,
+     "say": "The formula: cardiac output equals heart rate times stroke volume."
+    },
+    {
+     "text": "Think of it as beats per minute, times milliliters per beat. The beats cancel, and you're left with **milliliters per minute**. Divide by a thousand for liters per minute.",
+     "start": 482.45,
+     "end": 492.17
+    },
+    {
+     "text": "The average is 75 beats a minute times 70 milliliters a beat: about 5 liters a minute.",
+     "start": 492.62,
+     "end": 498.68
+    },
+    {
+     "text": "Try one. Heart rate 80, stroke volume 70. What's the cardiac output?",
+     "start": 499.13,
+     "end": 504.02
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 6.0,
+     "start": 504.47,
+     "end": 510.47
+    },
+    {
+     "text": "**5,600 milliliters a minute, or 5.6 liters a minute.**",
+     "start": 510.47,
+     "end": 515.19
+    },
+    {
+     "text": "What does stroke volume mean?",
+     "start": 515.64,
+     "end": 517.1
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 517.55,
+     "end": 520.55
+    },
+    {
+     "text": "**The blood ejected by a ventricle with each beat.**",
+     "start": 520.55,
+     "end": 523.14
+    }
+   ],
+   "end": 524.24
+  },
+  {
+   "lec": "Hint 14 · L20",
+   "title": "The DEViL",
+   "img": null,
+   "terms": [
+    "Diameter",
+    "Elasticity",
+    "Viscosity",
+    "Length"
+   ],
+   "start": 524.24,
+   "tstart": 524.24,
+   "tend": 525.05,
+   "lines": [
+    {
+     "text": "Blood pressure equals cardiac output times peripheral resistance. **BP = CO × PR**. Blood volume matters too: more volume, more pressure.",
+     "start": 525.75,
+     "end": 533.45,
+     "say": "Blood pressure equals cardiac output times peripheral resistance. Blood volume matters too: more volume, more pressure."
+    },
+    {
+     "text": "Peripheral resistance is friction in the vessels. Its four factors spell **the DEViL**.",
+     "start": 533.9,
+     "end": 539.68
+    },
+    {
+     "text": "**D** for diameter. Narrow the hose, pressure goes up. Vasoconstriction is the body's main way to change resistance.",
+     "start": 540.13,
+     "end": 547.71
+    },
+    {
+     "text": "**E** for elasticity. Stiff vessels raise pressure.",
+     "start": 548.16,
+     "end": 551.21
+    },
+    {
+     "text": "**V** for viscosity. Thick blood, like a milkshake through a straw, raises pressure.",
+     "start": 551.66,
+     "end": 556.51
+    },
+    {
+     "text": "**L** for length. A longer vessel means more friction.",
+     "start": 556.96,
+     "end": 559.86
+    },
+    {
+     "text": "Name the four factors of the DEViL.",
+     "start": 560.31,
+     "end": 562.71
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 5.0,
+     "start": 563.16,
+     "end": 568.16
+    },
+    {
+     "text": "**Diameter, elasticity, viscosity, length.** Which one is the main control?",
+     "start": 568.16,
+     "end": 572.79
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 573.24,
+     "end": 576.24
+    },
+    {
+     "text": "**Diameter.**",
+     "start": 576.24,
+     "end": 576.92
+    }
+   ],
+   "end": 578.02
+  },
+  {
+   "lec": "Hint 15 · L20",
+   "title": "Three up, one down",
+   "img": "L20_40.jpg",
+   "terms": [
+    "Epinephrine ↑",
+    "ADH ↑",
+    "Aldosterone ↑",
+    "ANF ↓"
+   ],
+   "start": 578.02,
+   "tstart": 578.02,
+   "tend": 579.22,
+   "lines": [
+    {
+     "text": "Four hormones change blood pressure. **Three raise it. One lowers it.**",
+     "start": 579.92,
+     "end": 584.09
+    },
+    {
+     "text": "**Epinephrine**, from the adrenal medulla: fight or flight. Vessels clamp down, the heart speeds up. Pressure goes up.",
+     "start": 584.54,
+     "end": 591.65
+    },
+    {
+     "text": "**ADH**, from the posterior pituitary: the kidneys hold on to water. More volume, more pressure.",
+     "start": 592.1,
+     "end": 599.37,
+     "say": "Antidiuretic hormone, from the posterior pituitary: the kidneys hold on to water. More volume, more pressure."
+    },
+    {
+     "text": "**Aldosterone**, from the adrenal cortex: the kidneys hold on to salt, and water follows the salt. Pressure goes up.",
+     "start": 599.82,
+     "end": 607.07,
+     "pron": [
+      [
+       "aldosterone",
+       "al-DOS-ter-ohn"
+      ]
+     ]
+    },
+    {
+     "text": "**ANF**, atrial natriuretic factor, comes from the heart itself. When the atria are overstretched, they say: too full. Dump water, open the vessels. Pressure goes down.",
+     "start": 607.52,
+     "end": 618.16,
+     "say": "Atrial natriuretic factor comes from the heart itself. When the atria are overstretched, they say: too full. Dump water, open the vessels. Pressure goes down.",
+     "pron": [
+      [
+       "natriuretic",
+       "nay-tree-yoo-RET-ik"
+      ]
+     ]
+    },
+    {
+     "text": "Which hormone lowers blood pressure?",
+     "start": 618.61,
+     "end": 620.37
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 620.82,
+     "end": 623.82
+    },
+    {
+     "text": "**Atrial natriuretic factor, from the atria.**",
+     "start": 623.82,
+     "end": 626.63
+    }
+   ],
+   "end": 627.73
+  },
+  {
+   "lec": "Hint 17 · L20",
+   "title": "Saints Over Devils",
+   "img": null,
+   "terms": [
+    "Systolic = top",
+    "Diastolic = bottom",
+    "120/80"
+   ],
+   "start": 627.73,
+   "tstart": 627.73,
+   "tend": 628.92,
+   "lines": [
+    {
+     "text": "**Saints Over Devils**: systolic over diastolic.",
+     "start": 629.62,
+     "end": 632.7
+    },
+    {
+     "text": "**Systole** is contraction. Systolic pressure is the top number, about 120, at the peak of ventricular contraction.",
+     "start": 633.15,
+     "end": 641.27,
+     "pron": [
+      [
+       "systole",
+       "SIS-tuh-lee"
+      ]
+     ]
+    },
+    {
+     "text": "**Diastole** is relaxation. Diastolic pressure is the bottom number, about 80, while the ventricles relax and fill.",
+     "start": 641.72,
+     "end": 649.42,
+     "pron": [
+      [
+       "diastole",
+       "dy-AS-tuh-lee"
+      ]
+     ]
+    },
+    {
+     "text": "In 120 over 80, which number is diastolic?",
+     "start": 649.87,
+     "end": 653.61
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 654.06,
+     "end": 657.06
+    },
+    {
+     "text": "**80, the bottom number.** Relaxation.",
+     "start": 657.06,
+     "end": 659.48
+    }
+   ],
+   "end": 660.58
+  },
+  {
+   "lec": "Hints 18, 20 & 21 · L21",
+   "title": "Three vessels",
+   "img": "L21_025.jpg",
+   "terms": [
+    "Arteries: high",
+    "Capillaries: exchange",
+    "Veins: low, valves"
+   ],
+   "start": 660.58,
+   "tstart": 660.58,
+   "tend": 661.46,
+   "lines": [
+    {
+     "text": "Arteries, capillaries, veins. Pressure goes **high, middle, low**, in that order, as blood moves away from the heart.",
+     "start": 662.16,
+     "end": 669.01
+    },
+    {
+     "text": "**Arteries**: thick walls, mostly smooth muscle in the tunica media, high pressure, no valves.",
+     "start": 669.46,
+     "end": 675.22,
+     "pron": [
+      [
+       "tunica media",
+       "TOO-nih-kuh MEE-dee-uh"
+      ]
+     ]
+    },
+    {
+     "text": "**Capillaries**: one cell thick, the tunica intima only. They're where the **exchange** happens: gases, nutrients, wastes.",
+     "start": 675.67,
+     "end": 682.87,
+     "pron": [
+      [
+       "tunica intima",
+       "TOO-nih-kuh IN-tih-muh"
+      ]
+     ]
+    },
+    {
+     "text": "**Veins**: thin walls, low pressure, and **valves**, because low-pressure blood would slide backward without them. Their thickest layer is the tunica externa.",
+     "start": 683.32,
+     "end": 692.57,
+     "pron": [
+      [
+       "tunica externa",
+       "TOO-nih-kuh ek-STER-nuh"
+      ]
+     ]
+    },
+    {
+     "text": "The three layers from the inside out: intima, media, externa. **I Must Exit.**",
+     "start": 693.02,
+     "end": 697.98
+    },
+    {
+     "text": "Which vessels have the lowest pressure?",
+     "start": 698.43,
+     "end": 700.3
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 700.75,
+     "end": 703.75
+    },
+    {
+     "text": "**Veins.** Which vessels have valves?",
+     "start": 703.75,
+     "end": 705.72
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 706.17,
+     "end": 709.17
+    },
+    {
+     "text": "**Veins.** Where does gas exchange happen?",
+     "start": 709.17,
+     "end": 711.41
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 711.86,
+     "end": 714.86
+    },
+    {
+     "text": "**Capillaries.**",
+     "start": 714.86,
+     "end": 715.65
+    }
+   ],
+   "end": 716.75
+  },
+  {
+   "lec": "Hint 19 · L18 + L21",
+   "title": "Off the aorta",
+   "img": "L21_030.jpg",
+   "terms": [
+    "Coronaries",
+    "Brachiocephalic",
+    "L carotid",
+    "L subclavian"
+   ],
+   "start": 716.75,
+   "tstart": 716.75,
+   "tend": 717.68,
+   "lines": [
+    {
+     "text": "The aorta leaves the left ventricle and gives off branches as it goes.",
+     "start": 718.38,
+     "end": 722.6
+    },
+    {
+     "text": "The **ascending aorta** has two branches: the right and left **coronary arteries**. The heart feeds itself first.",
+     "start": 723.05,
+     "end": 729.71
+    },
+    {
+     "text": "The **aortic arch** has three, from right to left: the **brachiocephalic trunk**, the **left common carotid**, the **left subclavian**.",
+     "start": 730.16,
+     "end": 737.86,
+     "pron": [
+      [
+       "brachiocephalic",
+       "bray-kee-oh-seh-FAL-ik"
+      ],
+      [
+       "subclavian",
+       "sub-KLAY-vee-un"
+      ]
+     ]
+    },
+    {
+     "text": "Brachio means arm, cephalic means head. The brachiocephalic trunk splits into the right subclavian, for the arm, and the right common carotid, for the head.",
+     "start": 738.31,
+     "end": 748.14,
+     "pron": [
+      [
+       "cephalic",
+       "seh-FAL-ik"
+      ]
+     ]
+    },
+    {
+     "text": "Down in the abdomen: **Can Some Rats Get Into Large Cages?** Celiac, superior mesenteric, renal, gonadal, inferior mesenteric, lumbar, common iliacs.",
+     "start": 748.59,
+     "end": 759.61,
+     "pron": [
+      [
+       "celiac",
+       "SEE-lee-ak"
+      ],
+      [
+       "mesenteric",
+       "mez-en-TAIR-ik"
+      ],
+      [
+       "iliac",
+       "IL-ee-ak"
+      ]
+     ]
+    },
+    {
+     "text": "Name the three branches of the aortic arch.",
+     "start": 760.06,
+     "end": 762.78
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 5.0,
+     "start": 763.23,
+     "end": 768.23
+    },
+    {
+     "text": "**Brachiocephalic trunk, left common carotid, left subclavian.**",
+     "start": 768.23,
+     "end": 772.06
+    }
+   ],
+   "end": 773.16
+  },
+  {
+   "lec": "Hint 23 · L21",
+   "title": "The longest vein",
+   "img": "L21_107.jpg",
+   "terms": [
+    "Great saphenous",
+    "Longest",
+    "IVC = largest"
+   ],
+   "start": 773.16,
+   "tstart": 773.16,
+   "tend": 774.16,
+   "lines": [
+    {
+     "text": "The **great saphenous vein** is the longest vein in the body.",
+     "start": 774.86,
+     "end": 778.13,
+     "pron": [
+      [
+       "saphenous",
+       "suh-FEE-nus"
+      ]
+     ]
+    },
+    {
+     "text": "It starts at the inside of the ankle and climbs the whole inner leg to the groin, where it joins the femoral vein. Great saphenous: a great long trip.",
+     "start": 778.58,
+     "end": 787.78
+    },
+    {
+     "text": "Watch for the trap. The **largest** vein is the inferior vena cava. Longest and largest are different questions.",
+     "start": 788.23,
+     "end": 795.08
+    },
+    {
+     "text": "What's the longest vein?",
+     "start": 795.53,
+     "end": 796.87
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 797.32,
+     "end": 800.32
+    },
+    {
+     "text": "**The great saphenous vein.**",
+     "start": 800.32,
+     "end": 801.71
+    }
+   ],
+   "end": 802.81
+  },
+  {
+   "lec": "Hint 25 · L21",
+   "title": "Circle of Willis",
+   "img": "L21_039.jpg",
+   "terms": [
+    "Arterial ring",
+    "Base of brain",
+    "Backup flow"
+   ],
+   "start": 802.81,
+   "tstart": 802.81,
+   "tend": 803.83,
+   "lines": [
+    {
+     "text": "You only need to know what it is, not every artery in it.",
+     "start": 804.53,
+     "end": 807.65
+    },
+    {
+     "text": "The **Circle of Willis** is a ring of arteries at the **base of the brain**, where the internal carotids and the basilar artery join.",
+     "start": 808.1,
+     "end": 815.3
+    },
+    {
+     "text": "Think of a traffic circle. If one road is blocked, cars take another way around. If one artery is blocked, blood still reaches the brain. That's **backup**, or collateral, flow.",
+     "start": 815.75,
+     "end": 826.76
+    },
+    {
+     "text": "What's the Circle of Willis, and why does it matter?",
+     "start": 827.21,
+     "end": 829.71
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 5.0,
+     "start": 830.16,
+     "end": 835.16
+    },
+    {
+     "text": "**An arterial ring at the base of the brain that gives backup blood flow if a vessel is blocked.**",
+     "start": 835.16,
+     "end": 840.52
+    }
+   ],
+   "end": 841.62
+  },
+  {
+   "lec": "Lightning round",
+   "title": "Lightning round",
+   "img": null,
+   "terms": [
+    "10 questions"
+   ],
+   "seg": "check",
+   "start": 841.62,
+   "tstart": 841.62,
+   "tend": 842.63,
+   "lines": [
+    {
+     "text": "Lightning round. Ten questions from across the quiz. Answer fast.",
+     "start": 843.33,
+     "end": 847.63
+    },
+    {
+     "text": "Pulmonary congestion is a sign of which heart failure?",
+     "start": 848.08,
+     "end": 851.41
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 851.86,
+     "end": 854.86
+    },
+    {
+     "text": "**Left-sided.**",
+     "start": 854.86,
+     "end": 855.74
+    },
+    {
+     "text": "The mitral valve is also called?",
+     "start": 856.19,
+     "end": 858.16
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 858.61,
+     "end": 861.61
+    },
+    {
+     "text": "**The bicuspid.**",
+     "start": 861.61,
+     "end": 862.53
+    },
+    {
+     "text": "Veins carry blood which way?",
+     "start": 862.98,
+     "end": 864.51
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 864.96,
+     "end": 867.96
+    },
+    {
+     "text": "**To the heart.**",
+     "start": 867.96,
+     "end": 868.77
+    },
+    {
+     "text": "DUB is which valves closing?",
+     "start": 869.22,
+     "end": 871.21
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 871.66,
+     "end": 874.66
+    },
+    {
+     "text": "**The semilunar valves.**",
+     "start": 874.66,
+     "end": 875.92
+    },
+    {
+     "text": "The pacemaker of the heart?",
+     "start": 876.37,
+     "end": 877.83
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 878.28,
+     "end": 881.28
+    },
+    {
+     "text": "**The SA node.**",
+     "start": 881.28,
+     "end": 882.24
+    },
+    {
+     "text": "Heart rate 100, stroke volume 60. Cardiac output?",
+     "start": 882.69,
+     "end": 886.55
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 5.0,
+     "start": 887.0,
+     "end": 892.0
+    },
+    {
+     "text": "**6,000 milliliters a minute. 6 liters a minute.**",
+     "start": 892.0,
+     "end": 895.2
+    },
+    {
+     "text": "Thicker blood does what to blood pressure?",
+     "start": 895.65,
+     "end": 897.59
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 898.04,
+     "end": 901.04
+    },
+    {
+     "text": "**Raises it.** Viscosity.",
+     "start": 901.04,
+     "end": 902.75
+    },
+    {
+     "text": "Aldosterone raises or lowers blood pressure?",
+     "start": 903.2,
+     "end": 905.94
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 906.39,
+     "end": 909.39
+    },
+    {
+     "text": "**Raises it.** Only ANF lowers it.",
+     "start": 909.39,
+     "end": 911.81
+    },
+    {
+     "text": "The only veins that carry oxygenated blood?",
+     "start": 912.26,
+     "end": 915.03
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 915.48,
+     "end": 918.48
+    },
+    {
+     "text": "**The pulmonary veins.**",
+     "start": 918.48,
+     "end": 919.78
+    },
+    {
+     "text": "The longest vein?",
+     "start": 920.23,
+     "end": 921.29
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 921.74,
+     "end": 924.74
+    },
+    {
+     "text": "**The great saphenous.**",
+     "start": 924.74,
+     "end": 925.89
+    }
+   ],
+   "end": 926.99
+  },
+  {
+   "lec": "Recap",
+   "title": "Your memory tricks",
+   "img": null,
+   "terms": [
+    "Left = Lungs",
+    "LAB RAT",
+    "SA Starts, AV Awaits",
+    "DEViL",
+    "Saints Over Devils",
+    "I Must Exit"
+   ],
+   "seg": "recap",
+   "start": 926.99,
+   "tstart": 926.99,
+   "tend": 928.11,
+   "lines": [
+    {
+     "text": "Here are your memory tricks, one more time.",
+     "start": 928.81,
+     "end": 931.02
+    },
+    {
+     "text": "**Left = Lungs.** **LAB RAT.** **Arteries go Away.**",
+     "start": 931.47,
+     "end": 935.59
+    },
+    {
+     "text": "AV closes first: **lub**. Semilunar second: **dub**.",
+     "start": 936.04,
+     "end": 939.67
+    },
+    {
+     "text": "**SA Starts, AV Awaits.** Purkinje fires both ventricles together.",
+     "start": 940.12,
+     "end": 944.82
+    },
+    {
+     "text": "**CO = HR × SV.** **The DEViL.** **Three up, one down.** **Saints Over Devils.**",
+     "start": 945.27,
+     "end": 952.92,
+     "say": "Cardiac output equals heart rate times stroke volume. The DEViL. Three up, one down. Saints over devils."
+    },
+    {
+     "text": "**I Must Exit.** Great saphenous is longest. The Circle of Willis is the brain's backup ring.",
+     "start": 953.37,
+     "end": 959.12
+    },
+    {
+     "text": "Then take the Quiz 6 practice quiz in the app, and replay the lightning round the morning of the quiz. Good luck on Tuesday.",
+     "start": 959.57,
+     "end": 966.87
+    }
+   ],
+   "end": 967.97
+  }
+ ],
+ "duration": 967.97,
+ "audio": "stories/r6.mp3"
+}

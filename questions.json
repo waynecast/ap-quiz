@@ -14224,8 +14224,8 @@
      "q": "Right pectoral girdle (anterior): which label is the glenohumeral joint?",
      "a": "C",
      "w": [
-      "B",
       "E",
+      "B",
       "D"
      ],
      "e": "C = Glenohumeral joint. Head of the humerus meets the glenoid fossa: the shoulder joint.",
@@ -14238,8 +14238,8 @@
      "q": "Right pectoral girdle (anterior): which label is the acromioclavicular (AC) joint?",
      "a": "B",
      "w": [
-      "E",
       "C",
+      "E",
       "A"
      ],
      "e": "B = Acromioclavicular (AC) joint. Lateral clavicle meets the acromion.",
@@ -14280,8 +14280,8 @@
      "q": "Right pectoral girdle (anterior): what does B point to?",
      "a": "Acromioclavicular (AC) joint",
      "w": [
-      "Glenohumeral joint",
       "Sternoclavicular (SC) joint",
+      "Glenohumeral joint",
       "Clavicle"
      ],
      "e": "B = Acromioclavicular (AC) joint. Lateral clavicle meets the acromion.",
@@ -14294,8 +14294,8 @@
      "q": "Right pectoral girdle (anterior): what does C point to?",
      "a": "Glenohumeral joint",
      "w": [
-      "Sternoclavicular (SC) joint",
       "Acromioclavicular (AC) joint",
+      "Sternoclavicular (SC) joint",
       "Acromion process"
      ],
      "e": "C = Glenohumeral joint. Head of the humerus meets the glenoid fossa: the shoulder joint.",
@@ -14308,8 +14308,8 @@
      "q": "Right pectoral girdle (anterior): what does E point to?",
      "a": "Sternoclavicular (SC) joint",
      "w": [
-      "Acromioclavicular (AC) joint",
       "Glenohumeral joint",
+      "Acromioclavicular (AC) joint",
       "Clavicle"
      ],
      "e": "E = Sternoclavicular (SC) joint. Medial clavicle meets the manubrium.",
@@ -14336,8 +14336,8 @@
      "q": "Right pectoral girdle (anterior): which label is the sternoclavicular (SC) joint?",
      "a": "E",
      "w": [
-      "C",
       "B",
+      "C",
       "D"
      ],
      "e": "E = Sternoclavicular (SC) joint. Medial clavicle meets the manubrium.",
@@ -14574,8 +14574,8 @@
      "q": "Pelvis handout: what does A point to?",
      "a": "Ilium",
      "w": [
-      "Pubis",
       "Ischium",
+      "Pubis",
       "Greater sciatic notch"
      ],
      "e": "A = Ilium. Large upper wing of the coxal bone.",
@@ -14588,8 +14588,8 @@
      "q": "Pelvis handout: which label is the ilium?",
      "a": "A",
      "w": [
-      "C",
       "B",
+      "C",
       "#7"
      ],
      "e": "A = Ilium. Large upper wing of the coxal bone.",
@@ -14630,8 +14630,8 @@
      "q": "Pelvis handout: which label is the ischium?",
      "a": "B",
      "w": [
-      "A",
       "C",
+      "A",
       "E"
      ],
      "e": "B = Ischium. Lower posterior part of the coxal bone.",
@@ -14672,8 +14672,8 @@
      "q": "Pelvis handout: what does B point to?",
      "a": "Ischium",
      "w": [
-      "Pubis",
       "Ilium",
+      "Pubis",
       "Obturator foramen"
      ],
      "e": "B = Ischium. Lower posterior part of the coxal bone.",
@@ -25466,8 +25466,8 @@
      "q": "Pelvis handout: what does A point to?",
      "a": "Ilium",
      "w": [
-      "Ischium",
       "Pubis",
+      "Ischium",
       "AIIS (anterior inferior iliac spine)"
      ],
      "e": "A = Ilium. Large upper wing of the coxal bone.",
@@ -25481,8 +25481,8 @@
      "q": "Pelvis handout: which label is the ilium?",
      "a": "A",
      "w": [
-      "C",
       "B",
+      "C",
       "#13"
      ],
      "e": "A = Ilium. Large upper wing of the coxal bone.",
@@ -25496,8 +25496,8 @@
      "q": "Pelvis handout: what does B point to?",
      "a": "Ischium",
      "w": [
-      "Pubis",
       "Ilium",
+      "Pubis",
       "ASIS (anterior superior iliac spine)"
      ],
      "e": "B = Ischium. Lower posterior part of the coxal bone.",
@@ -25511,8 +25511,8 @@
      "q": "Pelvis handout: which label is the ischium?",
      "a": "B",
      "w": [
-      "C",
       "A",
+      "C",
       "#1"
      ],
      "e": "B = Ischium. Lower posterior part of the coxal bone.",
@@ -32567,6 +32567,7 @@
      "s": "L21, slides 38–39"
     }
    ],
+   "story": "r6",
    "cards": [
     {
      "topic": 1,

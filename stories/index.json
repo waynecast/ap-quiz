@@ -176,6 +176,15 @@
   "lecture_date": "2027-01-15"
  },
  {
+  "id": "r6",
+  "group": "review",
+  "num": 6,
+  "title": "Quiz #6 Review",
+  "subtitle": "The 25 review hints: memory tricks, then recall drills",
+  "lectures": "Lectures 18–21 · Quiz Tue 12/15",
+  "duration": 967.97
+ },
+ {
   "id": "calcium",
   "group": "thread",
   "num": 1,

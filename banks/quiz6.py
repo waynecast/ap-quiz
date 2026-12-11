@@ -406,4 +406,4 @@ add(25, "An arterial anastomosis is:", "A connection between arteries that gives
 QUIZ = {"id": "q6", "title": "A&P Quiz #6", "lectures": "Lectures 18–21",
         "units": {"L18": "Heart", "L19": "Conduction & Cardiac Cycle", "L20": "Heart Function", "L21": "Blood Vessels"},
         "note": "Quiz date: Tue 12/15. Topics follow the instructor's 25 review hints.",
-        "topics": TOPICS, "questions": B.Q, "guide": GUIDE}
+        "topics": TOPICS, "questions": B.Q, "guide": GUIDE, "story": "r6"}

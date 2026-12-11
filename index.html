@@ -414,6 +414,7 @@ async function today(){
     const z = QZ[q.id];
     cards.push(`<div class="today soft"><div class="kick">Quiz #${q.n} · ${esc(dayName(q.date))}</div><p><b>${esc(q.lectures)}</b></p>
       ${z ? `<button class="btn primary" data-q="${q.id}">Practice quiz<span class="sub">New random set every time</span></button>
+             ${z.story?`<a class="btn" style="text-decoration:none" href="story.html#${z.story}">Listen: quiz review<span class="sub">Memory tricks and recall drills</span></a>`:""}
              ${(z.guide||[]).length?`<a class="btn" style="text-decoration:none" href="#${q.id}-guide">Study guide<span class="sub">Every review topic with the answer</span></a>`:""}
              ${(z.cards||[]).length?`<a class="btn" style="text-decoration:none" href="#${q.id}-cards">Flashcards<span class="sub">${z.cards.length} cards</span></a>`:""}`
           : `<p class="small muted">The practice quiz opens once the study guide is out.</p>`}</div>`);
@@ -455,6 +456,7 @@ function quizHome(qz){
     <p class="muted">${esc(z.lectures)}. One question per study-guide topic, in order (1 → ${n}).</p>
     ${z.note?`<p class="small muted">${esc(z.note)}</p>`:""}
     <button class="btn primary" id="go">Start practice quiz<span class="sub">${n} questions · new random set every time</span></button>
+    ${z.story?`<a class="btn" style="text-decoration:none" href="story.html#${z.story}">Listen: quiz review<span class="sub">Narrated memory tricks and recall drills for every topic</span></a>`:""}
     ${(z.guide||[]).length?`<button class="btn" id="guide">Study guide<span class="sub">The ${n} review topics with answers and slide sources</span></button>`:""}
     ${(z.cards||[]).length?`<button class="btn" id="cards">Flashcards<span class="sub">${z.cards.length} cards · tap to flip, mark Got it or Again</span></button>`:""}
     <h2 style="margin-top:22px">Practice by subject</h2>
