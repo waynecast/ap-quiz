@@ -2,7 +2,7 @@ STORY = {
     "id": "r7", "group": "review", "num": 7,
     "title": "Quiz #7 Review",
     "subtitle": "The 25 review hints: memory tricks, then recall drills",
-    "lectures": "Digestive System 1 · Quiz Tue 12/22",
+    "lectures": "Lymphatic, Immune & Digestive System 1 · Quiz Tue 12/22",
     "scenes": [
         {"seg": "map", "lec": "Quiz #7 · Tue 12/22", "title": "How this review works", "img": None,
          "terms": ["25 hints", "Memory tricks", "Say it out loud"],

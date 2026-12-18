@@ -342,7 +342,7 @@ function chooser(){
   setHash("practice");
   const totalTopics = DATA.quizzes.reduce((n,z)=>n+topicNums(z.id).length,0);
   const btn = (z,primary)=>`
-    <button class="btn ${primary?"primary":""}" data-q="${z.id}">${esc(z.title)}<span class="sub">${esc(z.lectures)}: ${esc(Object.values(z.units).join(", "))}</span></button>`;
+    <button class="btn ${primary?"primary":""}" data-q="${z.id}">${esc(z.title)}<span class="sub">${esc(z.sub || (z.lectures + ": " + Object.values(z.units).join(", ")))}</span></button>`;
   const current = DATA.quizzes.filter(z=>!FIRST_HALF.has(z.id)).reverse();
   const earlier = DATA.quizzes.filter(z=>FIRST_HALF.has(z.id)).reverse();
   render(`
