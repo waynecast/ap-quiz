@@ -3,11 +3,12 @@
 Mobile-friendly practice quizzes for NYIM A&P.
 
 **Use it:** https://waynecast.github.io/ap-quiz/
-Direct links: [Quiz #6](https://waynecast.github.io/ap-quiz/#q6) · [Quiz #6 study guide](https://waynecast.github.io/ap-quiz/#q6-guide) · [Quiz #5](https://waynecast.github.io/ap-quiz/#q5) · [Midterm](https://waynecast.github.io/ap-quiz/#mid) · [Quiz #4](https://waynecast.github.io/ap-quiz/#q4) · [Quiz #3](https://waynecast.github.io/ap-quiz/#q3) · [Quiz #2](https://waynecast.github.io/ap-quiz/#q2) · [Quiz #1](https://waynecast.github.io/ap-quiz/#q1)
+Direct links: [Quiz #7](https://waynecast.github.io/ap-quiz/#q7) · [Quiz #7 study guide](https://waynecast.github.io/ap-quiz/#q7-guide) · [Quiz #6](https://waynecast.github.io/ap-quiz/#q6) · [Quiz #6 study guide](https://waynecast.github.io/ap-quiz/#q6-guide) · [Quiz #5](https://waynecast.github.io/ap-quiz/#q5) · [Midterm](https://waynecast.github.io/ap-quiz/#mid) · [Quiz #4](https://waynecast.github.io/ap-quiz/#q4) · [Quiz #3](https://waynecast.github.io/ap-quiz/#q3) · [Quiz #2](https://waynecast.github.io/ap-quiz/#q2) · [Quiz #1](https://waynecast.github.io/ap-quiz/#q1)
 
 | Quiz | Lectures | Subjects |
 |---|---|---|
-| **Quiz #6** | 18–21 | Heart, Conduction & Cardiac Cycle, Heart Function (CO, BP, hormones), Blood Vessels. 25 topics from the instructor's review hints, an in-app study guide, flashcards, and generated cardiac-output math |
+| **Quiz #7** | 22–25 | Lymphatic & Immune, Digestive I & II, vitamins. 25 topics from the instructor's review hints, an in-app study guide, flashcards, and a narrated quiz review |
+| Quiz #6 | 18–21 | Heart, Conduction & Cardiac Cycle, Heart Function (CO, BP, hormones), Blood Vessels. 25 topics from the instructor's review hints, an in-app study guide, flashcards, and generated cardiac-output math |
 | Quiz #5 | 13 | Muscle Tissue (quiz moved to Mon 12/7 and set to the Muscle Tissue lecture by the study guide) |
 | Midterm | 1–15 | 50-question practice midterm: 40 written questions across every lecture (extra weight on Muscle Tissue and Endocrine, which had no quiz), then 10 diagram questions on 2 of 4 diagrams (pelvis, scapula, tibia/fibula, humerus), a new pair each time |
 | Quiz #1 | 1–3 | Intro to A&P, Atoms & Molecules, Biochemistry & Cells |
@@ -29,7 +30,7 @@ Direct links: [Quiz #6](https://waynecast.github.io/ap-quiz/#q6) · [Quiz #6 stu
 
 ## Editing questions
 
-Each quiz has its own bank in `banks/` (`quiz1.py` … `quiz6.py`). Quiz #6's in-app study guide lives in `banks/guide_q6.py`. Diagram topics (Quiz #3 topics 12–25, Quiz #4 topics 11–25) are generated from the label keys in each bank and show the class handout image from `img/`. Quiz #4's keys match the completed class diagrams. Each question is one `add(...)` call:
+Each quiz has its own bank in `banks/` (`quiz1.py` … `quiz7.py`). The in-app study guides live in `banks/guide_q6.py` and `banks/guide_q7.py`. Diagram topics (Quiz #3 topics 12–25, Quiz #4 topics 11–25) are generated from the label keys in each bank and show the class handout image from `img/`. Quiz #4's keys match the completed class diagrams. Each question is one `add(...)` call:
 
 ```python
 add(TOPIC_NUMBER, "Question?", "Correct answer",

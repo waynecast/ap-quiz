@@ -33025,6 +33025,2946 @@
      "u": "L21"
     }
    ]
+  },
+  {
+   "id": "q7",
+   "title": "A&P Quiz #7",
+   "lectures": "Lectures 22–25",
+   "units": {
+    "L22": "Lymphatic & Immune",
+    "L23": "Digestive I",
+    "L24": "Digestive II",
+    "L25": "Nutrition (vitamins)"
+   },
+   "note": "Quiz date: Tue 12/22. Topics follow the instructor's 25 review hints.",
+   "topics": {
+    "1": "Two jobs of the lymphatic system",
+    "2": "Lymphatic vs. blood capillaries",
+    "3": "Primary vs. secondary lymphatic structures",
+    "4": "Right lymphatic duct vs. thoracic duct",
+    "5": "Signs of inflammation (rubor, calor, dolor)",
+    "6": "Layers of the GI wall, in order",
+    "7": "Regions of the stomach",
+    "8": "Technical name for chewing",
+    "9": "The esophageal hiatus",
+    "10": "Digestive enzymes and where they work",
+    "11": "What carbs, proteins and lipids break down into",
+    "12": "The peritoneum and its purpose",
+    "13": "Plicae circulares vs. rugae",
+    "14": "Small vs. large intestine sections",
+    "15": "Small intestine regions, in order",
+    "16": "Large intestine regions, in order",
+    "17": "Which enzyme breaks down what",
+    "18": "Fat-soluble vs. water-soluble vitamins",
+    "19": "Hormones of digestion",
+    "20": "Order nutrients are digested and absorbed",
+    "21": "Innate or adaptive? First-line barriers",
+    "22": "Innate or adaptive? Second-line cells",
+    "23": "Innate or adaptive? Inflammation and fever",
+    "24": "Innate or adaptive? T cells and B cells",
+    "25": "Innate, adaptive or both? Immunity types"
+   },
+   "questions": [
+    {
+     "topic": 1,
+     "q": "What are the two main jobs of the lymphatic system?",
+     "a": "Return excess tissue fluid to the blood, and defend the body (immunity)",
+     "w": [
+      "Pump blood and carry oxygen",
+      "Digest fats and store bile",
+      "Make red blood cells and clot blood"
+     ],
+     "e": "Drainage (fluid return) and defense.",
+     "s": "L22, slides 4–7",
+     "u": "L22"
+    },
+    {
+     "topic": 1,
+     "q": "Excess interstitial fluid that enters a lymphatic vessel is called:",
+     "a": "Lymph",
+     "w": [
+      "Plasma",
+      "Chyme",
+      "Serous fluid"
+     ],
+     "e": "Once tissue fluid is inside a lymphatic vessel, it's lymph.",
+     "s": "L22, slides 4–7",
+     "u": "L22"
+    },
+    {
+     "topic": 1,
+     "q": "Why does returning tissue fluid to the blood matter?",
+     "a": "It keeps blood volume up",
+     "w": [
+      "It lowers body temperature",
+      "It speeds up digestion",
+      "It makes new red blood cells"
+     ],
+     "e": "About 3 L a day leaks out of blood capillaries; lymph vessels bring it back.",
+     "s": "L22, slides 4–7",
+     "u": "L22"
+    },
+    {
+     "topic": 1,
+     "q": "If the lymphatic system can't drain an area, fluid builds up in the tissues. This is:",
+     "a": "Lymphedema",
+     "w": [
+      "Lymphoma",
+      "Cardiac tamponade",
+      "Pulmonary congestion"
+     ],
+     "e": "Lymphedema = swelling from poor lymph drainage.",
+     "s": "L22, slide 17",
+     "u": "L22"
+    },
+    {
+     "topic": 1,
+     "q": "The defense job of the lymphatic system includes:",
+     "a": "Housing immune cells and cleaning lymph in lymph nodes",
+     "w": [
+      "Pumping blood to the lungs",
+      "Producing digestive enzymes",
+      "Storing glycogen"
+     ],
+     "e": "Lymphatic organs make, mature and house immune cells; nodes filter lymph.",
+     "s": "L22, slides 4–7",
+     "u": "L22"
+    },
+    {
+     "topic": 1,
+     "q": "About how much fluid do lymphatic vessels return to the blood each day?",
+     "a": "About 3 liters",
+     "w": [
+      "About 30 mL",
+      "About 50 liters",
+      "About 300 liters"
+     ],
+     "e": "Roughly 3 L of fluid leaks from capillaries daily and is returned as lymph.",
+     "s": "L22, slides 4–7",
+     "u": "L22"
+    },
+    {
+     "topic": 2,
+     "q": "Where are lymphatic capillaries located?",
+     "a": "Between tissue cells, alongside blood capillaries",
+     "w": [
+      "Inside the heart chambers",
+      "Only in the bone marrow",
+      "Inside red blood cells"
+     ],
+     "e": "They weave between tissue cells and blood capillaries.",
+     "s": "L22, slides 8–10",
+     "u": "L22"
+    },
+    {
+     "topic": 2,
+     "q": "How is a lymphatic capillary different from a blood capillary?",
+     "a": "It is blind (closed) at one end and doesn't connect to blood capillaries",
+     "w": [
+      "It connects an arteriole directly to a venule",
+      "It has thick smooth muscle walls",
+      "It carries blood away from the heart"
+     ],
+     "e": "Blood capillaries are part of a loop; lymphatic capillaries start blind.",
+     "s": "L22, slides 8–10",
+     "u": "L22"
+    },
+    {
+     "topic": 2,
+     "q": "Which capillaries are MORE permeable?",
+     "a": "Lymphatic capillaries",
+     "w": [
+      "Blood capillaries",
+      "They are equally permeable",
+      "Neither lets fluid in"
+     ],
+     "e": "Lymphatic capillaries are extremely permeable.",
+     "s": "L22, slides 8–10",
+     "u": "L22"
+    },
+    {
+     "topic": 2,
+     "q": "What lets fluid into a lymphatic capillary but stops it leaking back out?",
+     "a": "Overlapping endothelial cells that act as one-way mini-valves",
+     "w": [
+      "Thick elastic walls",
+      "Heart pressure",
+      "Red blood cells plugging the gaps"
+     ],
+     "e": "The overlapping edges flap open inward only.",
+     "s": "L22, slides 8–10",
+     "u": "L22"
+    },
+    {
+     "topic": 2,
+     "q": "What moves lymph forward, since there's no pump?",
+     "a": "Skeletal muscle contraction and breathing, with one-way valves",
+     "w": [
+      "The heart's left ventricle",
+      "Gravity alone",
+      "Peristalsis of the stomach"
+     ],
+     "e": "Lymph flow is low-pressure and one way, toward the heart.",
+     "s": "L22, slides 8–10",
+     "u": "L22"
+    },
+    {
+     "topic": 2,
+     "q": "Which statement is TRUE?",
+     "a": "Blood capillaries are pumped by the heart; lymphatic capillaries are not",
+     "w": [
+      "Both are pumped by the heart",
+      "Lymphatic capillaries carry red blood cells",
+      "Lymph flows in both directions"
+     ],
+     "e": "Lymph moves one way, toward the heart, without a pump.",
+     "s": "L22, slides 8–10",
+     "u": "L22"
+    },
+    {
+     "topic": 3,
+     "q": "Which is a PRIMARY lymphatic structure?",
+     "a": "Thymus",
+     "w": [
+      "Lymph node",
+      "Spleen",
+      "Tonsil"
+     ],
+     "e": "Primary structures make or mature lymphocytes: red bone marrow and thymus.",
+     "s": "L22, slides 18–19",
+     "u": "L22"
+    },
+    {
+     "topic": 3,
+     "q": "Lymph nodes are:",
+     "a": "Secondary lymphatic structures",
+     "w": [
+      "Primary lymphatic structures",
+      "Digestive organs",
+      "Endocrine glands"
+     ],
+     "e": "Secondary: WBCs pass through and immune responses start.",
+     "s": "L22, slides 20–23",
+     "u": "L22"
+    },
+    {
+     "topic": 3,
+     "q": "What do primary lymphatic structures do?",
+     "a": "Make and mature the lymphocytes (WBCs)",
+     "w": [
+      "Filter lymph and house WBCs that pass through",
+      "Store bile",
+      "Absorb fats"
+     ],
+     "e": "Primary = production.",
+     "s": "L22, slides 18–19",
+     "u": "L22"
+    },
+    {
+     "topic": 3,
+     "q": "What happens in secondary lymphatic structures?",
+     "a": "WBCs pass through and immune responses start",
+     "w": [
+      "Stem cells first make all blood cells",
+      "T cells first mature",
+      "Digestive enzymes are made"
+     ],
+     "e": "Nodes, spleen, tonsils and MALT house immune cells.",
+     "s": "L22, slides 20–29",
+     "u": "L22"
+    },
+    {
+     "topic": 3,
+     "q": "Red bone marrow is a primary lymphatic structure because it:",
+     "a": "Makes all the formed elements, including lymphocytes",
+     "w": [
+      "Filters old red blood cells",
+      "Traps bacteria in the throat",
+      "Stores lymph"
+     ],
+     "e": "Every blood cell starts in red bone marrow.",
+     "s": "L22, slides 18–19",
+     "u": "L22"
+    },
+    {
+     "topic": 3,
+     "q": "Where do T cells mature?",
+     "a": "Thymus",
+     "w": [
+      "Spleen",
+      "Tonsils",
+      "Peyer's patches"
+     ],
+     "e": "T for Thymus.",
+     "s": "L22, slides 18–19",
+     "u": "L22"
+    },
+    {
+     "topic": 3,
+     "q": "Which group is ALL secondary lymphatic structures?",
+     "a": "Lymph nodes, spleen, tonsils, Peyer's patches",
+     "w": [
+      "Thymus, red bone marrow, spleen",
+      "Thymus, lymph nodes, tonsils",
+      "Red bone marrow, appendix, thymus"
+     ],
+     "e": "Only the thymus and red bone marrow are primary.",
+     "s": "L22, slides 18–29",
+     "u": "L22"
+    },
+    {
+     "topic": 4,
+     "q": "The right lymphatic duct drains:",
+     "a": "The right upper quadrant: right head, neck, arm and thorax",
+     "w": [
+      "The whole right side of the body",
+      "Both legs and the abdomen",
+      "The left arm only"
+     ],
+     "e": "Just one quarter of the body.",
+     "s": "L22, slides 11–16",
+     "u": "L22"
+    },
+    {
+     "topic": 4,
+     "q": "The thoracic duct drains:",
+     "a": "Everything except the right upper quadrant",
+     "w": [
+      "Only the right arm",
+      "Only the head",
+      "Only the lungs"
+     ],
+     "e": "Left upper quadrant, abdomen and both legs: about three quarters of the body.",
+     "s": "L22, slides 11–16",
+     "u": "L22"
+    },
+    {
+     "topic": 4,
+     "q": "Which is the largest lymphatic duct?",
+     "a": "Thoracic duct",
+     "w": [
+      "Right lymphatic duct",
+      "Cisterna chyli",
+      "Jugular trunk"
+     ],
+     "e": "The thoracic (left) duct is the largest.",
+     "s": "L22, slides 11–16",
+     "u": "L22"
+    },
+    {
+     "topic": 4,
+     "q": "The thoracic duct begins at a sac called the:",
+     "a": "Cisterna chyli",
+     "w": [
+      "Esophageal hiatus",
+      "Ileocecal valve",
+      "Pericardial cavity"
+     ],
+     "e": "It collects lymph from the small intestine and both legs.",
+     "s": "L22, slides 11–16",
+     "u": "L22"
+    },
+    {
+     "topic": 4,
+     "q": "Lymph from the LEFT leg reaches the blood through the:",
+     "a": "Thoracic duct",
+     "w": [
+      "Right lymphatic duct",
+      "Hepatic portal vein",
+      "Pulmonary vein"
+     ],
+     "e": "Both legs drain to the thoracic duct.",
+     "s": "L22, slides 11–16",
+     "u": "L22"
+    },
+    {
+     "topic": 4,
+     "q": "Where do the lymphatic ducts empty?",
+     "a": "Into veins where the internal jugular and subclavian veins meet",
+     "w": [
+      "Into the right atrium directly",
+      "Into the stomach",
+      "Into the aorta"
+     ],
+     "e": "Right duct on the right side, thoracic duct on the left.",
+     "s": "L22, slides 11–16",
+     "u": "L22"
+    },
+    {
+     "topic": 5,
+     "q": "Rubor means:",
+     "a": "Redness",
+     "w": [
+      "Heat",
+      "Pain",
+      "Swelling"
+     ],
+     "e": "Rubor = red.",
+     "s": "L22, slides 37–38",
+     "u": "L22"
+    },
+    {
+     "topic": 5,
+     "q": "Calor means:",
+     "a": "Heat",
+     "w": [
+      "Redness",
+      "Pain",
+      "Loss of function"
+     ],
+     "e": "Calor = heat (think calories).",
+     "s": "L22, slides 37–38",
+     "u": "L22"
+    },
+    {
+     "topic": 5,
+     "q": "Dolor means:",
+     "a": "Pain",
+     "w": [
+      "Heat",
+      "Swelling",
+      "Redness"
+     ],
+     "e": "Dolor = pain.",
+     "s": "L22, slides 37–38",
+     "u": "L22"
+    },
+    {
+     "topic": 5,
+     "q": "Which of these is NOT a cardinal sign of inflammation?",
+     "a": "Fever throughout the whole body",
+     "w": [
+      "Redness",
+      "Swelling",
+      "Pain"
+     ],
+     "e": "The cardinal signs are local: redness, heat, swelling, pain (and loss of function).",
+     "s": "L22, slides 37–38",
+     "u": "L22"
+    },
+    {
+     "topic": 5,
+     "q": "Which chemical causes the redness, heat and swelling of inflammation?",
+     "a": "Histamine",
+     "w": [
+      "Insulin",
+      "Pepsin",
+      "Bile"
+     ],
+     "e": "Histamine dilates vessels and makes capillaries leaky. Kinins cause the pain.",
+     "s": "L22, slides 37–38",
+     "u": "L22"
+    },
+    {
+     "topic": 5,
+     "q": "Tumor, as a sign of inflammation, means:",
+     "a": "Swelling",
+     "w": [
+      "Cancer",
+      "Pain",
+      "Redness"
+     ],
+     "e": "In this context tumor = swelling, not a growth.",
+     "s": "L22, slides 37–38",
+     "u": "L22"
+    },
+    {
+     "topic": 5,
+     "q": "Loss of function in an inflamed joint comes from:",
+     "a": "Swelling and pain together",
+     "w": [
+      "Redness alone",
+      "Low blood sugar",
+      "Fat-soluble vitamins"
+     ],
+     "e": "Swelling plus pain limit movement.",
+     "s": "L22, slides 37–38",
+     "u": "L22"
+    },
+    {
+     "topic": 6,
+     "q": "Which GI layer touches the lumen?",
+     "a": "Mucosa",
+     "w": [
+      "Submucosa",
+      "Muscularis externa",
+      "Serosa"
+     ],
+     "e": "The mucosa lines the lumen.",
+     "s": "L23, slides 14–15",
+     "u": "L23"
+    },
+    {
+     "topic": 6,
+     "q": "Put the GI wall layers in order from the lumen outward:",
+     "a": "Mucosa, submucosa, muscularis externa, serosa/adventitia",
+     "w": [
+      "Serosa, muscularis externa, submucosa, mucosa",
+      "Submucosa, mucosa, serosa, muscularis externa",
+      "Mucosa, muscularis externa, submucosa, serosa"
+     ],
+     "e": "My Sister Makes Sandwiches.",
+     "s": "L23, slides 14–21",
+     "u": "L23"
+    },
+    {
+     "topic": 6,
+     "q": "Which is the outermost layer of the GI wall?",
+     "a": "Serosa / adventitia",
+     "w": [
+      "Mucosa",
+      "Submucosa",
+      "Lamina propria"
+     ],
+     "e": "Serosa below the diaphragm; adventitia on the esophagus.",
+     "s": "L23, slides 20–21",
+     "u": "L23"
+    },
+    {
+     "topic": 6,
+     "q": "Which layer is responsible for motility (moving food along)?",
+     "a": "Muscularis externa",
+     "w": [
+      "Mucosa",
+      "Serosa",
+      "Submucosa"
+     ],
+     "e": "Inner circular and outer longitudinal smooth muscle.",
+     "s": "L23, slides 16–19",
+     "u": "L23"
+    },
+    {
+     "topic": 6,
+     "q": "Which layer holds nerves, large blood vessels, lymphatics and glands?",
+     "a": "Submucosa",
+     "w": [
+      "Mucosa",
+      "Serosa",
+      "Muscularis externa"
+     ],
+     "e": "Areolar connective tissue just outside the mucosa.",
+     "s": "L23, slides 16–19",
+     "u": "L23"
+    },
+    {
+     "topic": 6,
+     "q": "Which layer comes right after the mucosa, moving outward?",
+     "a": "Submucosa",
+     "w": [
+      "Serosa",
+      "Muscularis externa",
+      "Peritoneum"
+     ],
+     "e": "Sub- means under: it sits right under the mucosa.",
+     "s": "L23, slides 16–19",
+     "u": "L23"
+    },
+    {
+     "topic": 7,
+     "q": "Put the stomach regions in order, from the esophagus:",
+     "a": "Cardia, fundus, body, pylorus",
+     "w": [
+      "Fundus, cardia, pylorus, body",
+      "Pylorus, body, fundus, cardia",
+      "Body, cardia, fundus, pylorus"
+     ],
+     "e": "Can Fred Bring Pizza?",
+     "s": "L23, slides 34–36",
+     "u": "L23"
+    },
+    {
+     "topic": 7,
+     "q": "Which stomach region is the dome above the entry?",
+     "a": "Fundus",
+     "w": [
+      "Cardia",
+      "Pylorus",
+      "Body"
+     ],
+     "e": "The fundus bulges up beside the cardia.",
+     "s": "L23, slides 34–36",
+     "u": "L23"
+    },
+    {
+     "topic": 7,
+     "q": "Which stomach region empties into the duodenum?",
+     "a": "Pylorus",
+     "w": [
+      "Cardia",
+      "Fundus",
+      "Body"
+     ],
+     "e": "The pylorus funnels chyme through the pyloric sphincter.",
+     "s": "L23, slides 34–36",
+     "u": "L23"
+    },
+    {
+     "topic": 7,
+     "q": "Which region is the narrow entry from the esophagus?",
+     "a": "Cardia",
+     "w": [
+      "Fundus",
+      "Body",
+      "Pylorus"
+     ],
+     "e": "Cardia sits near the heart (cardi-).",
+     "s": "L23, slides 34–36",
+     "u": "L23"
+    },
+    {
+     "topic": 7,
+     "q": "Which is the largest region of the stomach?",
+     "a": "Body",
+     "w": [
+      "Cardia",
+      "Pylorus",
+      "Fundus"
+     ],
+     "e": "The body is the main middle portion.",
+     "s": "L23, slides 34–36",
+     "u": "L23"
+    },
+    {
+     "topic": 7,
+     "q": "Which sphincter controls emptying of the stomach into the small intestine?",
+     "a": "Pyloric sphincter",
+     "w": [
+      "Cardiac sphincter",
+      "Ileocecal valve",
+      "Anal sphincter"
+     ],
+     "e": "The cardiac sphincter guards the entry; the pyloric guards the exit.",
+     "s": "L23, slides 37–38",
+     "u": "L23"
+    },
+    {
+     "topic": 8,
+     "q": "What is the technical name for chewing?",
+     "a": "Mastication",
+     "w": [
+      "Deglutition",
+      "Peristalsis",
+      "Defecation"
+     ],
+     "e": "Mastication = chewing.",
+     "s": "L23, slides 26–29",
+     "u": "L23"
+    },
+    {
+     "topic": 8,
+     "q": "Deglutition means:",
+     "a": "Swallowing",
+     "w": [
+      "Chewing",
+      "Vomiting",
+      "Absorbing"
+     ],
+     "e": "Don't mix it up with mastication (chewing).",
+     "s": "L23, slides 26–29",
+     "u": "L23"
+    },
+    {
+     "topic": 8,
+     "q": "Mastication is which kind of digestion?",
+     "a": "Mechanical",
+     "w": [
+      "Chemical",
+      "Hormonal",
+      "Enzymatic"
+     ],
+     "e": "Chewing breaks food into smaller pieces.",
+     "s": "L23, slides 26–29",
+     "u": "L23"
+    },
+    {
+     "topic": 8,
+     "q": "What does mastication do for digestion?",
+     "a": "Increases the food's surface area for enzymes",
+     "w": [
+      "Absorbs nutrients into the blood",
+      "Kills all bacteria",
+      "Activates pepsin"
+     ],
+     "e": "Smaller pieces = more surface for enzymes.",
+     "s": "L23, slides 26–29",
+     "u": "L23"
+    },
+    {
+     "topic": 8,
+     "q": "A client says chewing hurts near the jaw joint. Which process is affected?",
+     "a": "Mastication",
+     "w": [
+      "Deglutition",
+      "Defecation",
+      "Segmentation"
+     ],
+     "e": "Chewing = mastication.",
+     "s": "L23, slides 26–29",
+     "u": "L23"
+    },
+    {
+     "topic": 9,
+     "q": "What passes through the esophageal hiatus?",
+     "a": "The esophagus",
+     "w": [
+      "The aorta's coronary branches",
+      "The trachea",
+      "The spinal cord"
+     ],
+     "e": "The hiatus is the opening in the diaphragm for the esophagus.",
+     "s": "L23, slides 32–33",
+     "u": "L23"
+    },
+    {
+     "topic": 9,
+     "q": "The esophageal hiatus is an opening in the:",
+     "a": "Diaphragm",
+     "w": [
+      "Stomach wall",
+      "Pyloric sphincter",
+      "Pericardium"
+     ],
+     "e": "It lets the esophagus pass from the thorax into the abdomen.",
+     "s": "L23, slides 32–33",
+     "u": "L23"
+    },
+    {
+     "topic": 9,
+     "q": "In a hiatal hernia, what pushes up through the hiatus?",
+     "a": "Part of the stomach",
+     "w": [
+      "The liver",
+      "The small intestine",
+      "The spleen"
+     ],
+     "e": "The stomach slides up into the thoracic cavity.",
+     "s": "L23, slides 32–33",
+     "u": "L23"
+    },
+    {
+     "topic": 9,
+     "q": "The esophageal hiatus connects which two body cavities?",
+     "a": "Thoracic and abdominal",
+     "w": [
+      "Cranial and thoracic",
+      "Abdominal and pelvic",
+      "Pericardial and pleural"
+     ],
+     "e": "The diaphragm separates thorax from abdomen.",
+     "s": "L23, slides 32–33",
+     "u": "L23"
+    },
+    {
+     "topic": 9,
+     "q": "A hiatal hernia moves part of the stomach into the:",
+     "a": "Thoracic cavity",
+     "w": [
+      "Pelvic cavity",
+      "Cranial cavity",
+      "Small intestine"
+     ],
+     "e": "Up through the diaphragm.",
+     "s": "L23, slides 32–33",
+     "u": "L23"
+    },
+    {
+     "topic": 10,
+     "q": "Where is pepsin found?",
+     "a": "Stomach",
+     "w": [
+      "Mouth",
+      "Small intestine",
+      "Large intestine"
+     ],
+     "e": "Chief cells release pepsinogen; HCl activates it to pepsin.",
+     "s": "L23, slides 39–42",
+     "u": "L23"
+    },
+    {
+     "topic": 10,
+     "q": "Where does salivary amylase work?",
+     "a": "Mouth",
+     "w": [
+      "Stomach",
+      "Large intestine",
+      "Gallbladder"
+     ],
+     "e": "It starts carbohydrate digestion in the mouth.",
+     "s": "L23, slides 26–29",
+     "u": "L23"
+    },
+    {
+     "topic": 10,
+     "q": "Which organ makes trypsin (as trypsinogen)?",
+     "a": "Pancreas",
+     "w": [
+      "Stomach",
+      "Liver",
+      "Salivary glands"
+     ],
+     "e": "Trypsin works in the small intestine.",
+     "s": "L24, slides 22–24",
+     "u": "L24"
+    },
+    {
+     "topic": 10,
+     "q": "Where does pancreatic lipase do its work?",
+     "a": "Small intestine",
+     "w": [
+      "Stomach",
+      "Mouth",
+      "Esophagus"
+     ],
+     "e": "Pancreatic juice reaches the duodenum.",
+     "s": "L24, slides 22–24",
+     "u": "L24"
+    },
+    {
+     "topic": 10,
+     "q": "Which cells make pepsinogen?",
+     "a": "Chief cells",
+     "w": [
+      "Parietal cells",
+      "G cells",
+      "Goblet cells"
+     ],
+     "e": "Parietal cells make HCl, which activates it.",
+     "s": "L23, slides 39–42",
+     "u": "L23"
+    },
+    {
+     "topic": 10,
+     "q": "What activates pepsinogen into pepsin?",
+     "a": "Hydrochloric acid (HCl)",
+     "w": [
+      "Bile",
+      "Insulin",
+      "Salivary amylase"
+     ],
+     "e": "The acid in the stomach converts it.",
+     "s": "L23, slides 39–42",
+     "u": "L23"
+    },
+    {
+     "topic": 10,
+     "q": "Which organ makes enzymes for EVERY type of macronutrient?",
+     "a": "Pancreas",
+     "w": [
+      "Stomach",
+      "Liver",
+      "Gallbladder"
+     ],
+     "e": "Amylase, trypsin, lipase and nucleases.",
+     "s": "L24, slides 22–24",
+     "u": "L24"
+    },
+    {
+     "topic": 11,
+     "q": "Carbohydrates break down into:",
+     "a": "Glucose (simple sugars)",
+     "w": [
+      "Amino acids",
+      "Fatty acids and glycerol",
+      "Nucleotides"
+     ],
+     "e": "All sugars except cellulose end up as glucose.",
+     "s": "L25, slide 5",
+     "u": "L25"
+    },
+    {
+     "topic": 11,
+     "q": "Proteins break down into:",
+     "a": "Amino acids",
+     "w": [
+      "Glucose",
+      "Fatty acids and glycerol",
+      "Bile salts"
+     ],
+     "e": "Amino acids are protein building blocks.",
+     "s": "L25, slides 6–7",
+     "u": "L25"
+    },
+    {
+     "topic": 11,
+     "q": "Lipids break down into:",
+     "a": "Fatty acids and glycerol",
+     "w": [
+      "Amino acids",
+      "Glucose",
+      "Cholesterol only"
+     ],
+     "e": "Lipase splits fats into fatty acids and glycerol.",
+     "s": "L25, slides 8–10",
+     "u": "L25"
+    },
+    {
+     "topic": 11,
+     "q": "Amino acids come from digesting:",
+     "a": "Proteins",
+     "w": [
+      "Carbohydrates",
+      "Lipids",
+      "Vitamins"
+     ],
+     "e": "Protein → amino acids.",
+     "s": "L25, slides 6–7",
+     "u": "L25"
+    },
+    {
+     "topic": 11,
+     "q": "Glycerol comes from digesting:",
+     "a": "Lipids (fats)",
+     "w": [
+      "Proteins",
+      "Starch",
+      "Vitamin C"
+     ],
+     "e": "Fats → fatty acids + glycerol.",
+     "s": "L25, slides 8–10",
+     "u": "L25"
+    },
+    {
+     "topic": 11,
+     "q": "Which pairing is correct?",
+     "a": "Starch → glucose",
+     "w": [
+      "Protein → glucose",
+      "Fat → amino acids",
+      "Starch → fatty acids"
+     ],
+     "e": "Carbs → glucose; protein → amino acids; fat → fatty acids + glycerol.",
+     "s": "L23, slides 4–6",
+     "u": "L23"
+    },
+    {
+     "topic": 12,
+     "q": "What is the peritoneum?",
+     "a": "The serous membrane of the abdominal cavity",
+     "w": [
+      "The innermost layer of the stomach",
+      "The muscle that separates thorax and abdomen",
+      "A lymph node in the intestine"
+     ],
+     "e": "Serous membrane: parietal and visceral layers.",
+     "s": "L23, slides 20–21",
+     "u": "L23"
+    },
+    {
+     "topic": 12,
+     "q": "What is the main purpose of the peritoneum's serous fluid?",
+     "a": "Reduce friction between the organs and the abdominal wall",
+     "w": [
+      "Digest fats",
+      "Make antibodies",
+      "Absorb nutrients"
+     ],
+     "e": "Serous fluid lubricates.",
+     "s": "L23, slides 20–21",
+     "u": "L23"
+    },
+    {
+     "topic": 12,
+     "q": "The parietal peritoneum lines the:",
+     "a": "Abdominal wall",
+     "w": [
+      "Outer surface of the organs",
+      "Inside of the stomach",
+      "Heart"
+     ],
+     "e": "Parietal = wall.",
+     "s": "L23, slides 20–21",
+     "u": "L23"
+    },
+    {
+     "topic": 12,
+     "q": "The visceral peritoneum covering the organs is also called the:",
+     "a": "Serosa",
+     "w": [
+      "Mucosa",
+      "Submucosa",
+      "Lamina propria"
+     ],
+     "e": "It's the outer layer of GI organs below the diaphragm.",
+     "s": "L23, slides 20–21",
+     "u": "L23"
+    },
+    {
+     "topic": 12,
+     "q": "Inflammation of the peritoneum, as after a ruptured appendix, is:",
+     "a": "Peritonitis",
+     "w": [
+      "Pericarditis",
+      "Gastritis",
+      "Lymphedema"
+     ],
+     "e": "Bacteria spill into the abdomen.",
+     "s": "L24, slide 9",
+     "u": "L24"
+    },
+    {
+     "topic": 12,
+     "q": "The space between the parietal and visceral peritoneum is the:",
+     "a": "Peritoneal cavity",
+     "w": [
+      "Pericardial cavity",
+      "Lumen",
+      "Cisterna chyli"
+     ],
+     "e": "It holds a thin layer of serous fluid.",
+     "s": "L23, slides 20–21",
+     "u": "L23"
+    },
+    {
+     "topic": 13,
+     "q": "Rugae are found in the:",
+     "a": "Stomach",
+     "w": [
+      "Small intestine",
+      "Large intestine",
+      "Esophagus"
+     ],
+     "e": "Folds that let the stomach stretch.",
+     "s": "L23, slides 37–38",
+     "u": "L23"
+    },
+    {
+     "topic": 13,
+     "q": "Plicae circulares are found in the:",
+     "a": "Small intestine",
+     "w": [
+      "Stomach",
+      "Large intestine",
+      "Mouth"
+     ],
+     "e": "Most numerous in the duodenum and jejunum.",
+     "s": "L24, slides 7–8",
+     "u": "L24"
+    },
+    {
+     "topic": 13,
+     "q": "What is the job of rugae?",
+     "a": "Let the stomach stretch to hold more food",
+     "w": [
+      "Absorb nutrients",
+      "Slow chyme like speed bumps",
+      "Make bile"
+     ],
+     "e": "They flatten as the stomach fills.",
+     "s": "L23, slides 37–38",
+     "u": "L23"
+    },
+    {
+     "topic": 13,
+     "q": "What is the job of plicae circulares?",
+     "a": "Slow chyme and add surface area for absorption",
+     "w": [
+      "Let the stomach stretch",
+      "Make hydrochloric acid",
+      "Store feces"
+     ],
+     "e": "Speed bumps that increase surface area.",
+     "s": "L24, slides 7–8",
+     "u": "L24"
+    },
+    {
+     "topic": 13,
+     "q": "Which folds are permanent and include the submucosa?",
+     "a": "Plicae circulares",
+     "w": [
+      "Rugae",
+      "Haustra",
+      "Villi"
+     ],
+     "e": "Rugae are mucosal folds that disappear when the stomach is full.",
+     "s": "L24, slides 7–8",
+     "u": "L24"
+    },
+    {
+     "topic": 13,
+     "q": "Rugae are visible:",
+     "a": "Only when the stomach is empty",
+     "w": [
+      "Only when the stomach is full",
+      "Only in the small intestine",
+      "All the time, never changing"
+     ],
+     "e": "They flatten out as the stomach stretches.",
+     "s": "L23, slides 37–38",
+     "u": "L23"
+    },
+    {
+     "topic": 13,
+     "q": "Put these in order from largest to smallest: villi, microvilli, plicae circulares",
+     "a": "Plicae circulares, villi, microvilli",
+     "w": [
+      "Villi, plicae circulares, microvilli",
+      "Microvilli, villi, plicae circulares",
+      "Villi, microvilli, plicae circulares"
+     ],
+     "e": "Three levels of folding add surface area.",
+     "s": "L24, slides 7–8",
+     "u": "L24"
+    },
+    {
+     "topic": 14,
+     "q": "Which is part of the SMALL intestine?",
+     "a": "Jejunum",
+     "w": [
+      "Cecum",
+      "Sigmoid colon",
+      "Rectum"
+     ],
+     "e": "Duodenum, jejunum, ileum.",
+     "s": "L24, slides 5–6",
+     "u": "L24"
+    },
+    {
+     "topic": 14,
+     "q": "Which is part of the LARGE intestine?",
+     "a": "Cecum",
+     "w": [
+      "Duodenum",
+      "Ileum",
+      "Jejunum"
+     ],
+     "e": "The large intestine starts at the cecum.",
+     "s": "L24, slides 9–14",
+     "u": "L24"
+    },
+    {
+     "topic": 14,
+     "q": "The appendix hangs from the:",
+     "a": "Cecum",
+     "w": [
+      "Duodenum",
+      "Sigmoid colon",
+      "Stomach"
+     ],
+     "e": "In the lower right quadrant.",
+     "s": "L24, slide 9",
+     "u": "L24"
+    },
+    {
+     "topic": 14,
+     "q": "Which valve separates the small and large intestine?",
+     "a": "Ileocecal valve",
+     "w": [
+      "Pyloric sphincter",
+      "Cardiac sphincter",
+      "Mitral valve"
+     ],
+     "e": "Between the ileum and the cecum.",
+     "s": "L24, slides 5–6",
+     "u": "L24"
+    },
+    {
+     "topic": 14,
+     "q": "Which group lists ONLY small intestine sections?",
+     "a": "Duodenum, jejunum, ileum",
+     "w": [
+      "Cecum, colon, rectum",
+      "Duodenum, cecum, ileum",
+      "Jejunum, sigmoid colon, rectum"
+     ],
+     "e": "Don't Jump In.",
+     "s": "L24, slides 5–6",
+     "u": "L24"
+    },
+    {
+     "topic": 14,
+     "q": "Which group lists ONLY large intestine sections?",
+     "a": "Cecum, colon, rectum, anal canal",
+     "w": [
+      "Duodenum, jejunum, ileum",
+      "Ileum, cecum, duodenum",
+      "Pylorus, colon, rectum"
+     ],
+     "e": "The large intestine runs from cecum to anal canal.",
+     "s": "L24, slides 9–14",
+     "u": "L24"
+    },
+    {
+     "topic": 15,
+     "q": "Put the small intestine regions in order:",
+     "a": "Duodenum, jejunum, ileum",
+     "w": [
+      "Jejunum, duodenum, ileum",
+      "Ileum, jejunum, duodenum",
+      "Duodenum, ileum, jejunum"
+     ],
+     "e": "Don't Jump In.",
+     "s": "L24, slides 5–6",
+     "u": "L24"
+    },
+    {
+     "topic": 15,
+     "q": "Which is the FIRST part of the small intestine?",
+     "a": "Duodenum",
+     "w": [
+      "Jejunum",
+      "Ileum",
+      "Cecum"
+     ],
+     "e": "It receives chyme from the pylorus.",
+     "s": "L24, slides 5–6",
+     "u": "L24"
+    },
+    {
+     "topic": 15,
+     "q": "Which is the LAST (and longest) part of the small intestine?",
+     "a": "Ileum",
+     "w": [
+      "Duodenum",
+      "Jejunum",
+      "Cecum"
+     ],
+     "e": "About 11 feet; ends at the ileocecal valve.",
+     "s": "L24, slides 5–6",
+     "u": "L24"
+    },
+    {
+     "topic": 15,
+     "q": "Which section is in the middle of the small intestine?",
+     "a": "Jejunum",
+     "w": [
+      "Duodenum",
+      "Ileum",
+      "Transverse colon"
+     ],
+     "e": "Duodenum → jejunum → ileum.",
+     "s": "L24, slides 5–6",
+     "u": "L24"
+    },
+    {
+     "topic": 15,
+     "q": "Which part of the small intestine receives bile and pancreatic juice?",
+     "a": "Duodenum",
+     "w": [
+      "Jejunum",
+      "Ileum",
+      "Cecum"
+     ],
+     "e": "It wraps around the head of the pancreas.",
+     "s": "L24, slides 5–6",
+     "u": "L24"
+    },
+    {
+     "topic": 15,
+     "q": "Which part of the small intestine has the most villi?",
+     "a": "Jejunum",
+     "w": [
+      "Duodenum",
+      "Ileum",
+      "Cecum"
+     ],
+     "e": "The jejunum is the main absorption zone.",
+     "s": "L24, slides 5–6",
+     "u": "L24"
+    },
+    {
+     "topic": 16,
+     "q": "What comes right after the cecum?",
+     "a": "Ascending colon",
+     "w": [
+      "Transverse colon",
+      "Sigmoid colon",
+      "Ileum"
+     ],
+     "e": "Cecum → ascending → transverse → descending → sigmoid.",
+     "s": "L24, slides 9–14",
+     "u": "L24"
+    },
+    {
+     "topic": 16,
+     "q": "What comes right after the transverse colon?",
+     "a": "Descending colon",
+     "w": [
+      "Ascending colon",
+      "Sigmoid colon",
+      "Rectum"
+     ],
+     "e": "Transverse → descending → sigmoid.",
+     "s": "L24, slides 10–14",
+     "u": "L24"
+    },
+    {
+     "topic": 16,
+     "q": "Which part of the colon connects to the rectum?",
+     "a": "Sigmoid colon",
+     "w": [
+      "Ascending colon",
+      "Transverse colon",
+      "Cecum"
+     ],
+     "e": "The S-shaped sigmoid leads into the rectum.",
+     "s": "L24, slides 10–14",
+     "u": "L24"
+    },
+    {
+     "topic": 16,
+     "q": "Put the large intestine in order:",
+     "a": "Cecum, ascending, transverse, descending, sigmoid, rectum, anal canal",
+     "w": [
+      "Cecum, descending, transverse, ascending, sigmoid, rectum, anal canal",
+      "Ascending, cecum, transverse, sigmoid, descending, rectum, anal canal",
+      "Rectum, sigmoid, descending, transverse, ascending, cecum, anal canal"
+     ],
+     "e": "Cats Always Take Dogs' Snacks Right Away.",
+     "s": "L24, slides 9–14",
+     "u": "L24"
+    },
+    {
+     "topic": 16,
+     "q": "Which is the LAST part of the large intestine?",
+     "a": "Anal canal",
+     "w": [
+      "Rectum",
+      "Sigmoid colon",
+      "Cecum"
+     ],
+     "e": "Rectum → anal canal.",
+     "s": "L24, slides 10–14",
+     "u": "L24"
+    },
+    {
+     "topic": 16,
+     "q": "The hepatic (right colic) flexure is the bend between the:",
+     "a": "Ascending and transverse colon",
+     "w": [
+      "Transverse and descending colon",
+      "Descending and sigmoid colon",
+      "Ileum and cecum"
+     ],
+     "e": "It sits near the liver.",
+     "s": "L24, slides 10–14",
+     "u": "L24"
+    },
+    {
+     "topic": 16,
+     "q": "In abdominal massage you follow the colon in order. Which direction does the ascending colon run?",
+     "a": "Up the right side",
+     "w": [
+      "Down the left side",
+      "Across the top",
+      "Down the right side"
+     ],
+     "e": "Ascending = up the right; transverse = across; descending = down the left.",
+     "s": "L24, slides 10–14",
+     "u": "L24"
+    },
+    {
+     "topic": 17,
+     "q": "Amylase breaks down:",
+     "a": "Carbohydrates (starch)",
+     "w": [
+      "Proteins",
+      "Lipids",
+      "Nucleic acids"
+     ],
+     "e": "Salivary and pancreatic amylase both digest carbs.",
+     "s": "L23, slides 26–29",
+     "u": "L23"
+    },
+    {
+     "topic": 17,
+     "q": "Pepsin breaks down:",
+     "a": "Proteins",
+     "w": [
+      "Carbohydrates",
+      "Lipids",
+      "Vitamins"
+     ],
+     "e": "Pepsin starts protein digestion in the stomach.",
+     "s": "L23, slides 39–42",
+     "u": "L23"
+    },
+    {
+     "topic": 17,
+     "q": "Trypsin breaks down:",
+     "a": "Proteins",
+     "w": [
+      "Fats",
+      "Starch",
+      "DNA"
+     ],
+     "e": "A pancreatic protein enzyme.",
+     "s": "L24, slides 22–24",
+     "u": "L24"
+    },
+    {
+     "topic": 17,
+     "q": "Lipase breaks down:",
+     "a": "Lipids (fats)",
+     "w": [
+      "Proteins",
+      "Carbohydrates",
+      "Nucleic acids"
+     ],
+     "e": "Lip- = lipid.",
+     "s": "L24, slides 22–24",
+     "u": "L24"
+    },
+    {
+     "topic": 17,
+     "q": "Which enzyme STARTS carbohydrate digestion?",
+     "a": "Salivary amylase",
+     "w": [
+      "Pepsin",
+      "Trypsin",
+      "Lipase"
+     ],
+     "e": "Carb digestion starts in the mouth.",
+     "s": "L23, slides 26–29",
+     "u": "L23"
+    },
+    {
+     "topic": 17,
+     "q": "Bile helps fat digestion by:",
+     "a": "Emulsifying fat into small droplets (it is not an enzyme)",
+     "w": [
+      "Breaking fats into amino acids",
+      "Digesting starch",
+      "Activating pepsin"
+     ],
+     "e": "The liver makes it, the gallbladder stores it.",
+     "s": "L24, slides 18–21",
+     "u": "L24"
+    },
+    {
+     "topic": 17,
+     "q": "Which pairing is WRONG?",
+     "a": "Lipase: proteins",
+     "w": [
+      "Pepsin: proteins",
+      "Amylase: carbohydrates",
+      "Trypsin: proteins"
+     ],
+     "e": "Lipase digests lipids.",
+     "s": "L24, slides 22–24",
+     "u": "L24"
+    },
+    {
+     "topic": 18,
+     "q": "Which vitamins are fat-soluble?",
+     "a": "A, D, E, K",
+     "w": [
+      "B and C",
+      "A, B, C, D",
+      "C, D, E"
+     ],
+     "e": "ADEK stays; B and C wash away.",
+     "s": "L25, slides 11–14",
+     "u": "L25"
+    },
+    {
+     "topic": 18,
+     "q": "Which vitamins are water-soluble?",
+     "a": "B vitamins and C",
+     "w": [
+      "A and D",
+      "E and K",
+      "A, D, E, K"
+     ],
+     "e": "Not stored; extra leaves in the urine.",
+     "s": "L25, slides 11–14",
+     "u": "L25"
+    },
+    {
+     "topic": 18,
+     "q": "Which type of vitamin can build up to toxic levels?",
+     "a": "Fat-soluble",
+     "w": [
+      "Water-soluble",
+      "Neither",
+      "Only vitamin C"
+     ],
+     "e": "They're stored in fat and the liver.",
+     "s": "L25, slides 11–14",
+     "u": "L25"
+    },
+    {
+     "topic": 18,
+     "q": "Why do you need water-soluble vitamins every day?",
+     "a": "The body doesn't store them; extra leaves in urine",
+     "w": [
+      "They're stored in fat for years",
+      "They're made by the liver",
+      "They're only found in red meat"
+     ],
+     "e": "A steady supply from the diet is needed.",
+     "s": "L25, slides 11–14",
+     "u": "L25"
+    },
+    {
+     "topic": 18,
+     "q": "Vitamin K is:",
+     "a": "Fat-soluble",
+     "w": [
+      "Water-soluble",
+      "A mineral",
+      "An enzyme"
+     ],
+     "e": "A, D, E, K are fat-soluble.",
+     "s": "L25, slides 11–14",
+     "u": "L25"
+    },
+    {
+     "topic": 18,
+     "q": "Vitamin C is:",
+     "a": "Water-soluble",
+     "w": [
+      "Fat-soluble",
+      "Stored in the liver for months",
+      "A mineral"
+     ],
+     "e": "B and C are water-soluble.",
+     "s": "L25, slides 11–14",
+     "u": "L25"
+    },
+    {
+     "topic": 19,
+     "q": "Which hormone speeds up stomach motility and secretions?",
+     "a": "Gastrin",
+     "w": [
+      "Secretin",
+      "CCK",
+      "Insulin"
+     ],
+     "e": "Gastrin, from the stomach, is released when food arrives.",
+     "s": "L23, slides 39–44",
+     "u": "L23"
+    },
+    {
+     "topic": 19,
+     "q": "Which hormone makes the gallbladder release bile?",
+     "a": "CCK (cholecystokinin)",
+     "w": [
+      "Gastrin",
+      "Secretin",
+      "Glucagon"
+     ],
+     "e": "Chole = bile.",
+     "s": "L24, slides 27–28",
+     "u": "L24"
+    },
+    {
+     "topic": 19,
+     "q": "Acidic chyme entering the small intestine triggers which hormone?",
+     "a": "Secretin",
+     "w": [
+      "Gastrin",
+      "CCK",
+      "ADH"
+     ],
+     "e": "Secretin answers acid: liver and pancreas release alkaline fluid.",
+     "s": "L24, slides 27–28",
+     "u": "L24"
+    },
+    {
+     "topic": 19,
+     "q": "Fatty acids and amino acids entering the small intestine trigger:",
+     "a": "CCK",
+     "w": [
+      "Gastrin",
+      "Secretin",
+      "Pepsin"
+     ],
+     "e": "CCK slows the stomach and releases bile and pancreatic enzymes.",
+     "s": "L24, slides 27–28",
+     "u": "L24"
+    },
+    {
+     "topic": 19,
+     "q": "Which hormone is made by the STOMACH?",
+     "a": "Gastrin",
+     "w": [
+      "Secretin",
+      "CCK",
+      "Insulin"
+     ],
+     "e": "G cells in gastric glands make gastrin. CCK and secretin come from the small intestine.",
+     "s": "L23, slides 39–42",
+     "u": "L23"
+    },
+    {
+     "topic": 19,
+     "q": "Which two hormones SLOW the stomach down?",
+     "a": "CCK and secretin",
+     "w": [
+      "Gastrin and secretin",
+      "Gastrin and CCK",
+      "Insulin and glucagon"
+     ],
+     "e": "Both come from the small intestine.",
+     "s": "L23, slides 43–44",
+     "u": "L23"
+    },
+    {
+     "topic": 19,
+     "q": "Secretin makes the pancreas release:",
+     "a": "Alkaline (bicarbonate-rich) fluid",
+     "w": [
+      "Pepsin",
+      "Hydrochloric acid",
+      "Bile"
+     ],
+     "e": "To neutralize acidic chyme.",
+     "s": "L24, slides 27–28",
+     "u": "L24"
+    },
+    {
+     "topic": 20,
+     "q": "In what order are nutrients digested and absorbed?",
+     "a": "Carbohydrates, then protein, then fat",
+     "w": [
+      "Fat, then protein, then carbohydrates",
+      "Protein, then fat, then carbohydrates",
+      "All at the same time"
+     ],
+     "e": "Carbs leave the stomach fastest; fat slowest.",
+     "s": "L23, slides 43–44",
+     "u": "L23"
+    },
+    {
+     "topic": 20,
+     "q": "Which nutrient leaves the stomach most SLOWLY?",
+     "a": "Fat",
+     "w": [
+      "Carbohydrates",
+      "Protein",
+      "Water"
+     ],
+     "e": "Fat triggers CCK, which slows the stomach.",
+     "s": "L23, slides 43–44",
+     "u": "L23"
+    },
+    {
+     "topic": 20,
+     "q": "Which nutrient is digested and absorbed FIRST?",
+     "a": "Carbohydrates (glucose)",
+     "w": [
+      "Protein",
+      "Fat",
+      "Fat-soluble vitamins"
+     ],
+     "e": "Carbs start in the mouth and leave the stomach first.",
+     "s": "L23, slides 43–44",
+     "u": "L23"
+    },
+    {
+     "topic": 20,
+     "q": "Why does a fatty meal stay in the stomach longer?",
+     "a": "Fat in the small intestine triggers CCK, which slows the stomach",
+     "w": [
+      "Fat activates gastrin",
+      "Fat is digested in the mouth",
+      "Fat can't pass the pyloric sphincter at all"
+     ],
+     "e": "CCK decreases stomach motility.",
+     "s": "L23, slides 43–44",
+     "u": "L23"
+    },
+    {
+     "topic": 20,
+     "q": "Chemical digestion of each nutrient begins where?",
+     "a": "Carbs: mouth. Protein: stomach. Fat: small intestine",
+     "w": [
+      "Carbs: stomach. Protein: mouth. Fat: large intestine",
+      "All in the stomach",
+      "All in the small intestine"
+     ],
+     "e": "Same order: carbs, protein, fat.",
+     "s": "L23, slides 26–29, 39–42; L24, slide 4",
+     "u": "L23"
+    },
+    {
+     "topic": 20,
+     "q": "Which nutrient comes in the MIDDLE of the digestion order?",
+     "a": "Protein",
+     "w": [
+      "Carbohydrates",
+      "Fat",
+      "Vitamins"
+     ],
+     "e": "Carbs → protein → fat.",
+     "s": "L23, slides 43–44",
+     "u": "L23"
+    },
+    {
+     "topic": 21,
+     "q": "Intact skin blocking microbes is:",
+     "a": "Innate (first line)",
+     "w": [
+      "Adaptive",
+      "Both",
+      "Neither"
+     ],
+     "e": "Barriers are innate.",
+     "s": "L22, slide 35",
+     "u": "L22"
+    },
+    {
+     "topic": 21,
+     "q": "Mucus trapping dust in the airways is:",
+     "a": "Innate (first line)",
+     "w": [
+      "Adaptive",
+      "Both",
+      "Humoral immunity"
+     ],
+     "e": "Mucous membranes are a first-line barrier.",
+     "s": "L22, slide 35",
+     "u": "L22"
+    },
+    {
+     "topic": 21,
+     "q": "Lysozyme in tears, sweat and saliva is:",
+     "a": "Innate (first line)",
+     "w": [
+      "Adaptive",
+      "Both",
+      "Cell-mediated immunity"
+     ],
+     "e": "An antimicrobial chemical barrier.",
+     "s": "L22, slide 35",
+     "u": "L22"
+    },
+    {
+     "topic": 21,
+     "q": "The acidic pH of the skin is:",
+     "a": "Innate (first line)",
+     "w": [
+      "Adaptive",
+      "Both",
+      "Artificial active immunity"
+     ],
+     "e": "Skin oil keeps pH low, a chemical barrier.",
+     "s": "L22, slide 35",
+     "u": "L22"
+    },
+    {
+     "topic": 21,
+     "q": "Stomach acid killing swallowed bacteria is:",
+     "a": "Innate",
+     "w": [
+      "Adaptive",
+      "Both",
+      "Passive immunity"
+     ],
+     "e": "A nonspecific chemical barrier.",
+     "s": "L22, slide 35",
+     "u": "L22"
+    },
+    {
+     "topic": 21,
+     "q": "Which describes the first line of defense?",
+     "a": "Innate, nonspecific barriers like skin and mucous membranes",
+     "w": [
+      "Adaptive T cells and B cells",
+      "Antibodies from a vaccine",
+      "Memory cells"
+     ],
+     "e": "First and second lines are innate.",
+     "s": "L22, slides 31–35",
+     "u": "L22"
+    },
+    {
+     "topic": 22,
+     "q": "Neutrophils eating bacteria is:",
+     "a": "Innate (second line)",
+     "w": [
+      "Adaptive",
+      "Both",
+      "Humoral immunity"
+     ],
+     "e": "Phagocytes are nonspecific.",
+     "s": "L22, slide 36",
+     "u": "L22"
+    },
+    {
+     "topic": 22,
+     "q": "Natural killer (NK) cells destroying a virus-infected cell is:",
+     "a": "Innate",
+     "w": [
+      "Adaptive",
+      "Both",
+      "Humoral"
+     ],
+     "e": "NK cells are lymphocytes, but they are not T or B cells. They're innate.",
+     "s": "L22, slide 36",
+     "u": "L22"
+    },
+    {
+     "topic": 22,
+     "q": "Eosinophils attacking a parasitic worm is:",
+     "a": "Innate",
+     "w": [
+      "Adaptive",
+      "Both",
+      "Artificial passive immunity"
+     ],
+     "e": "A nonspecific second-line cell.",
+     "s": "L22, slide 36",
+     "u": "L22"
+    },
+    {
+     "topic": 22,
+     "q": "A macrophage eating debris is:",
+     "a": "Innate",
+     "w": [
+      "Adaptive",
+      "Neither",
+      "Humoral"
+     ],
+     "e": "Phagocytosis is innate. (Presenting antigens to T cells is where it links to adaptive.)",
+     "s": "L22, slide 36",
+     "u": "L22"
+    },
+    {
+     "topic": 22,
+     "q": "Which cell is a lymphocyte but still part of INNATE immunity?",
+     "a": "Natural killer (NK) cell",
+     "w": [
+      "Helper T cell",
+      "Plasma cell",
+      "Memory B cell"
+     ],
+     "e": "Only T and B cells are adaptive.",
+     "s": "L22, slide 36",
+     "u": "L22"
+    },
+    {
+     "topic": 22,
+     "q": "The second line of defense is:",
+     "a": "Innate: phagocytes, NK cells, inflammation, fever",
+     "w": [
+      "Adaptive: antibodies only",
+      "The skin and mucous membranes",
+      "Vaccines"
+     ],
+     "e": "Second line = nonspecific internal defenses.",
+     "s": "L22, slides 31–38",
+     "u": "L22"
+    },
+    {
+     "topic": 23,
+     "q": "Redness and swelling around a splinter is:",
+     "a": "Innate (inflammation)",
+     "w": [
+      "Adaptive",
+      "Both",
+      "Humoral immunity"
+     ],
+     "e": "Inflammation is a second-line, nonspecific response.",
+     "s": "L22, slides 37–38",
+     "u": "L22"
+    },
+    {
+     "topic": 23,
+     "q": "Histamine making capillaries leaky is part of:",
+     "a": "Innate immunity",
+     "w": [
+      "Adaptive immunity",
+      "Both",
+      "Neither"
+     ],
+     "e": "It drives inflammation.",
+     "s": "L22, slides 37–38",
+     "u": "L22"
+    },
+    {
+     "topic": 23,
+     "q": "A fever during an infection is:",
+     "a": "Innate",
+     "w": [
+      "Adaptive",
+      "Both",
+      "Passive immunity"
+     ],
+     "e": "Fever is a nonspecific second-line defense.",
+     "s": "L22, slides 31–38",
+     "u": "L22"
+    },
+    {
+     "topic": 23,
+     "q": "Is inflammation specific to one pathogen?",
+     "a": "No, it is nonspecific (innate)",
+     "w": [
+      "Yes, it is specific (adaptive)",
+      "Only after a vaccine",
+      "Only in the lymph nodes"
+     ],
+     "e": "The same response to any injury or invader.",
+     "s": "L22, slides 37–38",
+     "u": "L22"
+    },
+    {
+     "topic": 23,
+     "q": "WBCs squeezing out of a capillary into an inflamed area (diapedesis) is:",
+     "a": "Innate",
+     "w": [
+      "Adaptive",
+      "Both",
+      "Humoral"
+     ],
+     "e": "A step in inflammation.",
+     "s": "L22, slides 37–38",
+     "u": "L22"
+    },
+    {
+     "topic": 23,
+     "q": "Does inflammation have memory?",
+     "a": "No: innate responses have no memory",
+     "w": [
+      "Yes: it gets faster each time",
+      "Only in children",
+      "Only for viruses"
+     ],
+     "e": "Memory belongs to adaptive immunity.",
+     "s": "L22, slides 31–38",
+     "u": "L22"
+    },
+    {
+     "topic": 24,
+     "q": "Helper T cells starting the immune response is:",
+     "a": "Adaptive (cell-mediated)",
+     "w": [
+      "Innate",
+      "Both",
+      "First line"
+     ],
+     "e": "Only T and B cells are adaptive.",
+     "s": "L22, slides 39–41",
+     "u": "L22"
+    },
+    {
+     "topic": 24,
+     "q": "Cytotoxic T cells destroying an infected cell is:",
+     "a": "Adaptive (cell-mediated)",
+     "w": [
+      "Innate",
+      "Both",
+      "First line"
+     ],
+     "e": "Specific to one antigen.",
+     "s": "L22, slides 39–41",
+     "u": "L22"
+    },
+    {
+     "topic": 24,
+     "q": "Plasma cells making antibodies is:",
+     "a": "Adaptive (humoral)",
+     "w": [
+      "Innate",
+      "Both",
+      "Second line"
+     ],
+     "e": "Plasma cells come from B cells.",
+     "s": "L22, slides 42–44",
+     "u": "L22"
+    },
+    {
+     "topic": 24,
+     "q": "Memory B cells giving a faster response the second time is:",
+     "a": "Adaptive",
+     "w": [
+      "Innate",
+      "Both",
+      "Neither"
+     ],
+     "e": "Memory is the hallmark of adaptive immunity.",
+     "s": "L22, slides 42–44",
+     "u": "L22"
+    },
+    {
+     "topic": 24,
+     "q": "Which cells are the ONLY adaptive immune cells?",
+     "a": "T cells and B cells",
+     "w": [
+      "Neutrophils and macrophages",
+      "NK cells and eosinophils",
+      "Red blood cells and platelets"
+     ],
+     "e": "Everything else is innate.",
+     "s": "L22, slides 31–34",
+     "u": "L22"
+    },
+    {
+     "topic": 24,
+     "q": "Antibody-mediated immunity is also called:",
+     "a": "Humoral immunity",
+     "w": [
+      "Cell-mediated immunity",
+      "First-line defense",
+      "Inflammation"
+     ],
+     "e": "B cells → plasma cells → antibodies in body fluids.",
+     "s": "L22, slides 42–44",
+     "u": "L22"
+    },
+    {
+     "topic": 24,
+     "q": "T cell immunity is also called:",
+     "a": "Cell-mediated immunity",
+     "w": [
+      "Humoral immunity",
+      "Inflammation",
+      "Passive immunity"
+     ],
+     "e": "T cells act directly on cells.",
+     "s": "L22, slides 39–41",
+     "u": "L22"
+    },
+    {
+     "topic": 25,
+     "q": "A macrophage presenting an antigen to a helper T cell is:",
+     "a": "Both",
+     "w": [
+      "Innate only",
+      "Adaptive only",
+      "Neither"
+     ],
+     "e": "Macrophages are innate phagocytes that hand antigens to the adaptive system.",
+     "s": "L22, slides 33, 39–41",
+     "u": "L22"
+    },
+    {
+     "topic": 25,
+     "q": "A flu vaccine gives which kind of immunity?",
+     "a": "Adaptive: artificial active",
+     "w": [
+      "Innate",
+      "Adaptive: natural passive",
+      "Adaptive: artificial passive"
+     ],
+     "e": "Your own body makes antibodies and memory cells.",
+     "s": "L22, slides 42–44",
+     "u": "L22"
+    },
+    {
+     "topic": 25,
+     "q": "A baby getting antibodies through breast milk is:",
+     "a": "Adaptive: natural passive",
+     "w": [
+      "Innate",
+      "Adaptive: artificial active",
+      "Adaptive: natural active"
+     ],
+     "e": "Borrowed antibodies, no memory made.",
+     "s": "L22, slides 42–44",
+     "u": "L22"
+    },
+    {
+     "topic": 25,
+     "q": "Antivenom after a snake bite is:",
+     "a": "Adaptive: artificial passive",
+     "w": [
+      "Innate",
+      "Adaptive: natural active",
+      "Adaptive: artificial active"
+     ],
+     "e": "Ready-made antibodies given by injection.",
+     "s": "L22, slides 42–44",
+     "u": "L22"
+    },
+    {
+     "topic": 25,
+     "q": "Getting chickenpox and then being immune is:",
+     "a": "Adaptive: natural active",
+     "w": [
+      "Innate",
+      "Adaptive: artificial passive",
+      "Adaptive: natural passive"
+     ],
+     "e": "Your body made the antibodies after a real infection.",
+     "s": "L22, slides 42–44",
+     "u": "L22"
+    },
+    {
+     "topic": 25,
+     "q": "Which feature belongs ONLY to adaptive immunity?",
+     "a": "Memory",
+     "w": [
+      "Phagocytosis",
+      "Inflammation",
+      "Physical barriers"
+     ],
+     "e": "Innate has no memory.",
+     "s": "L22, slides 31–34",
+     "u": "L22"
+    },
+    {
+     "topic": 25,
+     "q": "Which cell links innate and adaptive immunity?",
+     "a": "Macrophage",
+     "w": [
+      "Neutrophil",
+      "Red blood cell",
+      "Platelet"
+     ],
+     "e": "It eats invaders (innate) and presents antigens to T cells (adaptive).",
+     "s": "L22, slides 33, 39–41",
+     "u": "L22"
+    }
+   ],
+   "guide": [
+    {
+     "n": "1",
+     "h": "Two jobs of the lymphatic system",
+     "b": [
+      "**Drainage (fluid return):** lymphatic vessels pick up the extra interstitial fluid (**lymph**, about 3 L a day) and return it to the blood, which keeps blood volume up.",
+      "**Defense (immunity):** lymphatic organs make, mature and house immune cells, and lymph nodes clean lymph before it rejoins the blood.",
+      "If drainage fails, fluid builds up in the tissues: **lymphedema**."
+     ],
+     "s": "L22, slides 4–7, 17"
+    },
+    {
+     "n": "2",
+     "h": "Lymphatic capillaries vs. blood capillaries",
+     "tbl": [
+      [
+       "",
+       "Lymphatic capillaries",
+       "Blood capillaries"
+      ],
+      [
+       "Where",
+       "**Between tissue cells** and blood capillaries",
+       "Between arterioles and venules"
+      ],
+      [
+       "Ends",
+       "**Blind (closed) at one end**; don't connect to blood capillaries",
+       "Part of a continuous loop"
+      ],
+      [
+       "Wall",
+       "Overlapping endothelial cells act as **one-way mini-valves**",
+       "Single layer of endothelium (exchange site)"
+      ],
+      [
+       "Permeability",
+       "**Extremely permeable**",
+       "Less permeable"
+      ],
+      [
+       "Flow",
+       "One way, toward the heart, low pressure (muscles + breathing push it)",
+       "Pumped by the heart"
+      ]
+     ],
+     "b": [],
+     "s": "L22, slides 8–10"
+    },
+    {
+     "n": "3",
+     "h": "Primary vs. secondary lymphatic structures",
+     "tbl": [
+      [
+       "",
+       "Primary",
+       "Secondary"
+      ],
+      [
+       "Job",
+       "**Make and mature** the lymphocytes (WBCs)",
+       "**House** immune cells; WBCs **pass through**; immune responses start here"
+      ],
+      [
+       "Examples",
+       "**Red bone marrow**, **thymus** (T cells mature)",
+       "**Lymph nodes**, spleen, tonsils, MALT (Peyer's patches, appendix)"
+      ]
+     ],
+     "b": [
+      "Memory trick: **Primary = Production.** Secondary = the stations WBCs pass through."
+     ],
+     "s": "L22, slides 18–29"
+    },
+    {
+     "n": "4",
+     "h": "Right lymphatic duct vs. thoracic (left) duct",
+     "tbl": [
+      [
+       "",
+       "Right lymphatic duct",
+       "Thoracic (left) duct"
+      ],
+      [
+       "Drains",
+       "**Right upper quadrant only**: right head, neck, arm, thorax (¼ of the body)",
+       "**Everything else**: left upper quadrant, abdomen, **both legs** (¾)"
+      ],
+      [
+       "Size",
+       "Smaller",
+       "**Largest** duct; starts at the **cisterna chyli**"
+      ],
+      [
+       "Empties into",
+       "Right internal jugular + right subclavian veins",
+       "Left internal jugular + left subclavian veins"
+      ]
+     ],
+     "b": [
+      "Memory trick: the right duct gets the **right upper corner**; the thoracic duct gets **the other three quarters**."
+     ],
+     "s": "L22, slides 11–16"
+    },
+    {
+     "n": "5",
+     "h": "Signs of inflammation (with the special names)",
+     "tbl": [
+      [
+       "Sign",
+       "Latin",
+       "Caused by"
+      ],
+      [
+       "Redness",
+       "**Rubor**",
+       "Histamine"
+      ],
+      [
+       "Heat",
+       "**Calor**",
+       "Histamine"
+      ],
+      [
+       "Swelling",
+       "**Tumor**",
+       "Histamine"
+      ],
+      [
+       "Pain",
+       "**Dolor**",
+       "Kinins (and other factors)"
+      ],
+      [
+       "Loss of function",
+       "Functio laesa",
+       "Swelling + pain"
+      ]
+     ],
+     "b": [
+      "Inflammation is **innate** (2nd line): immediate, local, nonspecific, lasts no more than about 8–10 days.",
+      "Steps: chemicals released (histamine, kinins) → vasodilation + leaky capillaries → WBCs stick and squeeze out (diapedesis) → plasma proteins delivered.",
+      "Memory trick: **Rubor = Red, Calor = Calories (heat), Dolor = Dolorous (pain)**."
+     ],
+     "s": "L22, slides 37–38"
+    },
+    {
+     "n": "6 & 12",
+     "h": "Layers of the GI wall; the peritoneum",
+     "b": [
+      "From the lumen out: **1. Mucosa** (touches the lumen) → **2. Submucosa** → **3. Muscularis externa** → **4. Serosa / adventitia**.",
+      "Memory trick: **My Sister Makes Sandwiches.**",
+      "Mucosa: epithelium + lamina propria + thin smooth muscle. Submucosa: CT with nerves, vessels, lymphatics, MALT, glands. Muscularis: inner circular + outer longitudinal smooth muscle (the stomach adds oblique). Job: motility.",
+      "**Peritoneum** = the serous membrane of the abdomen. **Parietal** lines the abdominal wall; **visceral** covers the organs (that's the **serosa**). Serous fluid in the peritoneal cavity between them **reduces friction**.",
+      "Above the diaphragm (esophagus) the outer layer is fibrous **adventitia**; below it, **serosa**."
+     ],
+     "s": "L23, slides 14–21"
+    },
+    {
+     "n": "7",
+     "h": "Regions of the stomach",
+     "b": [
+      "In order: **cardia → fundus → body → pylorus**.",
+      "Cardia = narrow entry from the esophagus. Fundus = the dome above it. Body = the largest part. Pylorus = the funnel that empties into the duodenum.",
+      "**Cardiac sphincter** guards the entry (heartburn); **pyloric sphincter** controls emptying.",
+      "Memory trick: **Can Fred Bring Pizza?**"
+     ],
+     "s": "L23, slides 34–38"
+    },
+    {
+     "n": "8",
+     "h": "Technical name for chewing",
+     "b": [
+      "**Mastication** = chewing (mechanical digestion; increases surface area).",
+      "Don't mix it up with **deglutition** = swallowing."
+     ],
+     "s": "L23, slides 26–29"
+    },
+    {
+     "n": "9",
+     "h": "The esophageal hiatus",
+     "b": [
+      "The **opening in the diaphragm** that the **esophagus** passes through.",
+      "**Hiatal hernia**: part of the **stomach** pushes up through the hiatus into the thoracic cavity."
+     ],
+     "s": "L23, slides 32–33"
+    },
+    {
+     "n": "10, 11 & 17",
+     "h": "Digestive enzymes: where, and what they break down",
+     "tbl": [
+      [
+       "Enzyme",
+       "Made by → works in",
+       "Breaks down"
+      ],
+      [
+       "**Salivary amylase**",
+       "Salivary glands → mouth",
+       "**Carbohydrates** (starts carb digestion)"
+      ],
+      [
+       "**Pepsin**",
+       "Chief cells (as pepsinogen; HCl activates it) → stomach",
+       "**Protein** (starts protein digestion)"
+      ],
+      [
+       "**Pancreatic amylase**",
+       "Pancreas → small intestine",
+       "Carbohydrates"
+      ],
+      [
+       "**Trypsin**",
+       "Pancreas (as trypsinogen) → small intestine",
+       "**Protein**"
+      ],
+      [
+       "**Lipase**",
+       "Pancreas → small intestine",
+       "**Lipids** (starts fat digestion)"
+      ],
+      [
+       "Nucleases",
+       "Pancreas → small intestine",
+       "Nucleic acids (DNA, RNA)"
+      ]
+     ],
+     "b": [
+      "End products: **carbohydrates → glucose**, **proteins → amino acids**, **lipids → fatty acids + glycerol**.",
+      "**Bile is not an enzyme**: the liver makes it, the gallbladder stores it, and it **emulsifies** fat so lipase can work.",
+      "Memory trick: **amyl**-ase = starch (carbs), **lip**-ase = lipids, and **pepsin + trypsin** are the protein pair (stomach, then small intestine)."
+     ],
+     "s": "L23, slides 4–6, 26–29, 39–42; L24, slides 22–24; L25, slides 5–10"
+    },
+    {
+     "n": "13",
+     "h": "Plicae circulares vs. rugae",
+     "tbl": [
+      [
+       "",
+       "Plicae circulares",
+       "Rugae"
+      ],
+      [
+       "Where",
+       "**Small intestine** (most in duodenum + jejunum)",
+       "**Stomach**"
+      ],
+      [
+       "What",
+       "**Permanent** circular folds of mucosa **and** submucosa",
+       "Folds of the mucosa, seen **only when the stomach is empty**"
+      ],
+      [
+       "Job",
+       "Slow chyme (**speed bumps**) + more surface area for absorption",
+       "Let the stomach **stretch** (holds 3–4 L)"
+      ]
+     ],
+     "b": [
+      "Small intestine surface area: **plicae circulares → villi → microvilli**."
+     ],
+     "s": "L24, slides 7–8; L23, slides 37–38"
+    },
+    {
+     "n": "14, 15 & 16",
+     "h": "Sections of the small and large intestine, in order",
+     "b": [
+      "**Small intestine:** **duodenum → jejunum → ileum**. Memory trick: **Don't Jump In.**",
+      "Duodenum: shortest, wraps the head of the pancreas, gets bile and pancreatic juice. Jejunum: most villi. Ileum: longest; ends at the **ileocecal valve**.",
+      "**Large intestine:** **cecum** (with the **appendix**) → **ascending colon** → hepatic flexure → **transverse colon** → splenic flexure → **descending colon** → **sigmoid colon** → **rectum** → **anal canal**.",
+      "Memory trick: **C**ats **A**lways **T**ake **D**ogs' **S**nacks **R**ight **A**way (cecum, ascending, transverse, descending, sigmoid, rectum, anal canal)."
+     ],
+     "s": "L24, slides 5–6, 9–14"
+    },
+    {
+     "n": "18",
+     "h": "Fat-soluble vs. water-soluble vitamins",
+     "tbl": [
+      [
+       "",
+       "Fat-soluble",
+       "Water-soluble"
+      ],
+      [
+       "Which",
+       "**A, D, E, K**",
+       "**B vitamins, C**"
+      ],
+      [
+       "Stored?",
+       "**Yes**, in fat and the liver",
+       "**No**: the extra leaves in urine"
+      ],
+      [
+       "Risk",
+       "Can build up to **toxic** levels (A is the most toxic)",
+       "Need a steady supply from the diet"
+      ]
+     ],
+     "b": [
+      "Memory trick: **ADEK stays; B and C wash away.**"
+     ],
+     "s": "L25, slides 11–14"
+    },
+    {
+     "n": "19",
+     "h": "Hormones of digestion",
+     "tbl": [
+      [
+       "Hormone",
+       "From → released when",
+       "Effect"
+      ],
+      [
+       "**Gastrin**",
+       "Stomach (G cells) → food arrives, especially protein",
+       "**↑** stomach motility and secretions"
+      ],
+      [
+       "**CCK** (cholecystokinin)",
+       "Small intestine → **fatty acids + amino acids** arrive",
+       "**↓** stomach motility; **gallbladder releases bile**; pancreas releases enzymes"
+      ],
+      [
+       "**Secretin**",
+       "Small intestine → **acidic chyme** arrives",
+       "**↓** stomach secretions; liver + pancreas release **alkaline** fluid"
+      ]
+     ],
+     "b": [
+      "Memory trick: **Gastrin Goes** (speeds the stomach). **Chole = bile**, so CCK moves bile. **Secretin answers acid.**"
+     ],
+     "s": "L23, slides 39–44; L24, slides 27–28"
+    },
+    {
+     "n": "20",
+     "h": "Order we digest and absorb nutrients",
+     "b": [
+      "**Carbohydrates (glucose) first → protein → fat last.**",
+      "Carbs leave the stomach fastest, protein a bit slower, and **fat slowest**, because fat in the small intestine triggers **CCK**, which slows the stomach.",
+      "Chemical digestion starts in the same order: carbs in the **mouth**, protein in the **stomach**, fat in the **small intestine**.",
+      "Memory trick: **C-P-F, mouth-stomach-intestine.**"
+     ],
+     "s": "L23, slides 43–44"
+    },
+    {
+     "n": "21–25",
+     "h": "Innate, adaptive or both?",
+     "tbl": [
+      [
+       "",
+       "Innate",
+       "Adaptive"
+      ],
+      [
+       "Lines",
+       "**1st** (barriers) + **2nd** (cells, inflammation, fever)",
+       "**3rd** line"
+      ],
+      [
+       "Specific?",
+       "No: same response to everything",
+       "Yes: one antigen"
+      ],
+      [
+       "Memory?",
+       "**No**",
+       "**Yes**"
+      ],
+      [
+       "Cells",
+       "Neutrophils, macrophages, eosinophils, **NK cells**",
+       "**Only T cells and B cells**"
+      ]
+     ],
+     "b": [
+      "**1st line:** skin, mucous membranes, mucus, cilia, **lysozyme** (sweat, saliva, tears), acidic pH.",
+      "**2nd line:** phagocytes, NK cells, **inflammation**, fever, antimicrobial proteins.",
+      "**3rd line:** helper T cells start it; cytotoxic T cells kill infected cells (cell-mediated); B cells → plasma cells make **antibodies** (humoral); memory cells.",
+      "**Both:** macrophages are innate phagocytes that **present antigens** to T cells. They are the link between the two.",
+      "**Trick item:** NK cells are lymphocytes, but they are **innate**, not T or B cells.",
+      "Vaccines, breast milk, antivenom: all **adaptive** (artificial active, natural passive, artificial passive)."
+     ],
+     "s": "L22, slides 31–44"
+    }
+   ],
+   "cards": [
+    {
+     "topic": 1,
+     "f": "Lymphatic system: 2 jobs",
+     "b": "1) Return excess tissue fluid (lymph) to the blood  2) Defense / immunity",
+     "s": "L22, slides 4–7",
+     "u": "L22"
+    },
+    {
+     "topic": 1,
+     "f": "Lymph",
+     "b": "Excess interstitial fluid once it enters a lymphatic vessel (about 3 L a day)",
+     "s": "L22, slides 4–7",
+     "u": "L22"
+    },
+    {
+     "topic": 1,
+     "f": "Lymphedema",
+     "b": "Swelling from fluid that the lymphatic system can't drain",
+     "s": "L22, slide 17",
+     "u": "L22"
+    },
+    {
+     "topic": 2,
+     "f": "Where are lymphatic capillaries?",
+     "b": "Between tissue cells, alongside blood capillaries",
+     "s": "L22, slides 8–10",
+     "u": "L22"
+    },
+    {
+     "topic": 2,
+     "f": "Lymphatic capillary: shape",
+     "b": "Blind (closed) at one end; doesn't connect to blood capillaries",
+     "s": "L22, slides 8–10",
+     "u": "L22"
+    },
+    {
+     "topic": 2,
+     "f": "Lymphatic capillary: wall",
+     "b": "Overlapping endothelial cells = one-way mini-valves; extremely permeable",
+     "s": "L22, slides 8–10",
+     "u": "L22"
+    },
+    {
+     "topic": 3,
+     "f": "Primary lymphatic structures",
+     "b": "Red bone marrow + thymus: MAKE and mature lymphocytes",
+     "s": "L22, slides 18–19",
+     "u": "L22"
+    },
+    {
+     "topic": 3,
+     "f": "Secondary lymphatic structures",
+     "b": "Lymph nodes, spleen, tonsils, MALT: WBCs pass through; responses start",
+     "s": "L22, slides 20–29",
+     "u": "L22"
+    },
+    {
+     "topic": 3,
+     "f": "Lymph nodes: primary or secondary?",
+     "b": "Secondary",
+     "s": "L22, slides 20–23",
+     "u": "L22"
+    },
+    {
+     "topic": 4,
+     "f": "Right lymphatic duct drains…",
+     "b": "Right upper quadrant only: right head, neck, arm, thorax (¼)",
+     "s": "L22, slides 11–16",
+     "u": "L22"
+    },
+    {
+     "topic": 4,
+     "f": "Thoracic (left) duct drains…",
+     "b": "Everything else: left upper quadrant, abdomen, both legs (¾). Largest duct",
+     "s": "L22, slides 11–16",
+     "u": "L22"
+    },
+    {
+     "topic": 4,
+     "f": "Cisterna chyli",
+     "b": "Sac at the base of the thoracic duct; collects lymph from the intestine and legs",
+     "s": "L22, slides 11–16",
+     "u": "L22"
+    },
+    {
+     "topic": 5,
+     "f": "Rubor",
+     "b": "Redness",
+     "s": "L22, slides 37–38",
+     "u": "L22"
+    },
+    {
+     "topic": 5,
+     "f": "Calor",
+     "b": "Heat",
+     "s": "L22, slides 37–38",
+     "u": "L22"
+    },
+    {
+     "topic": 5,
+     "f": "Dolor",
+     "b": "Pain",
+     "s": "L22, slides 37–38",
+     "u": "L22"
+    },
+    {
+     "topic": 5,
+     "f": "Tumor (inflammation)",
+     "b": "Swelling",
+     "s": "L22, slides 37–38",
+     "u": "L22"
+    },
+    {
+     "topic": 6,
+     "f": "GI wall layers, lumen out",
+     "b": "Mucosa → submucosa → muscularis externa → serosa/adventitia (My Sister Makes Sandwiches)",
+     "s": "L23, slides 14–21",
+     "u": "L23"
+    },
+    {
+     "topic": 6,
+     "f": "Layer touching the lumen",
+     "b": "Mucosa",
+     "s": "L23, slides 14–15",
+     "u": "L23"
+    },
+    {
+     "topic": 6,
+     "f": "Muscularis externa job",
+     "b": "Motility: inner circular + outer longitudinal smooth muscle",
+     "s": "L23, slides 16–19",
+     "u": "L23"
+    },
+    {
+     "topic": 7,
+     "f": "Stomach regions, in order",
+     "b": "Cardia → fundus → body → pylorus (Can Fred Bring Pizza?)",
+     "s": "L23, slides 34–36",
+     "u": "L23"
+    },
+    {
+     "topic": 7,
+     "f": "Fundus",
+     "b": "Dome of the stomach above the cardia",
+     "s": "L23, slides 34–36",
+     "u": "L23"
+    },
+    {
+     "topic": 7,
+     "f": "Pylorus",
+     "b": "Funnel-shaped end of the stomach; empties into the duodenum through the pyloric sphincter",
+     "s": "L23, slides 34–38",
+     "u": "L23"
+    },
+    {
+     "topic": 8,
+     "f": "Mastication",
+     "b": "Chewing (mechanical digestion)",
+     "s": "L23, slides 26–29",
+     "u": "L23"
+    },
+    {
+     "topic": 8,
+     "f": "Deglutition",
+     "b": "Swallowing (don't mix up with mastication)",
+     "s": "L23, slides 26–29",
+     "u": "L23"
+    },
+    {
+     "topic": 9,
+     "f": "Esophageal hiatus",
+     "b": "Opening in the diaphragm that the esophagus passes through",
+     "s": "L23, slides 32–33",
+     "u": "L23"
+    },
+    {
+     "topic": 9,
+     "f": "Hiatal hernia",
+     "b": "Part of the stomach pushes up through the hiatus into the thoracic cavity",
+     "s": "L23, slides 32–33",
+     "u": "L23"
+    },
+    {
+     "topic": 10,
+     "f": "Pepsin: where?",
+     "b": "Stomach (chief cells make pepsinogen; HCl activates it)",
+     "s": "L23, slides 39–42",
+     "u": "L23"
+    },
+    {
+     "topic": 10,
+     "f": "Salivary amylase: where?",
+     "b": "Mouth",
+     "s": "L23, slides 26–29",
+     "u": "L23"
+    },
+    {
+     "topic": 10,
+     "f": "Trypsin and lipase: where?",
+     "b": "Made by the pancreas; work in the small intestine",
+     "s": "L24, slides 22–24",
+     "u": "L24"
+    },
+    {
+     "topic": 11,
+     "f": "Carbohydrates break down into…",
+     "b": "Glucose (simple sugars)",
+     "s": "L25, slide 5",
+     "u": "L25"
+    },
+    {
+     "topic": 11,
+     "f": "Proteins break down into…",
+     "b": "Amino acids",
+     "s": "L25, slides 6–7",
+     "u": "L25"
+    },
+    {
+     "topic": 11,
+     "f": "Lipids break down into…",
+     "b": "Fatty acids + glycerol",
+     "s": "L25, slides 8–10",
+     "u": "L25"
+    },
+    {
+     "topic": 12,
+     "f": "Peritoneum",
+     "b": "Serous membrane of the abdomen: parietal lines the wall, visceral covers the organs",
+     "s": "L23, slides 20–21",
+     "u": "L23"
+    },
+    {
+     "topic": 12,
+     "f": "Peritoneum: purpose",
+     "b": "Serous fluid in the peritoneal cavity reduces friction between organs and wall",
+     "s": "L23, slides 20–21",
+     "u": "L23"
+    },
+    {
+     "topic": 12,
+     "f": "Visceral peritoneum = ?",
+     "b": "The serosa (outer layer of GI organs below the diaphragm)",
+     "s": "L23, slides 20–21",
+     "u": "L23"
+    },
+    {
+     "topic": 13,
+     "f": "Rugae",
+     "b": "Stomach folds of mucosa, seen when empty; let the stomach stretch",
+     "s": "L23, slides 37–38",
+     "u": "L23"
+    },
+    {
+     "topic": 13,
+     "f": "Plicae circulares",
+     "b": "Permanent circular folds (mucosa + submucosa) in the small intestine; speed bumps + surface area",
+     "s": "L24, slides 7–8",
+     "u": "L24"
+    },
+    {
+     "topic": 14,
+     "f": "Small intestine sections",
+     "b": "Duodenum, jejunum, ileum",
+     "s": "L24, slides 5–6",
+     "u": "L24"
+    },
+    {
+     "topic": 14,
+     "f": "Large intestine sections",
+     "b": "Cecum (+ appendix), colon, rectum, anal canal",
+     "s": "L24, slides 9–14",
+     "u": "L24"
+    },
+    {
+     "topic": 14,
+     "f": "Ileocecal valve",
+     "b": "Between the ileum (small) and the cecum (large)",
+     "s": "L24, slides 5–6",
+     "u": "L24"
+    },
+    {
+     "topic": 15,
+     "f": "Small intestine, in order",
+     "b": "Duodenum → jejunum → ileum (Don't Jump In)",
+     "s": "L24, slides 5–6",
+     "u": "L24"
+    },
+    {
+     "topic": 15,
+     "f": "Duodenum",
+     "b": "First and shortest; receives bile and pancreatic juice",
+     "s": "L24, slides 5–6",
+     "u": "L24"
+    },
+    {
+     "topic": 15,
+     "f": "Ileum",
+     "b": "Last and longest; ends at the ileocecal valve",
+     "s": "L24, slides 5–6",
+     "u": "L24"
+    },
+    {
+     "topic": 16,
+     "f": "Large intestine, in order",
+     "b": "Cecum → ascending → transverse → descending → sigmoid → rectum → anal canal",
+     "s": "L24, slides 9–14",
+     "u": "L24"
+    },
+    {
+     "topic": 16,
+     "f": "Sigmoid colon",
+     "b": "S-shaped last part of the colon; leads into the rectum",
+     "s": "L24, slides 10–14",
+     "u": "L24"
+    },
+    {
+     "topic": 16,
+     "f": "Hepatic vs. splenic flexure",
+     "b": "Hepatic: ascending → transverse (right). Splenic: transverse → descending (left)",
+     "s": "L24, slides 10–14",
+     "u": "L24"
+    },
+    {
+     "topic": 17,
+     "f": "Amylase digests…",
+     "b": "Carbohydrates (starch)",
+     "s": "L23, slides 26–29",
+     "u": "L23"
+    },
+    {
+     "topic": 17,
+     "f": "Pepsin and trypsin digest…",
+     "b": "Proteins",
+     "s": "L23, slides 39–42",
+     "u": "L23"
+    },
+    {
+     "topic": 17,
+     "f": "Lipase digests…",
+     "b": "Lipids (fats)",
+     "s": "L24, slides 22–24",
+     "u": "L24"
+    },
+    {
+     "topic": 17,
+     "f": "Bile",
+     "b": "NOT an enzyme. Liver makes it, gallbladder stores it; emulsifies fat",
+     "s": "L24, slides 18–21",
+     "u": "L24"
+    },
+    {
+     "topic": 18,
+     "f": "Fat-soluble vitamins",
+     "b": "A, D, E, K: stored in fat and liver; can become toxic",
+     "s": "L25, slides 11–14",
+     "u": "L25"
+    },
+    {
+     "topic": 18,
+     "f": "Water-soluble vitamins",
+     "b": "B vitamins and C: not stored; extra leaves in urine",
+     "s": "L25, slides 11–14",
+     "u": "L25"
+    },
+    {
+     "topic": 19,
+     "f": "Gastrin",
+     "b": "From the stomach (G cells), when food arrives: ↑ stomach motility and secretions",
+     "s": "L23, slides 39–42",
+     "u": "L23"
+    },
+    {
+     "topic": 19,
+     "f": "CCK (cholecystokinin)",
+     "b": "From the small intestine, for fatty acids + amino acids: ↓ stomach, gallbladder releases bile, pancreas releases enzymes",
+     "s": "L24, slides 27–28",
+     "u": "L24"
+    },
+    {
+     "topic": 19,
+     "f": "Secretin",
+     "b": "From the small intestine, for acidic chyme: ↓ stomach secretions; liver + pancreas release alkaline fluid",
+     "s": "L24, slides 27–28",
+     "u": "L24"
+    },
+    {
+     "topic": 20,
+     "f": "Digestion/absorption order",
+     "b": "Carbohydrates (glucose) → protein → fat",
+     "s": "L23, slides 43–44",
+     "u": "L23"
+    },
+    {
+     "topic": 20,
+     "f": "Why fat is last",
+     "b": "Fat in the small intestine triggers CCK, which slows the stomach",
+     "s": "L23, slides 43–44",
+     "u": "L23"
+    },
+    {
+     "topic": 21,
+     "f": "First line of defense",
+     "b": "INNATE: skin, mucous membranes, mucus, cilia, lysozyme, acidic pH",
+     "s": "L22, slide 35",
+     "u": "L22"
+    },
+    {
+     "topic": 21,
+     "f": "Lysozyme: innate or adaptive?",
+     "b": "Innate (first line), in tears, sweat and saliva",
+     "s": "L22, slide 35",
+     "u": "L22"
+    },
+    {
+     "topic": 22,
+     "f": "Second line of defense",
+     "b": "INNATE: phagocytes, NK cells, inflammation, fever",
+     "s": "L22, slides 36–38",
+     "u": "L22"
+    },
+    {
+     "topic": 22,
+     "f": "NK cells: innate or adaptive?",
+     "b": "Innate (lymphocytes, but not T or B cells)",
+     "s": "L22, slide 36",
+     "u": "L22"
+    },
+    {
+     "topic": 23,
+     "f": "Inflammation: innate or adaptive?",
+     "b": "Innate (second line): nonspecific, no memory",
+     "s": "L22, slides 37–38",
+     "u": "L22"
+    },
+    {
+     "topic": 23,
+     "f": "Fever: innate or adaptive?",
+     "b": "Innate (second line)",
+     "s": "L22, slides 31–38",
+     "u": "L22"
+    },
+    {
+     "topic": 24,
+     "f": "Third line of defense",
+     "b": "ADAPTIVE: only T cells and B cells; specific, with memory",
+     "s": "L22, slides 39–44",
+     "u": "L22"
+    },
+    {
+     "topic": 24,
+     "f": "Cell-mediated vs. humoral",
+     "b": "Cell-mediated = T cells act directly. Humoral = B cells → plasma cells → antibodies",
+     "s": "L22, slides 39–44",
+     "u": "L22"
+    },
+    {
+     "topic": 25,
+     "f": "Macrophage presenting antigen",
+     "b": "BOTH: innate phagocyte that hands antigens to adaptive T cells",
+     "s": "L22, slides 33, 39–41",
+     "u": "L22"
+    },
+    {
+     "topic": 25,
+     "f": "Vaccine / breast milk / antivenom",
+     "b": "Adaptive: artificial active / natural passive / artificial passive",
+     "s": "L22, slides 42–44",
+     "u": "L22"
+    }
+   ]
   }
  ]
 }

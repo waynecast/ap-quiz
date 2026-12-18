@@ -140,6 +140,9 @@ IPA = {
  "gonadotropin": "ɡoʊnˌædoʊtɹˈoʊpɪn", "teratogens": "təɹˈæɾədʒɛnz", "karyotype": "kˈæɹioʊtˌaɪp",
  "karyotypes": "kˈæɹioʊtˌaɪps", "autosomes": "ˈɔːɾoʊsˌoʊmz", "homozygous": "hˌoʊmoʊzˈaɪɡəs",
  "heterozygous": "hˌɛɾɚɹoʊzˈaɪɡəs", "amenorrhea": "eɪmˌɛnəɹˈiːə",
+ # --- Quiz 7 review ---
+ "rubor": "ɹˈuːbɔːɹ", "calor": "kˈeɪlɔːɹ", "dolor": "dˈoʊlɔːɹ", "masseter": "məsˈiːɾɚ",
+ "cardia": "kˈɑːɹdiə",
 }
 _RX = re.compile(r"(?<![A-Za-z'])(" + "|".join(sorted(map(re.escape, IPA), key=len, reverse=True)) + r")(?![A-Za-z'])", re.I)
 
