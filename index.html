@@ -426,12 +426,10 @@ async function today(){
     }
   }
   if(nextLec && !(lecToday && !afterClass && nextLec.date > t && dayName(nextLec.date)!=="Tomorrow")){
+    // only once its pre-brief is out: no "unlocks …" preview card
     const e = ep(nextLec.n);
-    let body;
-    if(e && APTabs.released(e)) body = listenBtn(e, "▶ Listen to the pre-brief");
-    else if(e) body = `<p class="muted">Pre-brief unlocks ${esc(APTabs.unlockLabel(e.release))}.</p>`;
-    else body = `<p class="muted">Pre-brief unlocks the morning before class.</p>`;
-    cards.push(`<div class="today"><div class="kick">${esc(dayName(nextLec.date))} · Lecture ${nextLec.n}</div><h2>${esc(nextLec.title)}</h2>${body}</div>`);
+    if(e && APTabs.released(e))
+      cards.push(`<div class="today"><div class="kick">${esc(dayName(nextLec.date))} · Lecture ${nextLec.n}</div><h2>${esc(nextLec.title)}</h2>${listenBtn(e, "▶ Listen to the pre-brief")}</div>`);
   }
   const brk = (SCHED.breaks||[]).find(b=>t>=b.from && t<=b.to);
   if(brk) cards.unshift(`<div class="today soft"><div class="kick">${esc(brk.label)}</div><p>${esc(brk.detail)}</p>
