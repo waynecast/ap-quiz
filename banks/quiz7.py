@@ -401,7 +401,7 @@ add(25, "Which feature belongs ONLY to adaptive immunity?", "Memory",
 add(25, "Which cell links innate and adaptive immunity?", "Macrophage",
     ["Neutrophil", "Red blood cell", "Platelet"], "It eats invaders (innate) and presents antigens to T cells (adaptive).", "L22, slides 33, 39–41")
 
-QUIZ = {"id": "q7", "title": "A&P Quiz #7", "lectures": "Lectures 22–25",
+QUIZ = {"id": "q7", "title": "A&P Quiz #7", "lectures": "Digestive System 1",
         "units": {"L22": "Lymphatic & Immune", "L23": "Digestive I", "L24": "Digestive II", "L25": "Nutrition (vitamins)"},
         "note": "Quiz date: Tue 12/22. Topics follow the instructor's 25 review hints.",
         "topics": TOPICS, "questions": B.Q, "guide": GUIDE, "story": "r7"}
