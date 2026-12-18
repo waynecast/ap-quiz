@@ -185,6 +185,15 @@
   "duration": 967.97
  },
  {
+  "id": "r7",
+  "group": "review",
+  "num": 7,
+  "title": "Quiz #7 Review",
+  "subtitle": "The 25 review hints: memory tricks, then recall drills",
+  "lectures": "Lectures 22–25 · Quiz Tue 12/22",
+  "duration": 1079.89
+ },
+ {
   "id": "calcium",
   "group": "thread",
   "num": 1,

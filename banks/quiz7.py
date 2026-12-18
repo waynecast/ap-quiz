@@ -404,4 +404,4 @@ add(25, "Which cell links innate and adaptive immunity?", "Macrophage",
 QUIZ = {"id": "q7", "title": "A&P Quiz #7", "lectures": "Lectures 22–25",
         "units": {"L22": "Lymphatic & Immune", "L23": "Digestive I", "L24": "Digestive II", "L25": "Nutrition (vitamins)"},
         "note": "Quiz date: Tue 12/22. Topics follow the instructor's 25 review hints.",
-        "topics": TOPICS, "questions": B.Q, "guide": GUIDE}
+        "topics": TOPICS, "questions": B.Q, "guide": GUIDE, "story": "r7"}

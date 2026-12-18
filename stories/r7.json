@@ -1,0 +1,1738 @@
+{
+ "id": "r7",
+ "group": "review",
+ "num": 7,
+ "title": "Quiz #7 Review",
+ "subtitle": "The 25 review hints: memory tricks, then recall drills",
+ "lectures": "Lectures 22–25 · Quiz Tue 12/22",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "lec": "Quiz #7 · Tue 12/22",
+   "title": "How this review works",
+   "img": null,
+   "terms": [
+    "25 hints",
+    "Memory tricks",
+    "Say it out loud"
+   ],
+   "seg": "map",
+   "start": 0.4,
+   "tstart": 0.4,
+   "tend": 1.64,
+   "lines": [
+    {
+     "text": "This is your review for A&P Quiz 7: the lymphatic system, the immune system, and upper digestion.",
+     "start": 2.34,
+     "end": 8.79
+    },
+    {
+     "text": "It follows the instructor's **25 hints**, grouped where they belong together.",
+     "start": 9.24,
+     "end": 13.49
+    },
+    {
+     "text": "Each section gives you one **memory trick**, then asks you to recall it.",
+     "start": 13.94,
+     "end": 17.68
+    },
+    {
+     "text": "When you hear a question, **say the answer out loud** before it plays. Pulling an answer out of memory is what makes it stick.",
+     "start": 18.13,
+     "end": 25.04
+    }
+   ],
+   "end": 26.14
+  },
+  {
+   "lec": "Hint 1 · L22",
+   "title": "Two jobs: drain and defend",
+   "img": "L22_07.jpg",
+   "terms": [
+    "Drainage",
+    "Defense",
+    "Lymphedema"
+   ],
+   "start": 26.14,
+   "tstart": 26.14,
+   "tend": 28.04,
+   "lines": [
+    {
+     "text": "The lymphatic system has two big jobs. Think **drain and defend**.",
+     "start": 28.74,
+     "end": 32.62
+    },
+    {
+     "text": "**Drain.** Every day about three liters of fluid leak out of the blood capillaries and stay in the tissues. Lymphatic vessels pick it up, now called **lymph**, and return it to the blood. That keeps blood volume up.",
+     "start": 33.07,
+     "end": 45.74
+    },
+    {
+     "text": "**Defend.** Lymphatic organs make, mature and house immune cells, and lymph nodes clean the lymph before it rejoins the blood.",
+     "start": 46.19,
+     "end": 53.8
+    },
+    {
+     "text": "If drainage fails, fluid pools in the tissues. That's **lymphedema**.",
+     "start": 54.25,
+     "end": 58.34,
+     "pron": [
+      [
+       "lymphedema",
+       "lim-fuh-DEE-muh"
+      ]
+     ]
+    },
+    {
+     "text": "Your turn. Name the two jobs of the lymphatic system.",
+     "start": 58.79,
+     "end": 61.99
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 5.0,
+     "start": 62.44,
+     "end": 67.44
+    },
+    {
+     "text": "**Return fluid to the blood, and immune defense.** Drain and defend.",
+     "start": 67.44,
+     "end": 71.55
+    }
+   ],
+   "end": 72.65
+  },
+  {
+   "lec": "Hint 2 · L22",
+   "title": "Blind-ended and leaky",
+   "img": "L22_10.jpg",
+   "terms": [
+    "Between cells",
+    "Blind end",
+    "One-way mini-valves",
+    "Very permeable"
+   ],
+   "start": 72.65,
+   "tstart": 72.65,
+   "tend": 73.98,
+   "lines": [
+    {
+     "text": "Lymphatic capillaries sit **between the tissue cells**, woven around the blood capillaries.",
+     "start": 74.68,
+     "end": 79.68
+    },
+    {
+     "text": "Picture a drinking straw with the bottom end **sealed shut**. That's a lymphatic capillary: **blind-ended**. It doesn't connect to the blood capillaries at all.",
+     "start": 80.13,
+     "end": 89.34
+    },
+    {
+     "text": "Its wall is made of overlapping cells that act like **one-way flaps**. Fluid gets in, but can't get back out. That makes lymphatic capillaries **extremely permeable**, more than blood capillaries.",
+     "start": 89.79,
+     "end": 101.89
+    },
+    {
+     "text": "Blood capillaries are different. They're part of a continuous loop, from arteriole to venule, and the heart pumps them.",
+     "start": 102.34,
+     "end": 109.06,
+     "pron": [
+      [
+       "arteriole",
+       "ar-TEER-ee-ohl"
+      ],
+      [
+       "venule",
+       "VEN-yool"
+      ]
+     ]
+    },
+    {
+     "text": "Where are lymphatic capillaries found?",
+     "start": 109.51,
+     "end": 111.4
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 111.85,
+     "end": 114.85
+    },
+    {
+     "text": "**Between tissue cells.** Which is more permeable, lymphatic or blood capillaries?",
+     "start": 114.85,
+     "end": 119.43
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 119.88,
+     "end": 122.88
+    },
+    {
+     "text": "**Lymphatic.** And what's special about the end of a lymphatic capillary?",
+     "start": 122.88,
+     "end": 126.77
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 127.22,
+     "end": 130.22
+    },
+    {
+     "text": "**It's blind, or closed.**",
+     "start": 130.22,
+     "end": 131.61
+    }
+   ],
+   "end": 132.71
+  },
+  {
+   "lec": "Hint 3 · L22",
+   "title": "Primary = Production",
+   "img": "L22_23.jpg",
+   "terms": [
+    "Primary = Production",
+    "Bone marrow",
+    "Thymus",
+    "Secondary = pass through"
+   ],
+   "start": 132.71,
+   "tstart": 132.71,
+   "tend": 134.26,
+   "lines": [
+    {
+     "text": "Here's the trick: **Primary = Production.**",
+     "start": 134.96,
+     "end": 137.55
+    },
+    {
+     "text": "Primary lymphatic structures **make and mature** white blood cells. There are two: **red bone marrow** and the **thymus**, where T cells mature.",
+     "start": 138.0,
+     "end": 146.25
+    },
+    {
+     "text": "Secondary structures are the stations the white cells **pass through**. They house immune cells, and immune responses start there. That's the **lymph nodes**, the spleen, the tonsils, and MALT, like Peyer's patches and the appendix.",
+     "start": 146.7,
+     "end": 160.45,
+     "pron": [
+      [
+       "Peyer's",
+       "PY-erz"
+      ]
+     ]
+    },
+    {
+     "text": "Are lymph nodes primary or secondary?",
+     "start": 160.9,
+     "end": 163.02
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 163.47,
+     "end": 166.47
+    },
+    {
+     "text": "**Secondary.** White cells just pass through. Is the thymus primary or secondary?",
+     "start": 166.47,
+     "end": 171.26
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 171.71,
+     "end": 174.71
+    },
+    {
+     "text": "**Primary.** It matures T cells.",
+     "start": 174.71,
+     "end": 176.66
+    }
+   ],
+   "end": 177.76
+  },
+  {
+   "lec": "Hint 4 · L22",
+   "title": "One corner vs. the rest",
+   "img": "L22_16.jpg",
+   "terms": [
+    "Right duct = right upper ¼",
+    "Thoracic duct = other ¾",
+    "Cisterna chyli"
+   ],
+   "start": 177.76,
+   "tstart": 177.76,
+   "tend": 179.5,
+   "lines": [
+    {
+     "text": "Picture the body split into four corners.",
+     "start": 180.2,
+     "end": 182.53
+    },
+    {
+     "text": "The **right lymphatic duct** gets only the **right upper corner**: the right side of the head and neck, the right arm, and the right chest. One quarter of the body.",
+     "start": 182.98,
+     "end": 192.07
+    },
+    {
+     "text": "The **thoracic duct**, also called the left duct, gets **everything else**: the left upper corner, the abdomen, and **both legs**. Three quarters.",
+     "start": 192.52,
+     "end": 200.63
+    },
+    {
+     "text": "The thoracic duct is the largest, and it begins at a sac in the abdomen called the **cisterna chyli**.",
+     "start": 201.08,
+     "end": 207.08,
+     "pron": [
+      [
+       "cisterna chyli",
+       "sis-TER-nuh KY-lee"
+      ]
+     ]
+    },
+    {
+     "text": "Each duct empties into the veins where the internal jugular meets the subclavian, on its own side.",
+     "start": 207.53,
+     "end": 213.53,
+     "pron": [
+      [
+       "jugular",
+       "JUG-yoo-ler"
+      ],
+      [
+       "subclavian",
+       "sub-KLAY-vee-un"
+      ]
+     ]
+    },
+    {
+     "text": "Lymph from the right leg. Which duct?",
+     "start": 213.98,
+     "end": 216.06
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 216.51,
+     "end": 220.51
+    },
+    {
+     "text": "**The thoracic duct.** Only the right upper corner goes to the right duct. Lymph from the right arm?",
+     "start": 220.51,
+     "end": 226.17
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 226.62,
+     "end": 229.62
+    },
+    {
+     "text": "**The right lymphatic duct.**",
+     "start": 229.62,
+     "end": 231.1
+    }
+   ],
+   "end": 232.2
+  },
+  {
+   "lec": "Hint 5 · L22",
+   "title": "Rubor, calor, dolor",
+   "img": null,
+   "terms": [
+    "Rubor = redness",
+    "Calor = heat",
+    "Tumor = swelling",
+    "Dolor = pain"
+   ],
+   "start": 232.2,
+   "tstart": 232.2,
+   "tend": 233.78,
+   "lines": [
+    {
+     "text": "Inflammation has four classic signs, and the quiz wants the Latin names.",
+     "start": 234.48,
+     "end": 238.82
+    },
+    {
+     "text": "**Rubor** is redness. Think **R**ubor, **R**ed.",
+     "start": 239.27,
+     "end": 241.7
+    },
+    {
+     "text": "**Calor** is heat. Think **calories**, which measure heat.",
+     "start": 242.15,
+     "end": 245.14
+    },
+    {
+     "text": "**Tumor** is swelling.",
+     "start": 245.59,
+     "end": 246.6
+    },
+    {
+     "text": "**Dolor** is pain. Think **dolorous**, which means painful.",
+     "start": 247.05,
+     "end": 250.34
+    },
+    {
+     "text": "Histamine causes the redness, heat and swelling, by widening blood vessels and making capillaries leaky. **Kinins** add the pain.",
+     "start": 250.79,
+     "end": 258.89,
+     "pron": [
+      [
+       "histamine",
+       "HIS-tuh-meen"
+      ]
+     ]
+    },
+    {
+     "text": "Inflammation is **innate**, part of the second line of defense.",
+     "start": 259.34,
+     "end": 262.93
+    },
+    {
+     "text": "What's the Latin for heat?",
+     "start": 263.38,
+     "end": 264.73
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 265.18,
+     "end": 268.18
+    },
+    {
+     "text": "**Calor.** For pain?",
+     "start": 268.18,
+     "end": 269.44
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 269.89,
+     "end": 272.89
+    },
+    {
+     "text": "**Dolor.** For redness?",
+     "start": 272.89,
+     "end": 274.25
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 274.7,
+     "end": 277.7
+    },
+    {
+     "text": "**Rubor.**",
+     "start": 277.7,
+     "end": 278.38
+    }
+   ],
+   "end": 279.48
+  },
+  {
+   "lec": "Hints 6 & 12 · L23",
+   "title": "My Sister Makes Sandwiches",
+   "img": "L23_21.jpg",
+   "terms": [
+    "Mucosa",
+    "Submucosa",
+    "Muscularis",
+    "Serosa",
+    "Peritoneum"
+   ],
+   "start": 279.48,
+   "tstart": 279.48,
+   "tend": 281.08,
+   "lines": [
+    {
+     "text": "The wall of the digestive tract has four layers, from the inside out.",
+     "start": 281.78,
+     "end": 285.74
+    },
+    {
+     "text": "**My Sister Makes Sandwiches.** **Mucosa**, **Submucosa**, **Muscularis externa**, **Serosa**.",
+     "start": 286.19,
+     "end": 291.85,
+     "pron": [
+      [
+       "mucosa",
+       "myoo-KOH-suh"
+      ],
+      [
+       "submucosa",
+       "sub-myoo-KOH-suh"
+      ],
+      [
+       "muscularis",
+       "mus-kyoo-LAIR-is"
+      ],
+      [
+       "serosa",
+       "seh-ROH-suh"
+      ]
+     ]
+    },
+    {
+     "text": "The **mucosa** is the layer that **touches the lumen**, the open space where food travels.",
+     "start": 292.3,
+     "end": 297.15
+    },
+    {
+     "text": "The submucosa holds the nerves, vessels and lymphatics. The muscularis is the smooth muscle that moves food along.",
+     "start": 297.6,
+     "end": 305.12
+    },
+    {
+     "text": "Above the diaphragm, in the esophagus, the outer layer is fibrous **adventitia** instead of serosa.",
+     "start": 305.57,
+     "end": 311.68,
+     "pron": [
+      [
+       "adventitia",
+       "ad-ven-TISH-ee-uh"
+      ]
+     ]
+    },
+    {
+     "text": "Now the **peritoneum**. It's the serous membrane of the abdomen. The **parietal** layer lines the abdominal wall. The **visceral** layer covers the organs, and that's the serosa.",
+     "start": 312.13,
+     "end": 323.14,
+     "pron": [
+      [
+       "peritoneum",
+       "pair-ih-tuh-NEE-um"
+      ]
+     ]
+    },
+    {
+     "text": "Between them is a thin film of serous fluid. Its purpose: **reduce friction** as the organs move.",
+     "start": 323.59,
+     "end": 329.76
+    },
+    {
+     "text": "Which layer touches the lumen?",
+     "start": 330.21,
+     "end": 331.75
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 332.2,
+     "end": 335.2
+    },
+    {
+     "text": "**The mucosa.** Say all four, inside to outside.",
+     "start": 335.2,
+     "end": 338.14
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 6.0,
+     "start": 338.59,
+     "end": 344.59
+    },
+    {
+     "text": "**Mucosa, submucosa, muscularis externa, serosa.** What does the peritoneum do?",
+     "start": 344.59,
+     "end": 350.2
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 350.65,
+     "end": 354.65
+    },
+    {
+     "text": "**Its serous fluid reduces friction between the organs and the wall.**",
+     "start": 354.65,
+     "end": 358.44
+    }
+   ],
+   "end": 359.54
+  },
+  {
+   "lec": "Hint 7 · L23",
+   "title": "Can Fred Bring Pizza?",
+   "img": "L23_36.jpg",
+   "terms": [
+    "Cardia",
+    "Fundus",
+    "Body",
+    "Pylorus"
+   ],
+   "start": 359.54,
+   "tstart": 359.54,
+   "tend": 360.83,
+   "lines": [
+    {
+     "text": "The stomach has four regions, in the order food passes through.",
+     "start": 361.53,
+     "end": 365.02
+    },
+    {
+     "text": "**Can Fred Bring Pizza?** **Cardia**, **Fundus**, **Body**, **Pylorus**.",
+     "start": 365.47,
+     "end": 369.36,
+     "pron": [
+      [
+       "fundus",
+       "FUN-dus"
+      ],
+      [
+       "pylorus",
+       "py-LOR-us"
+      ]
+     ]
+    },
+    {
+     "text": "The cardia is the narrow entry from the esophagus. The fundus is the dome that bulges up beside it. The body is the biggest part. The pylorus is the funnel that empties into the small intestine.",
+     "start": 369.81,
+     "end": 382.85
+    },
+    {
+     "text": "Two sphincters guard the ends: the **cardiac** sphincter at the entry, and the **pyloric** sphincter at the exit.",
+     "start": 383.3,
+     "end": 389.39
+    },
+    {
+     "text": "Which region empties into the duodenum?",
+     "start": 389.84,
+     "end": 391.98,
+     "pron": [
+      [
+       "duodenum",
+       "doo-uh-DEE-num"
+      ]
+     ]
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 392.43,
+     "end": 395.43
+    },
+    {
+     "text": "**The pylorus.** Which region is the dome at the top?",
+     "start": 395.43,
+     "end": 398.37
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 398.82,
+     "end": 401.82
+    },
+    {
+     "text": "**The fundus.**",
+     "start": 401.82,
+     "end": 402.64
+    }
+   ],
+   "end": 403.74
+  },
+  {
+   "lec": "Hints 8 & 9 · L23",
+   "title": "Mastication and the hiatus",
+   "img": "L23_33.jpg",
+   "terms": [
+    "Mastication = chewing",
+    "Deglutition = swallowing",
+    "Esophageal hiatus"
+   ],
+   "start": 403.74,
+   "tstart": 403.74,
+   "tend": 405.51,
+   "lines": [
+    {
+     "text": "The technical name for chewing is **mastication**. Think of the **masseter**, the chewing muscle.",
+     "start": 406.21,
+     "end": 411.56,
+     "pron": [
+      [
+       "mastication",
+       "mas-tih-KAY-shun"
+      ]
+     ]
+    },
+    {
+     "text": "Don't mix it up with **deglutition**, which is swallowing.",
+     "start": 412.01,
+     "end": 414.84,
+     "pron": [
+      [
+       "deglutition",
+       "dee-gloo-TISH-un"
+      ]
+     ]
+    },
+    {
+     "text": "After you swallow, food travels down the esophagus and has to get through the diaphragm. It goes through an opening called the **esophageal hiatus**.",
+     "start": 415.29,
+     "end": 424.39,
+     "pron": [
+      [
+       "hiatus",
+       "hy-AY-tus"
+      ]
+     ]
+    },
+    {
+     "text": "What passes through it? **The esophagus.**",
+     "start": 424.84,
+     "end": 426.96
+    },
+    {
+     "text": "If part of the **stomach** pushes up through that opening into the chest, that's a **hiatal hernia**.",
+     "start": 427.41,
+     "end": 432.48
+    },
+    {
+     "text": "Technical name for chewing?",
+     "start": 432.93,
+     "end": 434.39
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 434.84,
+     "end": 437.84
+    },
+    {
+     "text": "**Mastication.** What passes through the esophageal hiatus?",
+     "start": 437.84,
+     "end": 441.47
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 441.92,
+     "end": 444.92
+    },
+    {
+     "text": "**The esophagus.** It's the opening in the diaphragm.",
+     "start": 444.92,
+     "end": 447.79
+    }
+   ],
+   "end": 448.89
+  },
+  {
+   "lec": "Hints 10, 11 & 17 · L23–L25",
+   "title": "The enzyme crew",
+   "img": "L23_40.jpg",
+   "terms": [
+    "Amylase = carbs",
+    "Pepsin + trypsin = protein",
+    "Lipase = lipids",
+    "Bile emulsifies"
+   ],
+   "start": 448.89,
+   "tstart": 448.89,
+   "tend": 449.87,
+   "lines": [
+    {
+     "text": "Four enzymes are on this quiz. Let the names do the work.",
+     "start": 450.57,
+     "end": 453.92
+    },
+    {
+     "text": "**Amylase** breaks down **carbohydrates**. Salivary amylase starts in the **mouth**, and pancreatic amylase finishes in the small intestine.",
+     "start": 454.37,
+     "end": 462.88,
+     "pron": [
+      [
+       "amylase",
+       "AM-ih-lays"
+      ]
+     ]
+    },
+    {
+     "text": "**Pepsin** breaks down **protein**, in the **stomach**. The chief cells release it as pepsinogen, and stomach acid switches it on.",
+     "start": 463.33,
+     "end": 470.86,
+     "pron": [
+      [
+       "pepsinogen",
+       "pep-SIN-uh-jen"
+      ]
+     ]
+    },
+    {
+     "text": "**Trypsin** also breaks down **protein**, but in the **small intestine**. The pancreas makes it.",
+     "start": 471.31,
+     "end": 476.62
+    },
+    {
+     "text": "**Lipase**: **lip** for **lipids**. The pancreas makes it, and it works in the **small intestine**.",
+     "start": 477.07,
+     "end": 482.08
+    },
+    {
+     "text": "So: pepsin and trypsin are the **protein pair**. Stomach first, then small intestine.",
+     "start": 482.53,
+     "end": 487.69
+    },
+    {
+     "text": "Now what everything breaks down into. **Carbohydrates become glucose.** **Proteins become amino acids.** **Lipids become fatty acids and glycerol.**",
+     "start": 488.14,
+     "end": 498.05
+    },
+    {
+     "text": "One trap: **bile is not an enzyme**. It **emulsifies** fat, breaking big drops into small ones so lipase can work.",
+     "start": 498.5,
+     "end": 505.91
+    },
+    {
+     "text": "Which enzyme digests protein in the stomach?",
+     "start": 506.36,
+     "end": 508.76
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 509.21,
+     "end": 512.21
+    },
+    {
+     "text": "**Pepsin.** Which pancreatic enzyme digests protein in the small intestine?",
+     "start": 512.21,
+     "end": 516.75
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 517.2,
+     "end": 520.2
+    },
+    {
+     "text": "**Trypsin.** Lipids break down into?",
+     "start": 520.2,
+     "end": 522.2
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 522.65,
+     "end": 526.65
+    },
+    {
+     "text": "**Fatty acids and glycerol.** Proteins break down into?",
+     "start": 526.65,
+     "end": 530.11
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 530.56,
+     "end": 533.56
+    },
+    {
+     "text": "**Amino acids.** Where does carbohydrate digestion start?",
+     "start": 533.56,
+     "end": 537.15
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 537.6,
+     "end": 540.6
+    },
+    {
+     "text": "**The mouth**, with salivary amylase.",
+     "start": 540.6,
+     "end": 542.55
+    }
+   ],
+   "end": 543.65
+  },
+  {
+   "lec": "Hint 13 · L23 + L24",
+   "title": "Speed bumps vs. stretch folds",
+   "img": "L24_08.jpg",
+   "terms": [
+    "Plicae circulares = small intestine",
+    "Rugae = stomach",
+    "Villi",
+    "Microvilli"
+   ],
+   "start": 543.65,
+   "tstart": 543.65,
+   "tend": 545.63,
+   "lines": [
+    {
+     "text": "Both are folds. The difference is **where**, and **why**.",
+     "start": 546.33,
+     "end": 549.14
+    },
+    {
+     "text": "**Plicae circulares** are in the **small intestine**. They're **permanent** circular folds that act like **speed bumps**, slowing the chyme down and adding surface area for absorption.",
+     "start": 549.59,
+     "end": 560.29,
+     "pron": [
+      [
+       "plicae circulares",
+       "PLY-see sur-kyoo-LAIR-eez"
+      ],
+      [
+       "chyme",
+       "kyme"
+      ]
+     ]
+    },
+    {
+     "text": "**Rugae** are in the **stomach**. They show up only when the stomach is empty, and they flatten out so the stomach can **stretch** after a big meal.",
+     "start": 560.74,
+     "end": 568.45,
+     "pron": [
+      [
+       "rugae",
+       "ROO-jee"
+      ]
+     ]
+    },
+    {
+     "text": "In the small intestine, surface area builds in three steps: plicae circulares, then **villi**, then **microvilli**.",
+     "start": 568.9,
+     "end": 576.21,
+     "pron": [
+      [
+       "villi",
+       "VIL-eye"
+      ],
+      [
+       "microvilli",
+       "my-kroh-VIL-eye"
+      ]
+     ]
+    },
+    {
+     "text": "Which folds are in the stomach?",
+     "start": 576.66,
+     "end": 578.14
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 578.59,
+     "end": 581.59
+    },
+    {
+     "text": "**Rugae.** What's the job of the plicae circulares?",
+     "start": 581.59,
+     "end": 584.52
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 584.97,
+     "end": 588.97
+    },
+    {
+     "text": "**Slow the chyme and add surface area for absorption.**",
+     "start": 588.97,
+     "end": 591.95
+    }
+   ],
+   "end": 593.05
+  },
+  {
+   "lec": "Hints 14, 15 & 16 · L24",
+   "title": "Don't Jump In, then the cats",
+   "img": "L24_13.jpg",
+   "terms": [
+    "Duodenum",
+    "Jejunum",
+    "Ileum",
+    "Cecum → anal canal"
+   ],
+   "start": 593.05,
+   "tstart": 593.05,
+   "tend": 594.61,
+   "lines": [
+    {
+     "text": "The small intestine has three sections, in order. **Don't Jump In**: **Duodenum**, **Jejunum**, **Ileum**.",
+     "start": 595.31,
+     "end": 601.57,
+     "pron": [
+      [
+       "jejunum",
+       "jih-JOO-num"
+      ],
+      [
+       "ileum",
+       "IL-ee-um"
+      ]
+     ]
+    },
+    {
+     "text": "The duodenum is the shortest, and it gets bile and pancreatic juice. The jejunum has the most villi. The ileum is the longest, and it ends at the **ileocecal valve**.",
+     "start": 602.02,
+     "end": 613.08,
+     "pron": [
+      [
+       "ileocecal",
+       "il-ee-oh-SEE-kul"
+      ]
+     ]
+    },
+    {
+     "text": "Then the large intestine. **Cats Always Take Dogs' Snacks Right Away.**",
+     "start": 613.53,
+     "end": 617.67
+    },
+    {
+     "text": "**Cecum**, with the appendix hanging from it. **Ascending colon**, up the right side. **Transverse colon**, across. **Descending colon**, down the left. **Sigmoid colon**, the S-curve. **Rectum**. **Anal canal**.",
+     "start": 618.12,
+     "end": 631.14,
+     "pron": [
+      [
+       "cecum",
+       "SEE-kum"
+      ],
+      [
+       "sigmoid",
+       "SIG-moyd"
+      ]
+     ]
+    },
+    {
+     "text": "Say the small intestine in order.",
+     "start": 631.59,
+     "end": 633.33
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 633.78,
+     "end": 637.78
+    },
+    {
+     "text": "**Duodenum, jejunum, ileum.** Which section of the large intestine comes first?",
+     "start": 637.78,
+     "end": 643.12
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 643.57,
+     "end": 646.57
+    },
+    {
+     "text": "**The cecum.** What comes right after the descending colon?",
+     "start": 646.57,
+     "end": 649.63
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 650.08,
+     "end": 653.08
+    },
+    {
+     "text": "**The sigmoid colon.** Now try the whole large intestine.",
+     "start": 653.08,
+     "end": 656.54
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 8.0,
+     "start": 656.99,
+     "end": 664.99
+    },
+    {
+     "text": "**Cecum, ascending, transverse, descending, sigmoid, rectum, anal canal.**",
+     "start": 664.99,
+     "end": 669.72
+    }
+   ],
+   "end": 670.82
+  },
+  {
+   "lec": "Hint 18 · L25",
+   "title": "ADEK stays",
+   "img": null,
+   "terms": [
+    "Fat-soluble: A, D, E, K",
+    "Water-soluble: B, C",
+    "Stored vs. flushed"
+   ],
+   "start": 670.82,
+   "tstart": 670.82,
+   "tend": 672.0,
+   "lines": [
+    {
+     "text": "**ADEK stays; B and C wash away.**",
+     "start": 672.7,
+     "end": 675.57
+    },
+    {
+     "text": "Vitamins **A, D, E and K** are **fat-soluble**. They're stored in fat and the liver, so they can build up to **toxic** levels. Vitamin A is the most toxic.",
+     "start": 676.02,
+     "end": 686.46
+    },
+    {
+     "text": "The **B vitamins and vitamin C** are **water-soluble**. The body doesn't store them. Extra leaves in the urine, so you need a steady supply.",
+     "start": 686.91,
+     "end": 695.58
+    },
+    {
+     "text": "Is vitamin C fat-soluble or water-soluble?",
+     "start": 696.03,
+     "end": 698.99
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 699.44,
+     "end": 702.44
+    },
+    {
+     "text": "**Water-soluble.** Name the four fat-soluble vitamins.",
+     "start": 702.44,
+     "end": 705.97
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 4.0,
+     "start": 706.42,
+     "end": 710.42
+    },
+    {
+     "text": "**A, D, E and K.** Which kind can build up to toxic levels?",
+     "start": 710.42,
+     "end": 714.52
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 714.97,
+     "end": 717.97
+    },
+    {
+     "text": "**Fat-soluble.**",
+     "start": 717.97,
+     "end": 718.93
+    }
+   ],
+   "end": 720.03
+  },
+  {
+   "lec": "Hint 19 · L23 + L24",
+   "title": "Gastrin Goes, Secretin answers acid",
+   "img": "L24_26.jpg",
+   "terms": [
+    "Gastrin = go",
+    "CCK = bile",
+    "Secretin = acid"
+   ],
+   "start": 720.03,
+   "tstart": 720.03,
+   "tend": 722.55,
+   "lines": [
+    {
+     "text": "Three digestive hormones, three tricks.",
+     "start": 723.25,
+     "end": 725.56
+    },
+    {
+     "text": "**Gastrin Goes.** The stomach releases it when food arrives, especially protein, and it **speeds up** the stomach's movement and secretions.",
+     "start": 726.01,
+     "end": 734.37,
+     "pron": [
+      [
+       "gastrin",
+       "GAS-trin"
+      ]
+     ]
+    },
+    {
+     "text": "**Chole means bile.** **CCK**, cholecystokinin, comes from the small intestine when **fats and amino acids** arrive. It tells the **gallbladder to release bile**, tells the pancreas to release enzymes, and **slows** the stomach down.",
+     "start": 734.82,
+     "end": 749.73,
+     "say": "Chole means bile. C C K, cholecystokinin, comes from the small intestine when fats and amino acids arrive. It tells the gallbladder to release bile, tells the pancreas to release enzymes, and slows the stomach down.",
+     "pron": [
+      [
+       "cholecystokinin",
+       "koh-luh-sis-tuh-KY-nin"
+      ]
+     ]
+    },
+    {
+     "text": "**Secretin answers acid.** When acidic chyme hits the small intestine, secretin tells the pancreas and liver to send **alkaline** fluid to neutralize it, and it slows stomach secretions.",
+     "start": 750.18,
+     "end": 762.14,
+     "pron": [
+      [
+       "secretin",
+       "sih-KREE-tin"
+      ]
+     ]
+    },
+    {
+     "text": "Which hormone makes the gallbladder release bile?",
+     "start": 762.59,
+     "end": 765.09
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 765.54,
+     "end": 768.54
+    },
+    {
+     "text": "**CCK.**",
+     "start": 768.54,
+     "end": 769.42,
+     "say": "C C K."
+    },
+    {
+     "text": "Which hormone answers acidic chyme?",
+     "start": 769.87,
+     "end": 771.79
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 772.24,
+     "end": 775.24
+    },
+    {
+     "text": "**Secretin.** Which hormone speeds up the stomach?",
+     "start": 775.24,
+     "end": 777.88
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 778.33,
+     "end": 781.33
+    },
+    {
+     "text": "**Gastrin.**",
+     "start": 781.33,
+     "end": 782.06
+    }
+   ],
+   "end": 783.16
+  },
+  {
+   "lec": "Hint 20 · L23 + L25",
+   "title": "C-P-F",
+   "img": "L25_09.jpg",
+   "terms": [
+    "Carbs first",
+    "Protein next",
+    "Fat last"
+   ],
+   "start": 783.16,
+   "tstart": 783.16,
+   "tend": 783.97,
+   "lines": [
+    {
+     "text": "The order we digest and absorb nutrients: **C, P, F**. **Carbohydrates first, then protein, then fat last.**",
+     "start": 784.67,
+     "end": 792.13
+    },
+    {
+     "text": "Chemical digestion starts in the same order. Carbs in the **mouth**, protein in the **stomach**, fat in the **small intestine**. **C-P-F, mouth, stomach, intestine.**",
+     "start": 792.58,
+     "end": 802.96
+    },
+    {
+     "text": "Fat is last for a reason. When fat reaches the small intestine, it triggers **CCK**, which slows the stomach down.",
+     "start": 803.41,
+     "end": 810.84
+    },
+    {
+     "text": "Which nutrient is digested and absorbed last?",
+     "start": 811.29,
+     "end": 814.26
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 814.71,
+     "end": 817.71
+    },
+    {
+     "text": "**Fat.** Which comes first?",
+     "start": 817.71,
+     "end": 819.05
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 819.5,
+     "end": 822.5
+    },
+    {
+     "text": "**Carbohydrates, as glucose.**",
+     "start": 822.5,
+     "end": 824.34
+    }
+   ],
+   "end": 825.44
+  },
+  {
+   "lec": "Hints 21–25 · L22",
+   "title": "Three lines of defense",
+   "img": "L22_33.jpg",
+   "terms": [
+    "1st + 2nd = innate",
+    "3rd = adaptive",
+    "Memory = adaptive",
+    "Macrophages = both"
+   ],
+   "start": 825.44,
+   "tstart": 825.44,
+   "tend": 826.65,
+   "lines": [
+    {
+     "text": "The last five hints ask: is it innate, adaptive, or both?",
+     "start": 827.35,
+     "end": 831.06
+    },
+    {
+     "text": "Think of a castle. The **first line** is the walls: **skin**, mucous membranes, mucus, cilia, **lysozyme** in tears and saliva, and stomach acid.",
+     "start": 831.51,
+     "end": 841.11,
+     "pron": [
+      [
+       "lysozyme",
+       "LY-suh-zyme"
+      ]
+     ]
+    },
+    {
+     "text": "The **second line** is the guards inside: phagocytes like neutrophils and macrophages, **natural killer cells**, **inflammation** and **fever**.",
+     "start": 841.56,
+     "end": 850.05,
+     "pron": [
+      [
+       "neutrophil",
+       "NOO-truh-fil"
+      ],
+      [
+       "macrophage",
+       "MAK-ruh-fayj"
+      ]
+     ]
+    },
+    {
+     "text": "Lines one and two are **innate**. Same response to everything, right away, and **no memory**.",
+     "start": 850.5,
+     "end": 855.94
+    },
+    {
+     "text": "The **third line** is the special forces: **T cells and B cells**. That's **adaptive**. It targets one specific invader, and it **remembers** it.",
+     "start": 856.39,
+     "end": 864.9
+    },
+    {
+     "text": "Helper T cells start it. Cytotoxic T cells kill infected cells. B cells become plasma cells that make **antibodies**.",
+     "start": 865.35,
+     "end": 873.81,
+     "pron": [
+      [
+       "cytotoxic",
+       "sy-toh-TOK-sik"
+      ]
+     ]
+    },
+    {
+     "text": "Two traps. **Natural killer cells** are lymphocytes, but they're **innate**. And **macrophages** count as **both**: they eat invaders on their own, and they show pieces of them to T cells to start the adaptive response.",
+     "start": 874.26,
+     "end": 887.49,
+     "pron": [
+      [
+       "lymphocyte",
+       "LIM-fuh-site"
+      ]
+     ]
+    }
+   ],
+   "end": 888.59
+  },
+  {
+   "lec": "Hints 21–25 · L22",
+   "title": "Innate or adaptive drill",
+   "img": "L22_40.jpg",
+   "terms": [
+    "Innate",
+    "Adaptive",
+    "Both"
+   ],
+   "start": 888.59,
+   "tstart": 888.59,
+   "tend": 890.07,
+   "lines": [
+    {
+     "text": "Answer innate, adaptive, or both.",
+     "start": 890.77,
+     "end": 892.85
+    },
+    {
+     "text": "Fever.",
+     "start": 893.3,
+     "end": 893.91
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 894.36,
+     "end": 897.36
+    },
+    {
+     "text": "**Innate.** Antibodies.",
+     "start": 897.36,
+     "end": 898.85
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 899.3,
+     "end": 902.3
+    },
+    {
+     "text": "**Adaptive.** Skin.",
+     "start": 902.3,
+     "end": 903.51
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 903.96,
+     "end": 906.96
+    },
+    {
+     "text": "**Innate.** Natural killer cells.",
+     "start": 906.96,
+     "end": 908.85
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 909.3,
+     "end": 912.3
+    },
+    {
+     "text": "**Innate.** Don't let the lymphocyte fool you. Memory cells.",
+     "start": 912.3,
+     "end": 915.62
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 916.07,
+     "end": 919.07
+    },
+    {
+     "text": "**Adaptive.** Inflammation.",
+     "start": 919.07,
+     "end": 920.68
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 921.13,
+     "end": 924.13
+    },
+    {
+     "text": "**Innate.** Cytotoxic T cells.",
+     "start": 924.13,
+     "end": 926.33
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 926.78,
+     "end": 929.78
+    },
+    {
+     "text": "**Adaptive.** Lysozyme in tears.",
+     "start": 929.78,
+     "end": 931.97
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 932.42,
+     "end": 935.42
+    },
+    {
+     "text": "**Innate.** Macrophages.",
+     "start": 935.42,
+     "end": 937.05
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 937.5,
+     "end": 940.5
+    },
+    {
+     "text": "**Both.** They link the two. A vaccine.",
+     "start": 940.5,
+     "end": 942.74
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 943.19,
+     "end": 946.19
+    },
+    {
+     "text": "**Adaptive.** Artificially acquired active immunity.",
+     "start": 946.19,
+     "end": 949.13
+    }
+   ],
+   "end": 950.23
+  },
+  {
+   "lec": "Lightning round",
+   "title": "Lightning round",
+   "img": null,
+   "terms": [
+    "10 questions"
+   ],
+   "seg": "check",
+   "start": 950.23,
+   "tstart": 950.23,
+   "tend": 951.24,
+   "lines": [
+    {
+     "text": "Lightning round. Ten questions from across the quiz. Answer fast.",
+     "start": 951.94,
+     "end": 956.24
+    },
+    {
+     "text": "Lymph from the left arm drains into which duct?",
+     "start": 956.69,
+     "end": 959.23
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 959.68,
+     "end": 962.68
+    },
+    {
+     "text": "**The thoracic duct.**",
+     "start": 962.68,
+     "end": 963.85
+    },
+    {
+     "text": "Lymph nodes: primary or secondary?",
+     "start": 964.3,
+     "end": 966.64
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 967.09,
+     "end": 970.09
+    },
+    {
+     "text": "**Secondary.**",
+     "start": 970.09,
+     "end": 970.86
+    },
+    {
+     "text": "Calor means?",
+     "start": 971.31,
+     "end": 972.25
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 972.7,
+     "end": 975.7
+    },
+    {
+     "text": "**Heat.**",
+     "start": 975.7,
+     "end": 976.29
+    },
+    {
+     "text": "The GI layer that touches the lumen?",
+     "start": 976.74,
+     "end": 978.8
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 979.25,
+     "end": 982.25
+    },
+    {
+     "text": "**The mucosa.**",
+     "start": 982.25,
+     "end": 983.1
+    },
+    {
+     "text": "The stomach region that empties into the duodenum?",
+     "start": 983.55,
+     "end": 986.19
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 986.64,
+     "end": 989.64
+    },
+    {
+     "text": "**The pylorus.**",
+     "start": 989.64,
+     "end": 990.57
+    },
+    {
+     "text": "Trypsin breaks down?",
+     "start": 991.02,
+     "end": 992.24
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 992.69,
+     "end": 995.69
+    },
+    {
+     "text": "**Protein.**",
+     "start": 995.69,
+     "end": 996.39
+    },
+    {
+     "text": "Folds in an empty stomach?",
+     "start": 996.84,
+     "end": 998.38
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 998.83,
+     "end": 1001.83
+    },
+    {
+     "text": "**Rugae.**",
+     "start": 1001.83,
+     "end": 1002.56
+    },
+    {
+     "text": "The last section of the small intestine?",
+     "start": 1003.01,
+     "end": 1005.0
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 1005.45,
+     "end": 1008.45
+    },
+    {
+     "text": "**The ileum.**",
+     "start": 1008.45,
+     "end": 1009.16
+    },
+    {
+     "text": "Vitamin K: fat- or water-soluble?",
+     "start": 1009.61,
+     "end": 1012.15
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 1012.6,
+     "end": 1015.6
+    },
+    {
+     "text": "**Fat-soluble.**",
+     "start": 1015.6,
+     "end": 1016.57
+    },
+    {
+     "text": "Natural killer cells: innate or adaptive?",
+     "start": 1017.02,
+     "end": 1019.82
+    },
+    {
+     "text": "Pause and answer.",
+     "pause": 3.0,
+     "start": 1020.27,
+     "end": 1023.27
+    },
+    {
+     "text": "**Innate.**",
+     "start": 1023.27,
+     "end": 1023.94
+    }
+   ],
+   "end": 1025.04
+  },
+  {
+   "lec": "Recap",
+   "title": "Your memory tricks",
+   "img": null,
+   "terms": [
+    "Drain and defend",
+    "Primary = Production",
+    "My Sister Makes Sandwiches",
+    "Can Fred Bring Pizza?",
+    "Don't Jump In",
+    "ADEK stays"
+   ],
+   "seg": "recap",
+   "start": 1025.04,
+   "tstart": 1025.04,
+   "tend": 1026.16,
+   "lines": [
+    {
+     "text": "Here are your memory tricks, one more time.",
+     "start": 1026.86,
+     "end": 1029.07
+    },
+    {
+     "text": "**Drain and defend.** **Primary = Production.** Right duct, **one corner**. Thoracic duct, **the rest**.",
+     "start": 1029.52,
+     "end": 1035.99
+    },
+    {
+     "text": "**Rubor, calor, tumor, dolor.** **My Sister Makes Sandwiches.** **Can Fred Bring Pizza?**",
+     "start": 1036.44,
+     "end": 1041.98
+    },
+    {
+     "text": "**Amylase** for carbs, **pepsin and trypsin** for protein, **lipase** for lipids. Bile emulsifies.",
+     "start": 1042.43,
+     "end": 1048.72
+    },
+    {
+     "text": "Plicae in the small intestine, rugae in the stomach. **Don't Jump In.** **Cats Always Take Dogs' Snacks Right Away.**",
+     "start": 1049.17,
+     "end": 1056.41
+    },
+    {
+     "text": "**ADEK stays; B and C wash away.** **Gastrin Goes.** Chole means bile. **Secretin answers acid.** **C-P-F.**",
+     "start": 1056.86,
+     "end": 1065.15
+    },
+    {
+     "text": "Walls and guards are innate. T and B cells are adaptive. Macrophages are both.",
+     "start": 1065.6,
+     "end": 1070.91
+    },
+    {
+     "text": "Then take the Quiz 7 practice quiz in the app, and replay the lightning round the morning of the quiz. Good luck on Tuesday.",
+     "start": 1071.36,
+     "end": 1078.79
+    }
+   ],
+   "end": 1079.89
+  }
+ ],
+ "duration": 1079.89,
+ "audio": "stories/r7.mp3"
+}
