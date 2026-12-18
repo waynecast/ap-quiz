@@ -367,9 +367,12 @@ function chooser(){
 
 
 /* ---------- Lecture stories for a quiz (Play all + one per lecture) ---------- */
+// lectures left out of a quiz's lecture stories (the quiz itself still covers them)
+const PLAYLIST_SKIP = {q7: ["L25"]};
 function quizLectureEps(z, eps){
   // each unit key "L22" maps to that lecture's pre-brief, or its midterm lecture story for lectures 1–15
-  return Object.entries(z.units||{}).map(([u,name])=>{
+  const skip = PLAYLIST_SKIP[z.id] || [];
+  return Object.entries(z.units||{}).filter(([u])=>!skip.includes(u)).map(([u,name])=>{
     const n = parseInt(String(u).replace(/\D/g,""),10);
     const e = eps.find(x=>x.group==="prebrief" && x.num===n) || eps.find(x=>x.group==="lecture" && x.num===n);
     return e ? {u, n, name, e} : null;
