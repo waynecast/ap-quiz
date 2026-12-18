@@ -115,6 +115,10 @@ a.btn{color:inherit}
 .today p{margin:2px 0 0}
 .today .btn{margin-top:12px}
 .today.soft{background:var(--accent-soft);border-color:transparent}
+.lecs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.lecs a{flex:1 1 calc(50% - 8px);min-width:130px;text-decoration:none;color:inherit;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:9px 12px;font-weight:600;font-size:.92rem}
+.lecs a .sub{display:block;font-size:.8rem;color:var(--muted);font-weight:400}
+.lecs span.lk{flex:1 1 calc(50% - 8px);min-width:130px;border:1px dashed var(--line);border-radius:12px;padding:9px 12px;font-size:.92rem;color:var(--muted)}
 details.arch{margin-top:22px;border-top:1px solid var(--line);padding-top:4px}
 details.arch summary{cursor:pointer;font-weight:700;padding:10px 0;list-style:none}
 details.arch summary::-webkit-details-marker{display:none}
@@ -361,6 +365,30 @@ function chooser(){
   APTabs.mount("practice");
 }
 
+
+/* ---------- Lecture stories for a quiz (Play all + one per lecture) ---------- */
+function quizLectureEps(z, eps){
+  // each unit key "L22" maps to that lecture's pre-brief, or its midterm lecture story for lectures 1–15
+  return Object.entries(z.units||{}).map(([u,name])=>{
+    const n = parseInt(String(u).replace(/\D/g,""),10);
+    const e = eps.find(x=>x.group==="prebrief" && x.num===n) || eps.find(x=>x.group==="lecture" && x.num===n);
+    return e ? {u, n, name, e} : null;
+  }).filter(Boolean);
+}
+function lectureStoriesHTML(z, eps, compact){
+  const all = quizLectureEps(z, eps);
+  if(!all.length) return "";
+  const ready = all.filter(x=>APTabs.released(x.e));
+  const mins = Math.round(ready.reduce((m,x)=>m+x.e.duration,0)/60);
+  const play = ready.length > 1
+    ? `<a class="btn" style="text-decoration:none" href="story.html#pl:${ready.map(x=>x.e.id).join(",")}">▶ Play all ${ready.length} lectures<span class="sub">About ${mins} min, back to back</span></a>` : "";
+  const one = x => APTabs.released(x.e)
+    ? `<a href="story.html#${esc(x.e.id)}">L${x.n} · ${esc(x.name)}<span class="sub">${Math.round(x.e.duration/60)} min</span></a>`
+    : `<span class="lk">L${x.n} · ${esc(x.name)}<span class="sub">Unlocks ${esc(APTabs.unlockLabel(x.e.release))}</span></span>`;
+  return `${compact?`<div class="small muted" style="margin-top:14px;font-weight:700">Lecture stories</div>`:`<h2 style="margin-top:22px">Lecture stories</h2><p class="small muted">The pre-brief for each lecture on this quiz. Play them all back to back, or pick one.</p>`}
+    ${play}<div class="lecs">${all.map(one).join("")}</div>`;
+}
+
 /* ---------- Today ---------- */
 let SCHED = null;
 const isoDay = d => d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
@@ -416,7 +444,8 @@ async function today(){
       ${z ? `<button class="btn primary" data-q="${q.id}">Practice quiz<span class="sub">New random set every time</span></button>
              ${z.story?`<a class="btn" style="text-decoration:none" href="story.html#${z.story}">Listen: quiz review<span class="sub">Memory tricks and recall drills</span></a>`:""}
              ${(z.guide||[]).length?`<a class="btn" style="text-decoration:none" href="#${q.id}-guide">Study guide<span class="sub">Every review topic with the answer</span></a>`:""}
-             ${(z.cards||[]).length?`<a class="btn" style="text-decoration:none" href="#${q.id}-cards">Flashcards<span class="sub">${z.cards.length} cards</span></a>`:""}`
+             ${(z.cards||[]).length?`<a class="btn" style="text-decoration:none" href="#${q.id}-cards">Flashcards<span class="sub">${z.cards.length} cards</span></a>`:""}
+             ${lectureStoriesHTML(z, eps, true)}`
           : `<p class="small muted">The practice quiz opens once the study guide is out.</p>`}</div>`);
   }
   const fin = SCHED.final;
@@ -459,6 +488,7 @@ function quizHome(qz){
     ${z.story?`<a class="btn" style="text-decoration:none" href="story.html#${z.story}">Listen: quiz review<span class="sub">Narrated memory tricks and recall drills for every topic</span></a>`:""}
     ${(z.guide||[]).length?`<button class="btn" id="guide">Study guide<span class="sub">The ${n} review topics with answers and slide sources</span></button>`:""}
     ${(z.cards||[]).length?`<button class="btn" id="cards">Flashcards<span class="sub">${z.cards.length} cards · tap to flip, mark Got it or Again</span></button>`:""}
+    <div id="lecstories"></div>
     <h2 style="margin-top:22px">Practice by subject</h2>
     ${units}
     <h2 style="margin-top:22px">More</h2>
@@ -474,6 +504,7 @@ function quizHome(qz){
   if($("cards")) $("cards").onclick = ()=>deckHome(qz);
   if($("guide")) $("guide").onclick = ()=>guideView(qz);
   $("missed").onclick = ()=>start({mode:"missed", scope:qz}, buildMissed(qz));
+  APTabs.episodes().then(eps=>{ const el=$("lecstories"); if(el && ctx===qz) el.innerHTML = lectureStoriesHTML(z, eps, false); });
 }
 
 function examHome(){

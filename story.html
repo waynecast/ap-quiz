@@ -108,6 +108,10 @@ details.arch[open] summary::before{content:"▾ "}
 .sheet button.ch{display:flex;justify-content:space-between;gap:12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:11px 2px}
 .sheet button.ch.cur{color:var(--accent);font-weight:700}
 .sheet button.ch small{color:var(--muted);font-variant-numeric:tabular-nums}
+.pl{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:2px 0 10px;font-size:.8rem;color:var(--muted);font-weight:600}
+.pl button{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:4px 10px;font-size:.8rem;font-weight:700;color:var(--muted)}
+.pl button.cur{border-color:var(--accent);background:var(--accent);color:var(--accent-ink)}
+.pl button.done{color:var(--accent);border-color:var(--accent)}
 </style>
 </head>
 <body>
@@ -136,6 +140,8 @@ const ICON = {
 const SPEEDS = [0.85, 1, 1.15, 1.3, 1.5];
 
 let S = null, LIST = null, sceneIdx = -1, lineIdx = -1;
+// Play all: a list of story ids played back to back (story.html#pl:p22,p23,p24,p25)
+let PL = null, PLi = 0;
 
 const todayISO = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0"); };
 const dayLabel = iso => {
@@ -148,7 +154,7 @@ const dayLabel = iso => {
 
 async function home(){
   aud.pause();
-  S = null;
+  S = null; PL = null;
   history.replaceState(null, "", location.pathname + location.search);
   const list = LIST = await fetch("stories/index.json").then(r => r.json());
   const row = (s, primary) => {
@@ -197,19 +203,25 @@ function lockedScreen(item){
 const SECTION = {case:"Before class", map:"Before class", callback:"Before class", core:"Walkthrough",
                  table:"Beyond the slides", ask:"Ask in class", check:"After class", recap:"After class"};
 
-async function open(id, autoplay){
+async function open(id, autoplay, plIdx, fromStart){
   const [sid, part] = id.split("/");
+  if (plIdx == null) PL = null; else PLi = plIdx;
   if (!LIST) { try { LIST = await fetch("stories/index.json").then(r => r.json()); } catch(e) { LIST = []; } }
   const item = LIST.find(s => s.id === sid);
   if (item && !APTabs.released(item)) return lockedScreen(item);
   S = await fetch(`stories/${sid}.json`).then(r => r.json());
   APTabs.unmount();
   APTabs.markSeen(sid);
-  history.replaceState(null, "", location.pathname + location.search + "#" + sid);
+  history.replaceState(null, "", location.pathname + location.search + "#" + (PL ? `pl:${PL.join(",")}~${PLi}` : sid));
   sceneIdx = -1; lineIdx = -1;
   const hasSegs = S.scenes.some(sc => sc.seg);
   app.innerHTML = `
     <div class="topbar"><button class="linkbtn" id="back">‹ Listen</button>${hasSegs ? `<button class="linkbtn" id="toc">Contents</button>` : ""}<span class="small muted" id="count"></span></div>
+    ${PL ? `<div class="pl" id="pl">Playing all · ${PLi+1} of ${PL.length}${PL.map((p, k) => {
+      const it = LIST.find(s => s.id === p);
+      const lab = it && it.num != null ? "L" + it.num : String(k+1);
+      return `<button data-k="${k}" class="${k === PLi ? "cur" : k < PLi ? "done" : ""}" aria-label="${esc(it ? it.title : p)}">${esc(lab)}</button>`;
+    }).join("")}</div>` : ""}
     <div class="segs" id="segs">${S.scenes.map((_,i) => `<button aria-label="Scene ${i+1}" data-i="${i}"><i></i></button>`).join("")}</div>
     <div id="scene"></div>
     <div class="bar"><div class="in">
@@ -223,6 +235,7 @@ async function open(id, autoplay){
       </div>
     </div></div>`;
   $("back").onclick = () => { savePos(); home(); };
+  if ($("pl")) $("pl").querySelectorAll("button").forEach(b => b.onclick = () => { savePos(); const k = +b.dataset.k; open(PL[k], !aud.paused, k, true); });
   $("segs").querySelectorAll("button").forEach(b => b.onclick = () => jump(S.scenes[+b.dataset.i].start));
   $("pp").onclick = () => aud.paused ? aud.play() : aud.pause();
   $("prev").onclick = prevScene;
@@ -240,7 +253,7 @@ async function open(id, autoplay){
   if ($("toc")) $("toc").onclick = showContents;
   aud.src = S.audio;
   const pos = store.get(sid);
-  let startAt = pos && pos.t < S.duration - 3 ? pos.t : 0;
+  let startAt = !fromStart && pos && pos.t < S.duration - 3 ? pos.t : 0;
   if (part) { const sc = S.scenes.find(x => x.seg === part); if (sc) startAt = sc.start; }
   pendingT = startAt;
   aud.addEventListener("loadedmetadata", () => { if (pendingT != null) { aud.currentTime = pendingT; pendingT = null; } }, {once:true});
@@ -348,6 +361,7 @@ aud.addEventListener("pause", () => { if ($("pp")) { $("pp").innerHTML = ICON.pl
 aud.addEventListener("ended", () => {
   if (!S) return;
   store.set(S.id, {t: 0});
+  if (PL) { if (PLi < PL.length - 1) open(PL[PLi+1], true, PLi + 1, true); return; }
   // continue into the next story in the same group
   const same = (LIST || []).filter(s => s.group === S.group && APTabs.released(s));
   const k = same.findIndex(s => s.id === S.id);
@@ -390,8 +404,19 @@ document.addEventListener("keydown", e => {
   if (e.key === "ArrowLeft") prevScene();
 });
 
+async function playAll(spec){
+  // spec: "p22,p23,p24,p25" (Play all, from the top) or "p22,p23,p24,p25~2" (reload, resume lecture 3)
+  const [ids, at] = spec.split("~");
+  try { LIST = LIST || await fetch("stories/index.json").then(r => r.json()); } catch(e) { LIST = []; }
+  const list = ids.split(",").filter(id => { const it = LIST.find(s => s.id === id); return it && APTabs.released(it); });
+  if (!list.length) return home();
+  PL = list;
+  const k = at != null ? Math.min(Math.max(0, +at || 0), list.length - 1) : 0;
+  await open(list[k], at == null, k, at == null);
+}
+
 const h = location.hash.slice(1);
-h ? open(h).catch(home) : home();
+h.startsWith("pl:") ? playAll(h.slice(3)).catch(home) : h ? open(h).catch(home) : home();
 </script>
 </body>
 </html>

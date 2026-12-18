@@ -21,6 +21,7 @@ Direct links: [Quiz #7](https://waynecast.github.io/ap-quiz/#q7) · [Quiz #7 stu
 - **Drill one topic:** every question for a single study-guide topic.
 - **Flashcards:** every quiz has a deck (all cards, by lecture, or by topic). Tap to flip, then Got it or Again; "Again" cards come back at the end. Shuffle, reverse, and "only cards I haven't gotten yet" options. The skull and spine cards show the handout diagram.
 - **Study guide** (Quiz #6 on): every review topic with the answer, tables and slide source, in the app.
+- **Lecture stories:** the Today quiz card and each quiz's page list the narrated story for every lecture on that quiz (from the quiz's `units`), with **Play all** to hear them back to back (`story.html#pl:p22,p23,p24,p25`) or one lecture on its own. Lectures 1–15 use the midterm lecture stories.
 - **Review missed:** retry the questions you got wrong in each quiz. Progress is stored only in your own browser.
 - Each answer shows a short explanation and the lecture/slide it comes from.
 - **Home tabs**: *Today* (what's relevant right now: the next lecture's pre-brief, the after-class quick check, the next quiz, built from `schedule.json`), *Practice* (quizzes; first-half quizzes are folded away), *Listen* (`story.html`), *Lab* (`diagrams.html`). The tab bar and episode unlock logic live in `tabs.js`.
