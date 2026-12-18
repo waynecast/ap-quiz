@@ -25,7 +25,8 @@ EXTRA = {"q3": diagram_cards(quiz3.SKULL, 12, "img/skull.jpg", "Skull handout")
 
 def unit(qz, s):
     m = re.match(r"(L\d+)", s)
-    assert m and m.group(1) in qz["units"], (qz["id"], s)
+    # "src_units": decks a quiz cites for sources but doesn't list as its own lectures (no unit button).
+    assert m and (m.group(1) in qz["units"] or m.group(1) in qz.get("src_units", ())), (qz["id"], s)
     return m.group(1)
 
 out = {"title": "A&P Practice", "quizzes": []}
